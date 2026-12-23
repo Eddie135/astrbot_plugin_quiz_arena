@@ -1,0 +1,8509 @@
+{
+  "id": "anime",
+  "name": "动漫",
+  "description": "动画/漫画作品、角色、声优、制作人员、剧场版与术语（500 题）",
+  "source": "自编为主；参考 ACG-SimpleQA (MIT)、comic-eval-benchmark (Apache-2.0)、萌娘百科（CC BY-NC-SA 4.0，仅核对）",
+  "version": 7,
+  "questions": [
+    {
+      "id": "anime_0001",
+      "question": "《鬼灭之刃》中，灶门炭治郎佩戴的耳饰上是什么图案？",
+      "options": [
+        "太阳纹",
+        "花札",
+        "鬼面",
+        "樱花"
+      ],
+      "answer": 1,
+      "explanation": "炭治郎继承自父亲的日轮花图案花札耳饰。",
+      "difficulty": 2,
+      "tags": [
+        "鬼灭之刃"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0002",
+      "question": "《进击的巨人》中，艾伦·耶格尔变身后是哪种巨人？",
+      "options": [
+        "超大型巨人",
+        "铠之巨人",
+        "进击的巨人",
+        "女型巨人"
+      ],
+      "answer": 2,
+      "explanation": "艾伦继承的是进击的巨人，超大型和铠之巨人分别是贝尔托特和莱纳。",
+      "difficulty": 1,
+      "tags": [
+        "进击的巨人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0003",
+      "question": "《火影忍者》中，宇智波佐助的哥哥是谁？",
+      "options": [
+        "宇智波带土",
+        "宇智波斑",
+        "宇智波止水",
+        "宇智波鼬"
+      ],
+      "answer": 3,
+      "explanation": "宇智波鼬是佐助的哥哥，为保护村子与弟弟背负了灭族之名。",
+      "difficulty": 1,
+      "tags": [
+        "火影忍者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0004",
+      "question": "《海贼王》中，蒙奇·D·路飞第一次被公开悬赏时，赏金是多少？",
+      "options": [
+        "1000 万贝里",
+        "3000 万贝里",
+        "1 亿贝里",
+        "3 亿贝里"
+      ],
+      "answer": 1,
+      "explanation": "阿拉巴斯坦事件后路飞首次被悬赏 3000 万贝里。",
+      "difficulty": 4,
+      "tags": [
+        "海贼王"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0005",
+      "question": "《名侦探柯南》中，江户川柯南的真实身份是谁？",
+      "options": [
+        "工藤新一",
+        "服部平次",
+        "黑羽快斗",
+        "白马探"
+      ],
+      "answer": 0,
+      "explanation": "柯南本名工藤新一，被灌下 APTX4869 后身体变小。",
+      "difficulty": 1,
+      "tags": [
+        "名侦探柯南"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0006",
+      "question": "《龙珠》中，孙悟空的父亲叫什么名字？",
+      "options": [
+        "拉蒂兹",
+        "贝吉塔王",
+        "巴达克",
+        "库尔德王"
+      ],
+      "answer": 2,
+      "explanation": "巴达克是赛亚人战士，也是悟空的父亲、拉蒂兹的父亲。",
+      "difficulty": 4,
+      "tags": [
+        "龙珠"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0007",
+      "question": "《钢之炼金术师》中，爱德华在尝试炼成母亲时最先失去了身体的哪一部分？",
+      "options": [
+        "右臂",
+        "左腿",
+        "右眼",
+        "心脏"
+      ],
+      "answer": 1,
+      "explanation": "爱德华先失去左腿，为固定阿尔的灵魂又献出了右臂。",
+      "difficulty": 4,
+      "tags": [
+        "钢之炼金术师"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0008",
+      "question": "《你的名字。》的女主角叫什么名字？",
+      "options": [
+        "宫水四叶",
+        "名取早耶香",
+        "宫水三叶",
+        "奥寺美纪"
+      ],
+      "answer": 2,
+      "explanation": "宫水三叶是糸守町的高中生，与立花泷交换了身体。",
+      "difficulty": 2,
+      "tags": [
+        "新海诚"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0009",
+      "question": "《千与千寻》中，千寻在汤婆婆的油屋工作后被改名为？",
+      "options": [
+        "小千",
+        "千寻",
+        "小铃",
+        "千代"
+      ],
+      "answer": 0,
+      "explanation": "汤婆婆夺走千寻的名字，叫她“小千”。",
+      "difficulty": 2,
+      "tags": [
+        "宫崎骏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0010",
+      "question": "《新世纪福音战士》中，初号机的驾驶员是谁？",
+      "options": [
+        "渚薰",
+        "绫波丽",
+        "惣流·明日香·兰格雷",
+        "碇真嗣"
+      ],
+      "answer": 3,
+      "explanation": "碇真嗣是 EVA 初号机的驾驶员。",
+      "difficulty": 1,
+      "tags": [
+        "EVA"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0011",
+      "question": "《美少女战士》中，月野兔变身后的身份是？",
+      "options": [
+        "水手火星",
+        "水手月亮",
+        "水手金星",
+        "水手木星"
+      ],
+      "answer": 1,
+      "explanation": "月野兔变身为水手月亮（Sailor Moon）。",
+      "difficulty": 3,
+      "tags": [
+        "美少女战士"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0012",
+      "question": "《灌篮高手》中，湘北高中篮球队的队长是谁？",
+      "options": [
+        "赤木刚宪",
+        "樱木花道",
+        "流川枫",
+        "三井寿"
+      ],
+      "answer": 0,
+      "explanation": "赤木刚宪是湘北篮球队队长，外号“大猩猩”。",
+      "difficulty": 2,
+      "tags": [
+        "灌篮高手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0013",
+      "question": "《死神》中，黑崎一护的斩魄刀叫什么名字？",
+      "options": [
+        "冰轮丸",
+        "蛇尾丸",
+        "流刃若火",
+        "斩月"
+      ],
+      "answer": 3,
+      "explanation": "斩月是黑崎一护的斩魄刀，卍解为天锁斩月。",
+      "difficulty": 3,
+      "tags": [
+        "死神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0014",
+      "question": "《咒术回战》中，虎杖悠仁吞下的特级咒物是什么？",
+      "options": [
+        "两面宿傩的手指",
+        "咒胎九相图",
+        "狱门疆",
+        "天逆鉾"
+      ],
+      "answer": 0,
+      "explanation": "虎杖吞下宿傩的手指，成为宿傩的容器。",
+      "difficulty": 3,
+      "tags": [
+        "咒术回战"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0015",
+      "question": "《电锯人》中，与电次签订契约的恶魔是谁？",
+      "options": [
+        "帕瓦",
+        "波奇塔",
+        "秋",
+        "玛奇玛"
+      ],
+      "answer": 1,
+      "explanation": "电锯恶魔波奇塔与电次签约，成为他的心脏。",
+      "difficulty": 3,
+      "tags": [
+        "电锯人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0016",
+      "question": "《葬送的芙莉莲》中，芙莉莲的身份是？",
+      "options": [
+        "精灵族魔法使",
+        "人类勇者",
+        "魔族战士",
+        "矮人神官"
+      ],
+      "answer": 0,
+      "explanation": "芙莉莲是长寿的精灵族魔法使，曾随勇者辛美尔讨伐魔王。",
+      "difficulty": 1,
+      "tags": [
+        "葬送的芙莉莲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0017",
+      "question": "《银魂》中，坂田银时随身携带的木刀叫什么？",
+      "options": [
+        "洞爷湖",
+        "村正",
+        "斩月",
+        "草薙剑"
+      ],
+      "answer": 0,
+      "explanation": "银时称自己的木刀为“洞爷湖”，名字来自北海道洞爷湖。",
+      "difficulty": 3,
+      "tags": [
+        "银魂"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0018",
+      "question": "《一拳超人》中，杰诺斯的英雄称号是？",
+      "options": [
+        "原子武士",
+        "金属球棒",
+        "魔鬼改造人",
+        "银色獠牙"
+      ],
+      "answer": 2,
+      "explanation": "杰诺斯是改造人，英雄名“魔鬼改造人”。",
+      "difficulty": 3,
+      "tags": [
+        "一拳超人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0019",
+      "question": "《鬼灭之刃》动画中，灶门炭治郎的声优是？",
+      "options": [
+        "下野纮",
+        "花江夏树",
+        "松冈祯丞",
+        "梶裕贵"
+      ],
+      "answer": 1,
+      "explanation": "炭治郎由花江夏树配音；我妻善逸由下野纮配音。",
+      "difficulty": 4,
+      "tags": [
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0020",
+      "question": "《进击的巨人》动画中，艾伦·耶格尔的声优是？",
+      "options": [
+        "梶裕贵",
+        "石川由依",
+        "井上麻里奈",
+        "神谷浩史"
+      ],
+      "answer": 0,
+      "explanation": "艾伦由梶裕贵配音，三笠由石川由依配音。",
+      "difficulty": 3,
+      "tags": [
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0021",
+      "question": "《咒术回战》中，五条悟的声优是？",
+      "options": [
+        "诹访部顺一",
+        "中村悠一",
+        "子安武人",
+        "樱井孝宏"
+      ],
+      "answer": 1,
+      "explanation": "五条悟由中村悠一配音。",
+      "difficulty": 3,
+      "tags": [
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0022",
+      "question": "《新世纪福音战士》中，碇真嗣的声优是？",
+      "options": [
+        "林原惠美",
+        "宫村优子",
+        "绪方惠美",
+        "三石琴乃"
+      ],
+      "answer": 2,
+      "explanation": "碇真嗣由绪方惠美配音，绫波丽由林原惠美配音。",
+      "difficulty": 4,
+      "tags": [
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0023",
+      "question": "《鬼灭之刃》TV 动画由哪家公司制作？",
+      "options": [
+        "京都动画",
+        "MAPPA",
+        "WIT STUDIO",
+        "ufotable"
+      ],
+      "answer": 3,
+      "explanation": "《鬼灭之刃》动画由 ufotable 制作。",
+      "difficulty": 2,
+      "tags": [
+        "制作公司"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0024",
+      "question": "《进击的巨人》第一季动画由哪家公司制作？",
+      "options": [
+        "WIT STUDIO",
+        "MAPPA",
+        "Production I.G",
+        "ufotable"
+      ],
+      "answer": 0,
+      "explanation": "第一至三季由 WIT STUDIO 制作，最终季改由 MAPPA 制作。",
+      "difficulty": 4,
+      "tags": [
+        "制作公司"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0025",
+      "question": "《咒术回战》TV 动画由哪家公司制作？",
+      "options": [
+        "ufotable",
+        "MAPPA",
+        "京都动画",
+        "A-1 Pictures"
+      ],
+      "answer": 1,
+      "explanation": "《咒术回战》由 MAPPA 制作。",
+      "difficulty": 2,
+      "tags": [
+        "制作公司"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0026",
+      "question": "《紫罗兰永恒花园》由哪家公司制作？",
+      "options": [
+        "P.A.WORKS",
+        "京都动画",
+        "CloverWorks",
+        "动画工房"
+      ],
+      "answer": 1,
+      "explanation": "《紫罗兰永恒花园》是京都动画的作品。",
+      "difficulty": 2,
+      "tags": [
+        "制作公司"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0027",
+      "question": "《名侦探柯南》的作者是谁？",
+      "options": [
+        "尾田荣一郎",
+        "鸟山明",
+        "岸本齐史",
+        "青山刚昌"
+      ],
+      "answer": 3,
+      "explanation": "《名侦探柯南》由青山刚昌创作。",
+      "difficulty": 1,
+      "tags": [
+        "作者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0029",
+      "question": "《进击的巨人》的作者是谁？",
+      "options": [
+        "谏山创",
+        "藤本树",
+        "芥见下下",
+        "村田雄介"
+      ],
+      "answer": 0,
+      "explanation": "《进击的巨人》由谏山创创作。",
+      "difficulty": 1,
+      "tags": [
+        "作者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0030",
+      "question": "《灌篮高手》的作者是谁？",
+      "options": [
+        "高桥留美子",
+        "井上雄彦",
+        "和月伸宏",
+        "富坚义博"
+      ],
+      "answer": 1,
+      "explanation": "《灌篮高手》由井上雄彦创作。",
+      "difficulty": 3,
+      "tags": [
+        "作者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0032",
+      "question": "国产动画电影《西游记之大圣归来》的导演是谁？",
+      "options": [
+        "田晓鹏",
+        "饺子",
+        "不思凡",
+        "木头"
+      ],
+      "answer": 0,
+      "explanation": "《大圣归来》由田晓鹏执导。",
+      "difficulty": 3,
+      "tags": [
+        "国产动画"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0033",
+      "question": "《罗小黑战记》的导演（原作者）是谁？",
+      "options": [
+        "米二",
+        "许先哲",
+        "MTJJ",
+        "夏达"
+      ],
+      "answer": 2,
+      "explanation": "《罗小黑战记》由 MTJJ（木头）创作并执导。",
+      "difficulty": 3,
+      "tags": [
+        "国产动画"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0034",
+      "question": "国产动画《秦时明月》由哪家公司出品？",
+      "options": [
+        "若森数字",
+        "玄机科技",
+        "追光动画",
+        "绘梦动画"
+      ],
+      "answer": 1,
+      "explanation": "《秦时明月》由玄机科技出品。",
+      "difficulty": 4,
+      "tags": [
+        "国产动画"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0035",
+      "question": "国产漫画《一人之下》的作者是谁？",
+      "options": [
+        "米二",
+        "许先哲",
+        "使徒子",
+        "夏达"
+      ],
+      "answer": 0,
+      "explanation": "《一人之下》由米二创作。",
+      "difficulty": 2,
+      "tags": [
+        "国漫"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0037",
+      "question": "动画术语“OVA”指的是什么？",
+      "options": [
+        "网络平台独占播出",
+        "直接发行、不经电视",
+        "院线上映的动画电影",
+        "每集的片尾曲"
+      ],
+      "answer": 1,
+      "explanation": "OVA（Original Video Animation）指不先在电视播出、直接以录像带/DVD 等发行的动画。",
+      "difficulty": 3,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0038",
+      "question": "动画“季番”通常指什么？",
+      "options": [
+        "一年播满 52 集",
+        "一季约 12-13 集",
+        "一共只有 1 集",
+        "每周只播出 1 集"
+      ],
+      "answer": 1,
+      "explanation": "季番一般指播出长度约一季、共 12-13 集的动画。",
+      "difficulty": 3,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0039",
+      "question": "《鬼灭之刃》动画主题曲《红莲华》由谁演唱？",
+      "options": [
+        "Aimer",
+        "LiSA",
+        "米津玄师",
+        "泽野弘之"
+      ],
+      "answer": 1,
+      "explanation": "《红莲华》由 LiSA 演唱。",
+      "difficulty": 3,
+      "tags": [
+        "主题曲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0040",
+      "question": "“真相只有一个！”是谁的名台词？",
+      "options": [
+        "金田一",
+        "江户川柯南",
+        "毛利小五郎",
+        "怪盗基德"
+      ],
+      "answer": 1,
+      "explanation": "这是《名侦探柯南》中柯南破案时的经典台词。",
+      "difficulty": 1,
+      "tags": [
+        "名台词"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0041",
+      "question": "《海贼王》中，路飞误食的恶魔果实是哪一颗？",
+      "options": [
+        "橡胶果实",
+        "烧烧果实",
+        "花花果实",
+        "人人果实"
+      ],
+      "answer": 0,
+      "explanation": "路飞误食橡胶果实，身体能像橡胶一样伸缩。",
+      "difficulty": 1,
+      "tags": [
+        "海贼王"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0042",
+      "question": "《海贼王》中，绰号“海贼猎人”的是谁？",
+      "options": [
+        "罗罗诺亚·索隆",
+        "山治",
+        "乌索普",
+        "托尼托尼·乔巴"
+      ],
+      "answer": 0,
+      "explanation": "索隆以“海贼猎人”之名成名，后加入草帽一伙。",
+      "difficulty": 1,
+      "tags": [
+        "海贼王"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0045",
+      "question": "《海贼王》中，哥尔·D·罗杰是在哪座岛被公开处刑的？",
+      "options": [
+        "罗格镇",
+        "香波地群岛",
+        "空岛",
+        "水之都"
+      ],
+      "answer": 0,
+      "explanation": "罗杰在东海罗格镇被处刑，临终之言开启了大海贼时代。",
+      "difficulty": 3,
+      "tags": [
+        "海贼王"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0047",
+      "question": "草帽一伙最早使用的海贼船叫什么？",
+      "options": [
+        "万里阳光号",
+        "黄金梅利号",
+        "雷德·佛斯号",
+        "莫比迪克号"
+      ],
+      "answer": 1,
+      "explanation": "黄金梅利号是草帽一伙最早的船，后来被烧毁。",
+      "difficulty": 2,
+      "tags": [
+        "海贼王"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0049",
+      "question": "《火影忍者》中，漩涡鸣人的父亲是谁？",
+      "options": [
+        "波风水门",
+        "宇智波带土",
+        "自来也",
+        "旗木朔茂"
+      ],
+      "answer": 0,
+      "explanation": "波风水门是四代目火影，也是鸣人的父亲。",
+      "difficulty": 2,
+      "tags": [
+        "火影忍者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0050",
+      "question": "旗木卡卡西的写轮眼来自哪位同伴？",
+      "options": [
+        "宇智波带土",
+        "宇智波鼬",
+        "宇智波止水",
+        "宇智波斑"
+      ],
+      "answer": 0,
+      "explanation": "神无毗桥之战中，带土把一只写轮眼托付给了卡卡西。",
+      "difficulty": 3,
+      "tags": [
+        "火影忍者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0051",
+      "question": "《火影忍者》中，九尾妖狐的名字叫什么？",
+      "options": [
+        "守鹤",
+        "又旅",
+        "九喇嘛",
+        "穆王"
+      ],
+      "answer": 2,
+      "explanation": "九尾的名字是九喇嘛（Kurama）。",
+      "difficulty": 2,
+      "tags": [
+        "火影忍者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0054",
+      "question": "《火影忍者》的漫画作者是谁？",
+      "options": [
+        "岸本齐史",
+        "久保带人",
+        "尾田荣一郎",
+        "岛袋光年"
+      ],
+      "answer": 0,
+      "explanation": "《火影忍者》由岸本齐史创作。",
+      "difficulty": 1,
+      "tags": [
+        "作者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0055",
+      "question": "宇智波鼬的万花筒写轮眼能力不包括下列哪一项？",
+      "options": [
+        "月读",
+        "天照",
+        "须佐能乎",
+        "神威"
+      ],
+      "answer": 3,
+      "explanation": "神威是宇智波带土的万花筒能力；鼬的能力有月读、天照与须佐能乎。",
+      "difficulty": 3,
+      "tags": [
+        "火影忍者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0056",
+      "question": "《死神》中，护廷十三队总队长的全名是？",
+      "options": [
+        "山本元柳斋重国",
+        "朽木白哉",
+        "京乐春水",
+        "蓝染惣右介"
+      ],
+      "answer": 0,
+      "explanation": "山本元柳斋重国是护廷十三队总队长。",
+      "difficulty": 3,
+      "tags": [
+        "死神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0057",
+      "question": "黑崎一护的卍解叫什么名字？",
+      "options": [
+        "天锁斩月",
+        "袖白雪",
+        "镜花水月",
+        "冰轮丸"
+      ],
+      "answer": 0,
+      "explanation": "斩月卍解后为天锁斩月。",
+      "difficulty": 2,
+      "tags": [
+        "死神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0058",
+      "question": "朽木露琪亚的斩魄刀叫什么？",
+      "options": [
+        "袖白雪",
+        "飞梅",
+        "流刃若火",
+        "雀蜂"
+      ],
+      "answer": 0,
+      "explanation": "袖白雪是露琪亚的斩魄刀，号称尸魂界最美。",
+      "difficulty": 3,
+      "tags": [
+        "死神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0059",
+      "question": "蓝染惣右介的斩魄刀叫什么？",
+      "options": [
+        "镜花水月",
+        "村正",
+        "鬼灯丸",
+        "花天狂骨"
+      ],
+      "answer": 0,
+      "explanation": "镜花水月的能力是完全催眠五感。",
+      "difficulty": 2,
+      "tags": [
+        "死神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0060",
+      "question": "《龙珠》中，悟空最代表性的招牌招式是？",
+      "options": [
+        "龟派气功",
+        "雷切",
+        "螺旋丸",
+        "星云锁链"
+      ],
+      "answer": 0,
+      "explanation": "龟派气功（卡梅哈梅哈）由龟仙人传授给悟空。",
+      "difficulty": 1,
+      "tags": [
+        "龙珠"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0061",
+      "question": "集齐多少颗龙珠才能召唤神龙许愿？",
+      "options": [
+        "3 颗",
+        "5 颗",
+        "7 颗",
+        "9 颗"
+      ],
+      "answer": 2,
+      "explanation": "集齐七颗龙珠可召唤神龙。",
+      "difficulty": 1,
+      "tags": [
+        "龙珠"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0062",
+      "question": "《龙珠》中，贝吉塔属于哪个战斗民族？",
+      "options": [
+        "赛亚人",
+        "那美克星人",
+        "地球人",
+        "冰冻恶魔族"
+      ],
+      "answer": 0,
+      "explanation": "贝吉塔是赛亚人王子。",
+      "difficulty": 1,
+      "tags": [
+        "龙珠"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0063",
+      "question": "《龙珠》中，布尔玛家的家族企业叫什么？",
+      "options": [
+        "万能胶囊公司",
+        "龟仙屋",
+        "红缎带军团",
+        "天下第一武道会"
+      ],
+      "answer": 0,
+      "explanation": "布尔玛家经营万能胶囊公司（Capsule Corporation）。",
+      "difficulty": 3,
+      "tags": [
+        "龙珠"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0064",
+      "question": "《进击的巨人》中，三笠的红色围巾是谁送的？",
+      "options": [
+        "艾伦",
+        "阿尔敏",
+        "利威尔",
+        "汉尼斯"
+      ],
+      "answer": 0,
+      "explanation": "艾伦小时候把围巾送给了三笠。",
+      "difficulty": 2,
+      "tags": [
+        "进击的巨人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0065",
+      "question": "《进击的巨人》中，阿妮变身后的巨人类型是？",
+      "options": [
+        "女型巨人",
+        "铠之巨人",
+        "超大型巨人",
+        "兽之巨人"
+      ],
+      "answer": 0,
+      "explanation": "阿妮是女型巨人的持有者。",
+      "difficulty": 3,
+      "tags": [
+        "进击的巨人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0066",
+      "question": "莱纳变身后的巨人被称为什么？",
+      "options": [
+        "铠之巨人",
+        "超大型巨人",
+        "车力巨人",
+        "颚之巨人"
+      ],
+      "answer": 0,
+      "explanation": "莱纳是铠之巨人；超大型巨头是贝尔托特。",
+      "difficulty": 3,
+      "tags": [
+        "进击的巨人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0067",
+      "question": "《进击的巨人》中，调查兵团敬礼时常喊的口号是？",
+      "options": [
+        "献出心脏",
+        "为了和平",
+        "胜利属于人类",
+        "前进吧"
+      ],
+      "answer": 0,
+      "explanation": "调查兵团敬礼时高喊“献出心脏”。",
+      "difficulty": 1,
+      "tags": [
+        "进击的巨人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0068",
+      "question": "《鬼灭之刃》中，灶门炭治郎的妹妹是？",
+      "options": [
+        "灶门祢豆子",
+        "蝴蝶忍",
+        "甘露寺蜜璃",
+        "栗花落香奈乎"
+      ],
+      "answer": 0,
+      "explanation": "祢豆子被无惨变成鬼，但仍保留着理智。",
+      "difficulty": 1,
+      "tags": [
+        "鬼灭之刃"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0069",
+      "question": "我妻善逸使用的是哪种呼吸法？",
+      "options": [
+        "雷之呼吸",
+        "水之呼吸",
+        "炎之呼吸",
+        "风之呼吸"
+      ],
+      "answer": 0,
+      "explanation": "善逸是雷之呼吸的传人，常用一之型霹雳一闪。",
+      "difficulty": 2,
+      "tags": [
+        "鬼灭之刃"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0070",
+      "question": "鬼舞辻无惨手下最强的十二只鬼统称为？",
+      "options": [
+        "十二鬼月",
+        "十二天将",
+        "上弦众",
+        "鬼杀队"
+      ],
+      "answer": 0,
+      "explanation": "十二鬼月分上弦与下弦，眼中刻有数字。",
+      "difficulty": 2,
+      "tags": [
+        "鬼灭之刃"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0071",
+      "question": "鬼杀队中实力最强的柱大约有几位？",
+      "options": [
+        "3 位",
+        "5 位",
+        "9 位",
+        "12 位"
+      ],
+      "answer": 2,
+      "explanation": "鬼杀队共有九柱。",
+      "difficulty": 3,
+      "tags": [
+        "鬼灭之刃"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0072",
+      "question": "《咒术回战》中，两面宿傩共有多少根手指作为特级咒物？",
+      "options": [
+        "10 根",
+        "15 根",
+        "20 根",
+        "25 根"
+      ],
+      "answer": 2,
+      "explanation": "宿傩有二十根手指，被咒术界视作特级咒物。",
+      "difficulty": 2,
+      "tags": [
+        "咒术回战"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0073",
+      "question": "伏黑惠使用的术式叫什么？",
+      "options": [
+        "十种影法术",
+        "无下限术式",
+        "无量空处",
+        "咒灵操术"
+      ],
+      "answer": 0,
+      "explanation": "十种影法术可召唤十种式神。",
+      "difficulty": 3,
+      "tags": [
+        "咒术回战"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0074",
+      "question": "钉崎野蔷薇使用的术式是？",
+      "options": [
+        "刍灵咒法",
+        "十种影法术",
+        "投射咒法",
+        "咒灵操术"
+      ],
+      "answer": 0,
+      "explanation": "钉崎用铁钉与稻草人施展刍灵咒法。",
+      "difficulty": 3,
+      "tags": [
+        "咒术回战"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0075",
+      "question": "《咒术回战》的前传剧场版原名为？",
+      "options": [
+        "咒术回战 0",
+        "咒术回战 怀玉·玉折",
+        "咒术回战 涩谷事变",
+        "咒术回战 死灭回游"
+      ],
+      "answer": 0,
+      "explanation": "《咒术回战 0》以乙骨忧太为主角。",
+      "difficulty": 2,
+      "tags": [
+        "咒术回战"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0076",
+      "question": "《电锯人》中，身为血之恶魔的公安搭档是谁？",
+      "options": [
+        "帕瓦",
+        "玛奇玛",
+        "早川秋",
+        "蕾塞"
+      ],
+      "answer": 0,
+      "explanation": "帕瓦是血之恶魔，和电次、秋同属公安。",
+      "difficulty": 2,
+      "tags": [
+        "电锯人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0077",
+      "question": "《电锯人》中，玛奇玛的真实身份是哪一种恶魔？",
+      "options": [
+        "支配恶魔",
+        "血之恶魔",
+        "枪之恶魔",
+        "暗之恶魔"
+      ],
+      "answer": 0,
+      "explanation": "玛奇玛是支配恶魔。",
+      "difficulty": 3,
+      "tags": [
+        "电锯人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0078",
+      "question": "《电锯人》中，早川秋常借用哪种恶魔的力量？",
+      "options": [
+        "狐狸恶魔",
+        "蝙蝠恶魔",
+        "蛇之恶魔",
+        "永恒恶魔"
+      ],
+      "answer": 0,
+      "explanation": "秋常用狐狸恶魔的力量，代价是身体的一部分被吃掉。",
+      "difficulty": 4,
+      "tags": [
+        "电锯人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0079",
+      "question": "《电锯人》的漫画作者是谁？",
+      "options": [
+        "藤本树",
+        "芥见下下",
+        "吾峠呼世晴",
+        "谏山创"
+      ],
+      "answer": 0,
+      "explanation": "《电锯人》由藤本树创作。",
+      "difficulty": 1,
+      "tags": [
+        "作者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0080",
+      "question": "《间谍过家家》中，阿尼亚的超能力是什么？",
+      "options": [
+        "读心术",
+        "预知未来",
+        "瞬间移动",
+        "隐身"
+      ],
+      "answer": 0,
+      "explanation": "阿尼亚是能听见他人心声的超能力者。",
+      "difficulty": 1,
+      "tags": [
+        "间谍过家家"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0081",
+      "question": "《间谍过家家》中，阿尼亚最喜欢吃的食物是？",
+      "options": [
+        "花生",
+        "苹果",
+        "蛋糕",
+        "纳豆"
+      ],
+      "answer": 0,
+      "explanation": "阿尼亚最爱吃花生。",
+      "difficulty": 2,
+      "tags": [
+        "间谍过家家"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0082",
+      "question": "《间谍过家家》中，劳埃德·福杰对外使用的职业是？",
+      "options": [
+        "精神科医生",
+        "大学教授",
+        "新闻记者",
+        "律师"
+      ],
+      "answer": 0,
+      "explanation": "劳埃德以精神科医生的身份掩护间谍行动。",
+      "difficulty": 3,
+      "tags": [
+        "间谍过家家"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0083",
+      "question": "《间谍过家家》的漫画作者是谁？",
+      "options": [
+        "远藤达哉",
+        "藤本树",
+        "赤坂明",
+        "春场葱"
+      ],
+      "answer": 0,
+      "explanation": "《间谍过家家》由远藤达哉创作。",
+      "difficulty": 2,
+      "tags": [
+        "作者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0084",
+      "question": "《葬送的芙莉莲》中，与芙莉莲一起讨伐魔王的勇者是？",
+      "options": [
+        "辛美尔",
+        "海塔",
+        "艾森",
+        "修塔尔克"
+      ],
+      "answer": 0,
+      "explanation": "辛美尔是勇者小队的勇者，芙莉莲的同伴。",
+      "difficulty": 2,
+      "tags": [
+        "葬送的芙莉莲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0085",
+      "question": "《葬送的芙莉莲》中，芙莉莲收的弟子是谁？",
+      "options": [
+        "菲伦",
+        "尤贝尔",
+        "拉比涅",
+        "赛丽艾"
+      ],
+      "answer": 0,
+      "explanation": "菲伦是芙莉莲的弟子，后来成为一级魔法使。",
+      "difficulty": 2,
+      "tags": [
+        "葬送的芙莉莲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0086",
+      "question": "《葬送的芙莉莲》中，芙莉莲打开宝箱时经常发生什么？",
+      "options": [
+        "被宝箱怪咬住",
+        "宝箱爆炸",
+        "开出神器",
+        "被传送到别处"
+      ],
+      "answer": 0,
+      "explanation": "芙莉莲总会被宝箱怪咬住，是作品的名场面。",
+      "difficulty": 1,
+      "tags": [
+        "葬送的芙莉莲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0087",
+      "question": "《葬送的芙莉莲》中，主持一级魔法使考试的大魔法使是？",
+      "options": [
+        "赛丽艾",
+        "菲伦",
+        "丹肯",
+        "维亚贝鲁"
+      ],
+      "answer": 0,
+      "explanation": "赛丽艾是大陆魔法协会的领导者、活着的传说。",
+      "difficulty": 4,
+      "tags": [
+        "葬送的芙莉莲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0088",
+      "question": "《药屋少女的呢喃》中，女主角叫什么名字？",
+      "options": [
+        "猫猫",
+        "壬氏",
+        "小兰",
+        "子翠"
+      ],
+      "answer": 0,
+      "explanation": "猫猫是熟悉药理的少女。",
+      "difficulty": 1,
+      "tags": [
+        "药屋少女的呢喃"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0089",
+      "question": "《药屋少女的呢喃》中，猫猫最初在后宫担任什么工作？",
+      "options": [
+        "试毒宫女",
+        "御厨",
+        "太医",
+        "侍卫"
+      ],
+      "answer": 0,
+      "explanation": "猫猫以试毒女官的身份进入后宫。",
+      "difficulty": 2,
+      "tags": [
+        "药屋少女的呢喃"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0090",
+      "question": "《【我推的孩子】》中，星野爱所属的偶像团体叫？",
+      "options": [
+        "B 小町",
+        "校服同盟",
+        "青空同盟",
+        "星光少女"
+      ],
+      "answer": 0,
+      "explanation": "星野爱属于偶像团体 B 小町。",
+      "difficulty": 3,
+      "tags": [
+        "我推的孩子"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0091",
+      "question": "《【我推的孩子】》中，星野爱生下的两个孩子是？",
+      "options": [
+        "阿库亚和露比",
+        "阿库亚和加奈",
+        "露比和 MEM",
+        "阿库亚和茜"
+      ],
+      "answer": 0,
+      "explanation": "阿库亚与露比是星野爱所生的龙凤胎。",
+      "difficulty": 2,
+      "tags": [
+        "我推的孩子"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0092",
+      "question": "动画《【我推的孩子】》的主题曲《アイドル》由谁演唱？",
+      "options": [
+        "YOASOBI",
+        "LiSA",
+        "Aimer",
+        "Ado"
+      ],
+      "answer": 0,
+      "explanation": "《アイドル》由 YOASOBI 演唱。",
+      "difficulty": 2,
+      "tags": [
+        "主题曲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0093",
+      "question": "《孤独摇滚！》中，女主角后藤一里的外号是？",
+      "options": [
+        "波奇酱",
+        "喜多酱",
+        "虹夏酱",
+        "凉酱"
+      ],
+      "answer": 0,
+      "explanation": "后藤一里的昵称是“波奇酱”。",
+      "difficulty": 1,
+      "tags": [
+        "孤独摇滚"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0094",
+      "question": "《孤独摇滚！》中，后藤一里在乐队里担任？",
+      "options": [
+        "吉他手",
+        "鼓手",
+        "主唱兼贝斯",
+        "键盘手"
+      ],
+      "answer": 0,
+      "explanation": "波奇是结束乐队的吉他手。",
+      "difficulty": 2,
+      "tags": [
+        "孤独摇滚"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0095",
+      "question": "《孤独摇滚！》中，四人乐队的名字是？",
+      "options": [
+        "结束乐队",
+        "放学后茶会",
+        "少女乐队",
+        "白日梦乐队"
+      ],
+      "answer": 0,
+      "explanation": "乐队名为“结束乐队”（結束バンド）。",
+      "difficulty": 3,
+      "tags": [
+        "孤独摇滚"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0096",
+      "question": "《莉可丽丝》中，两位主角工作的咖啡店叫？",
+      "options": [
+        "LycoReco",
+        "Rabbit House",
+        "芳文堂",
+        "木漏日咖啡"
+      ],
+      "answer": 0,
+      "explanation": "锦木千束与井之上泷奈在 LycoReco 咖啡店工作。",
+      "difficulty": 2,
+      "tags": [
+        "莉可丽丝"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0097",
+      "question": "《辉夜大小姐想让我告白》中，学生会会长的名字是？",
+      "options": [
+        "白银御行",
+        "石上优",
+        "藤原千花",
+        "早坂爱"
+      ],
+      "answer": 0,
+      "explanation": "白银御行是秀知院学园的学生会会长。",
+      "difficulty": 2,
+      "tags": [
+        "辉夜大小姐"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0098",
+      "question": "《辉夜大小姐想让我告白》中，四宫辉夜身边的女仆是？",
+      "options": [
+        "早坂爱",
+        "藤原千花",
+        "柏木渚",
+        "伊井野弥子"
+      ],
+      "answer": 0,
+      "explanation": "早坂爱是四宫家的女仆，也是辉夜的挚友。",
+      "difficulty": 3,
+      "tags": [
+        "辉夜大小姐"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0099",
+      "question": "《Re:从零开始的异世界生活》中，菜月昴的特殊能力是？",
+      "options": [
+        "死亡回归",
+        "时间停止",
+        "读心术",
+        "瞬间移动"
+      ],
+      "answer": 0,
+      "explanation": "昴每次死亡后都会回到某个存档点。",
+      "difficulty": 1,
+      "tags": [
+        "Re:0"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0100",
+      "question": "《Re:从零开始的异世界生活》中，蓝发女仆姐妹是雷姆和谁？",
+      "options": [
+        "拉姆",
+        "爱蜜莉雅",
+        "碧翠丝",
+        "安娜塔西亚"
+      ],
+      "answer": 0,
+      "explanation": "拉姆是姐姐，雷姆是妹妹。",
+      "difficulty": 1,
+      "tags": [
+        "Re:0"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0101",
+      "question": "《刀剑神域》中，SAO 篇那座浮在空中的百层城堡叫？",
+      "options": [
+        "艾恩葛朗特",
+        "阿尔普海姆",
+        "Underworld",
+        "卡瑟德拉尔"
+      ],
+      "answer": 0,
+      "explanation": "艾恩葛朗特是 SAO 篇的百层浮空城。",
+      "difficulty": 2,
+      "tags": [
+        "刀剑神域"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0102",
+      "question": "《刀剑神域》中，桐人的恋人兼搭档是谁？",
+      "options": [
+        "结城明日奈",
+        "西莉卡",
+        "莉兹贝特",
+        "朝田诗乃"
+      ],
+      "answer": 0,
+      "explanation": "亚丝娜与桐人在 SAO 中相识并成为恋人。",
+      "difficulty": 1,
+      "tags": [
+        "刀剑神域"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0103",
+      "question": "《命运石之门》中，冈部伦太郎称呼牧濑红莉栖的昵称是？",
+      "options": [
+        "助手",
+        "嘟嘟噜",
+        "打工战士",
+        "凤凰院"
+      ],
+      "answer": 0,
+      "explanation": "冈部总叫红莉栖“助手”。",
+      "difficulty": 2,
+      "tags": [
+        "命运石之门"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0104",
+      "question": "《命运石之门》中，冈部伦太郎给自己起的狂妄称号是？",
+      "options": [
+        "凤凰院凶真",
+        "疯狂科学家",
+        "时间领主",
+        "流浪剑客"
+      ],
+      "answer": 0,
+      "explanation": "冈部自称“凤凰院凶真”，中二味十足。",
+      "difficulty": 2,
+      "tags": [
+        "命运石之门"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0105",
+      "question": "《CLANNAD》中，贯穿全作、古河渚最爱的歌曲是？",
+      "options": [
+        "团子大家族",
+        "小星星",
+        "雪之少女",
+        "鸟之诗"
+      ],
+      "answer": 0,
+      "explanation": "《团子大家族》是《CLANNAD》的代表曲。",
+      "difficulty": 2,
+      "tags": [
+        "CLANNAD"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0106",
+      "question": "《CLANNAD》的男主角叫什么名字？",
+      "options": [
+        "冈崎朋也",
+        "春原阳平",
+        "芳野佑介",
+        "伊吹风子"
+      ],
+      "answer": 0,
+      "explanation": "冈崎朋也是《CLANNAD》的男主角。",
+      "difficulty": 2,
+      "tags": [
+        "CLANNAD"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0107",
+      "question": "《凉宫春日的忧郁》中，凉宫春日成立的社团叫？",
+      "options": [
+        "SOS 团",
+        "轻音部",
+        "古典部",
+        "侍奉部"
+      ],
+      "answer": 0,
+      "explanation": "SOS 团是凉宫春日创办的社团。",
+      "difficulty": 2,
+      "tags": [
+        "凉宫春日"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0108",
+      "question": "《凉宫春日的忧郁》中，被粉丝称为“大萌神”的是谁？",
+      "options": [
+        "长门有希",
+        "凉宫春日",
+        "朝比奈实玖瑠",
+        "朝仓凉子"
+      ],
+      "answer": 0,
+      "explanation": "长门有希是沉默寡言的外星人少女，被粉丝称为大萌神。",
+      "difficulty": 3,
+      "tags": [
+        "凉宫春日"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0109",
+      "question": "《轻音少女》中，平泽唯在轻音部负责演奏什么乐器？",
+      "options": [
+        "吉他",
+        "贝斯",
+        "鼓",
+        "键盘"
+      ],
+      "answer": 0,
+      "explanation": "平泽唯是轻音部的吉他手。",
+      "difficulty": 1,
+      "tags": [
+        "轻音少女"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0110",
+      "question": "《轻音少女》中，轻音部所在的高中是哪一所？",
+      "options": [
+        "樱丘高中",
+        "北宇治高中",
+        "总武高中",
+        "秀知院学园"
+      ],
+      "answer": 0,
+      "explanation": "轻音部位于樱丘高中。",
+      "difficulty": 4,
+      "tags": [
+        "轻音少女"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0111",
+      "question": "《全职猎人》中，小杰出海寻找的父亲叫什么？",
+      "options": [
+        "金·富力士",
+        "席巴·揍敌客",
+        "凯特",
+        "雷欧力"
+      ],
+      "answer": 0,
+      "explanation": "小杰出海是为了寻找父亲金·富力士。",
+      "difficulty": 2,
+      "tags": [
+        "全职猎人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0112",
+      "question": "《全职猎人》中的超能力体系叫什么？",
+      "options": [
+        "念能力",
+        "查克拉",
+        "灵压",
+        "咒力"
+      ],
+      "answer": 0,
+      "explanation": "念能力分为强化系、放出系等六大系。",
+      "difficulty": 2,
+      "tags": [
+        "全职猎人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0113",
+      "question": "《全职猎人》的漫画作者是谁？",
+      "options": [
+        "富坚义博",
+        "井上雄彦",
+        "高桥留美子",
+        "荒木飞吕彦"
+      ],
+      "answer": 0,
+      "explanation": "富坚义博创作了《全职猎人》和《幽游白书》。",
+      "difficulty": 2,
+      "tags": [
+        "作者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0114",
+      "question": "《浪客剑心》中，绯村剑心使用的刀有什么特点？",
+      "options": [
+        "逆刃刀",
+        "双短刀",
+        "木刀",
+        "巨型大剑"
+      ],
+      "answer": 0,
+      "explanation": "剑心使用刃口朝反方向的逆刃刀，发誓不再杀人。",
+      "difficulty": 3,
+      "tags": [
+        "浪客剑心"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0115",
+      "question": "《排球少年！！》中，乌野高中排球部的王牌主攻手是？",
+      "options": [
+        "东峰旭",
+        "日向翔阳",
+        "影山飞雄",
+        "月岛萤"
+      ],
+      "answer": 0,
+      "explanation": "东峰旭是乌野的王牌主攻手。",
+      "difficulty": 4,
+      "tags": [
+        "排球少年"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0116",
+      "question": "《排球少年！！》中，日向与影山配合的绝技被称作？",
+      "options": [
+        "怪人速攻",
+        "流星扣杀",
+        "双人拦网",
+        "旋风发球"
+      ],
+      "answer": 0,
+      "explanation": "两人的快攻被对手称为“怪人速攻”。",
+      "difficulty": 3,
+      "tags": [
+        "排球少年"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0117",
+      "question": "《黑子的篮球》中，黑子哲也被称为？",
+      "options": [
+        "幻之第六人",
+        "天才控卫",
+        "最强得分手",
+        "超级新人"
+      ],
+      "answer": 0,
+      "explanation": "黑子是帝光中学“奇迹世代”之外的幻之第六人。",
+      "difficulty": 2,
+      "tags": [
+        "黑子的篮球"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0118",
+      "question": "《网球王子》中，越前龙马就读于哪所学校？",
+      "options": [
+        "青春学园",
+        "立海大附属",
+        "冰帝学园",
+        "四天宝寺"
+      ],
+      "answer": 0,
+      "explanation": "越前龙马是青春学园一年级正选。",
+      "difficulty": 2,
+      "tags": [
+        "网球王子"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0119",
+      "question": "《黑执事》中，凡多姆海恩家的执事是谁？",
+      "options": [
+        "塞巴斯蒂安",
+        "格雷",
+        "梅琳",
+        "菲尼安"
+      ],
+      "answer": 0,
+      "explanation": "塞巴斯蒂安是夏尔的恶魔执事。",
+      "difficulty": 2,
+      "tags": [
+        "黑执事"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0120",
+      "question": "《新世纪福音战士》中，绫波丽驾驶的机体是？",
+      "options": [
+        "零号机",
+        "初号机",
+        "二号机",
+        "三号机"
+      ],
+      "answer": 0,
+      "explanation": "绫波丽驾驶零号机，明日香驾驶二号机。",
+      "difficulty": 2,
+      "tags": [
+        "EVA"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0121",
+      "question": "《新世纪福音战士》TV 版中，明日香的全名是？",
+      "options": [
+        "惣流·明日香·兰格雷",
+        "式波·明日香·兰格雷",
+        "惣流·明日香·绫波",
+        "明日香·兰格雷"
+      ],
+      "answer": 0,
+      "explanation": "TV 版为惣流·明日香·兰格雷，新剧场版改名为式波。",
+      "difficulty": 4,
+      "tags": [
+        "EVA"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0122",
+      "question": "初代《机动战士高达》中，阿姆罗·雷驾驶的机体是？",
+      "options": [
+        "RX-78-2 高达",
+        "量产型扎古 II",
+        "夏亚专用扎古 II",
+        "老虎特装型"
+      ],
+      "answer": 0,
+      "explanation": "阿姆罗驾驶的是 RX-78-2 高达。",
+      "difficulty": 2,
+      "tags": [
+        "高达"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0123",
+      "question": "高达系列中，被称为“红色彗星”的驾驶员是？",
+      "options": [
+        "夏亚·阿兹纳布尔",
+        "阿姆罗·雷",
+        "卡缪·维丹",
+        "杰多·阿西塔"
+      ],
+      "answer": 0,
+      "explanation": "夏亚因红色扎古的惊人速度被称为“红色彗星”。",
+      "difficulty": 2,
+      "tags": [
+        "高达"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0124",
+      "question": "《机动战士高达 水星的魔女》中，斯莱塔就读的学园是？",
+      "options": [
+        "阿斯提卡西亚学园",
+        "阿姆斯特朗学园",
+        "米德加尔学园",
+        "圣阿格尼丝学园"
+      ],
+      "answer": 0,
+      "explanation": "斯莱塔入读阿斯提卡西亚高等专门学园。",
+      "difficulty": 4,
+      "tags": [
+        "高达"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0125",
+      "question": "《叛逆的鲁路修》中，鲁路修从 C.C. 处得到的力量叫？",
+      "options": [
+        "Geass",
+        "念能力",
+        "魔法回路",
+        "星灵魔法"
+      ],
+      "answer": 0,
+      "explanation": "Geass 是 C.C. 与鲁路修契约赋予的“王之力”。",
+      "difficulty": 2,
+      "tags": [
+        "鲁路修"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0126",
+      "question": "《叛逆的鲁路修》中，鲁路修率领的反抗组织名叫？",
+      "options": [
+        "黑色骑士团",
+        "幻影旅团",
+        "天人",
+        "晓之帝国"
+      ],
+      "answer": 0,
+      "explanation": "黑色骑士团是对抗神圣布里塔尼亚帝国的组织。",
+      "difficulty": 2,
+      "tags": [
+        "鲁路修"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0127",
+      "question": "《天元突破红莲螺岩》中，主角西蒙的结义大哥是谁？",
+      "options": [
+        "卡米那",
+        "维拉尔",
+        "罗杰诺姆",
+        "尼阿"
+      ],
+      "answer": 0,
+      "explanation": "卡米那是西蒙的结义大哥，教会他依靠自己。",
+      "difficulty": 3,
+      "tags": [
+        "天元突破"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0128",
+      "question": "《斩服少女》中，缠流子穿着的“神衣”叫什么？",
+      "options": [
+        "鲜血",
+        "纯洁",
+        "战维",
+        "片太刀剪"
+      ],
+      "answer": 0,
+      "explanation": "神衣“鲜血”是缠流子的战斗服。",
+      "difficulty": 3,
+      "tags": [
+        "斩服少女"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0129",
+      "question": "《魔法少女小圆》中，引导少女签订契约的谜之生物叫？",
+      "options": [
+        "丘比",
+        "摩可拿",
+        "定春",
+        "比鲁斯"
+      ],
+      "answer": 0,
+      "explanation": "丘比（Kyubey）与少女签订契约，制造魔法少女。",
+      "difficulty": 1,
+      "tags": [
+        "魔法少女小圆"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0130",
+      "question": "《魔法少女小圆》中，晓美焰的能力与什么有关？",
+      "options": [
+        "时间操作",
+        "火焰操控",
+        "治愈魔法",
+        "预知未来"
+      ],
+      "answer": 0,
+      "explanation": "晓美焰能操纵时间，为了拯救小圆反复回到过去。",
+      "difficulty": 3,
+      "tags": [
+        "魔法少女小圆"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0131",
+      "question": "《魔法少女小圆》的脚本（系列构成）是谁？",
+      "options": [
+        "虚渊玄",
+        "新房昭之",
+        "梶浦由记",
+        "苍树梅"
+      ],
+      "answer": 0,
+      "explanation": "虚渊玄负责脚本，新房昭之执导，梶浦由记配乐，苍树梅负责原案。",
+      "difficulty": 4,
+      "tags": [
+        "魔法少女小圆"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0132",
+      "question": "《Fate/stay night》中，Saber 的真名是？",
+      "options": [
+        "阿尔托莉雅·潘德拉贡",
+        "贞德·达尔克",
+        "尼禄·克劳狄乌斯",
+        "美狄亚·科尔基斯"
+      ],
+      "answer": 0,
+      "explanation": "Saber 的真名是亚瑟王阿尔托莉雅·潘德拉贡。",
+      "difficulty": 2,
+      "tags": [
+        "Fate"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0133",
+      "question": "Fate 系列中，围绕能实现愿望的“圣杯”展开的仪式叫？",
+      "options": [
+        "圣杯战争",
+        "魔女狩猎",
+        "大逃杀",
+        "武斗大会"
+      ],
+      "answer": 0,
+      "explanation": "七位御主召唤七位从者，争夺圣杯。",
+      "difficulty": 2,
+      "tags": [
+        "Fate"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0134",
+      "question": "《Fate/stay night》中，卫宫士郎的养父是谁？",
+      "options": [
+        "卫宫切嗣",
+        "言峰绮礼",
+        "远坂时臣",
+        "间桐脏砚"
+      ],
+      "answer": 0,
+      "explanation": "卫宫切嗣在大火中救下士郎并收养了他。",
+      "difficulty": 3,
+      "tags": [
+        "Fate"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0135",
+      "question": "《物语系列》中，阿良良木历身边的吸血鬼少女是？",
+      "options": [
+        "忍野忍",
+        "战场原黑仪",
+        "八九寺真宵",
+        "千石抚子"
+      ],
+      "answer": 0,
+      "explanation": "忍野忍是被夺走名字与力量的吸血鬼。",
+      "difficulty": 3,
+      "tags": [
+        "物语系列"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0136",
+      "question": "《物语系列》的原作者和动画监督分别是？",
+      "options": [
+        "西尾维新、新房昭之",
+        "奈须蘑菇、虚渊玄",
+        "米泽穗信、武本康弘",
+        "川原砾、伊藤智彦"
+      ],
+      "answer": 0,
+      "explanation": "《物语系列》由西尾维新原作，SHAFT 的新房昭之执导。",
+      "difficulty": 4,
+      "tags": [
+        "物语系列"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0137",
+      "question": "《冰菓》中，千反田爱瑠的口头禅是？",
+      "options": [
+        "我很好奇",
+        "真相只有一个",
+        "喵帕斯",
+        "我很在意"
+      ],
+      "answer": 0,
+      "explanation": "“我很好奇！”是千反田的标志性台词。",
+      "difficulty": 1,
+      "tags": [
+        "冰菓"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0138",
+      "question": "《冰菓》的 TV 动画由哪家公司制作？",
+      "options": [
+        "京都动画",
+        "MAPPA",
+        "P.A.WORKS",
+        "J.C.STAFF"
+      ],
+      "answer": 0,
+      "explanation": "《冰菓》是京都动画的作品。",
+      "difficulty": 2,
+      "tags": [
+        "制作公司"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0139",
+      "question": "《四月是你的谎言》中，宫园薰演奏的乐器是？",
+      "options": [
+        "小提琴",
+        "钢琴",
+        "长笛",
+        "架子鼓"
+      ],
+      "answer": 0,
+      "explanation": "有马公生弹钢琴，宫园薰拉小提琴。",
+      "difficulty": 2,
+      "tags": [
+        "四月是你的谎言"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0140",
+      "question": "《未闻花名》中，仁太等人小时候结成的秘密组织叫？",
+      "options": [
+        "超和平 Busters",
+        "SOS 团（凉宫春日）",
+        "邻人部（春物）",
+        "古籍研究社（冰菓）"
+      ],
+      "answer": 0,
+      "explanation": "超和平 Busters 是六人童年时组成的组织。",
+      "difficulty": 3,
+      "tags": [
+        "未闻花名"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0141",
+      "question": "《白色相簿2》中，小木曾雪菜与冬马和纱都喜欢的男主角是？",
+      "options": [
+        "北原春希",
+        "藤井冬弥",
+        "高须龙儿",
+        "冈崎朋也"
+      ],
+      "answer": 0,
+      "explanation": "北原春希是三人纠葛的中心。",
+      "difficulty": 3,
+      "tags": [
+        "白色相簿2"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0142",
+      "question": "《四月是你的谎言》中，有马公生演奏的乐器是？",
+      "options": [
+        "钢琴",
+        "小提琴",
+        "长笛",
+        "大提琴"
+      ],
+      "answer": 0,
+      "explanation": "有马公生是天才钢琴少年。",
+      "difficulty": 1,
+      "tags": [
+        "四月是你的谎言"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0143",
+      "question": "《夏目友人帐》中，猫咪老师的真身是？",
+      "options": [
+        "斑",
+        "狐狸",
+        "狛犬",
+        "狸猫"
+      ],
+      "answer": 0,
+      "explanation": "猫咪老师真身是强大的妖怪“斑”。",
+      "difficulty": 3,
+      "tags": [
+        "夏目友人帐"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0144",
+      "question": "《夏目友人帐》的漫画原作者是？",
+      "options": [
+        "绿川幸",
+        "漆原友纪",
+        "新海诚",
+        "细田守"
+      ],
+      "answer": 0,
+      "explanation": "《夏目友人帐》由绿川幸创作。",
+      "difficulty": 3,
+      "tags": [
+        "作者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0145",
+      "question": "《虫师》中，能看见并处理“虫”的主角是？",
+      "options": [
+        "银古",
+        "夏目贵志",
+        "冈崎朋也",
+        "音无结弦"
+      ],
+      "answer": 0,
+      "explanation": "银古是一名四处游历的虫师。",
+      "difficulty": 3,
+      "tags": [
+        "虫师"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0146",
+      "question": "《攻壳机动队》中，公安九课的核心人物是谁？",
+      "options": [
+        "草薙素子",
+        "巴特",
+        "荒卷大辅",
+        "塔奇克马"
+      ],
+      "answer": 0,
+      "explanation": "草薙素子是全身义体化的公安九课少佐。",
+      "difficulty": 3,
+      "tags": [
+        "攻壳机动队"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0147",
+      "question": "《星际牛仔》中，斯派克驾驶的飞船叫什么？",
+      "options": [
+        "剑鱼 II",
+        "红莲螺岩",
+        "千阳号",
+        "企业号"
+      ],
+      "answer": 0,
+      "explanation": "斯派克驾驶的飞船是剑鱼 II（Swordfish II）。",
+      "difficulty": 4,
+      "tags": [
+        "星际牛仔"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0148",
+      "question": "《星际牛仔》中，斯派克·斯皮格尔的一只眼睛有什么特殊之处？",
+      "options": [
+        "是义眼",
+        "能夜视",
+        "是写轮眼",
+        "看不见颜色"
+      ],
+      "answer": 0,
+      "explanation": "他的左眼是义眼，看到的只有过去的影像。",
+      "difficulty": 4,
+      "tags": [
+        "星际牛仔"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0149",
+      "question": "《我的英雄学院》中，绿谷出久继承的能力叫什么？",
+      "options": [
+        "One For All",
+        "All For One",
+        "个性消除",
+        "爆破"
+      ],
+      "answer": 0,
+      "explanation": "欧尔麦特把“One For All”传给了绿谷出久。",
+      "difficulty": 2,
+      "tags": [
+        "我的英雄学院"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0150",
+      "question": "《我的英雄学院》中，欧尔麦特的真实姓名是？",
+      "options": [
+        "八木俊典",
+        "绿谷出久",
+        "爆豪胜己",
+        "通形百万"
+      ],
+      "answer": 0,
+      "explanation": "欧尔麦特的真名是八木俊典。",
+      "difficulty": 4,
+      "tags": [
+        "我的英雄学院"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0151",
+      "question": "《妖精的尾巴》中，纳兹使用的魔法属于哪种属性？",
+      "options": [
+        "火之灭龙魔法",
+        "冰之造型魔法",
+        "星灵魔法",
+        "换装魔法"
+      ],
+      "answer": 0,
+      "explanation": "纳兹是火之灭龙魔导士。",
+      "difficulty": 2,
+      "tags": [
+        "妖精的尾巴"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0152",
+      "question": "《七大罪》中，主角梅利奥达斯背负的是哪一宗罪？",
+      "options": [
+        "愤怒之罪",
+        "嫉妒之罪",
+        "贪婪之罪",
+        "色欲之罪"
+      ],
+      "answer": 0,
+      "explanation": "梅利奥达斯是“愤怒之罪”的罪人。",
+      "difficulty": 2,
+      "tags": [
+        "七大罪"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0153",
+      "question": "《东京喰种》中，金木研经历手术后变成了什么？",
+      "options": [
+        "喰种",
+        "巨人",
+        "虚",
+        "恶魔"
+      ],
+      "answer": 0,
+      "explanation": "金木研被移植了喰种的内脏，成为半喰种。",
+      "difficulty": 2,
+      "tags": [
+        "东京喰种"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0154",
+      "question": "《寄生兽》中，寄生在泉新一右手的生物叫什么？",
+      "options": [
+        "米奇",
+        "帕克",
+        "丘比",
+        "波奇塔"
+      ],
+      "answer": 0,
+      "explanation": "寄生在新一右手的生物被他取名为“米奇”（Migi，右）。",
+      "difficulty": 2,
+      "tags": [
+        "寄生兽"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0155",
+      "question": "《一拳超人》中，埼玉成为英雄后最大的烦恼是？",
+      "options": [
+        "太强而感到无聊",
+        "没人认识他",
+        "找不到工作",
+        "头发太长"
+      ],
+      "answer": 0,
+      "explanation": "埼玉常抱怨“太强了，反而很无聊”。",
+      "difficulty": 2,
+      "tags": [
+        "一拳超人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0156",
+      "question": "《一拳超人》中，称埼玉为师父的改造人是谁？",
+      "options": [
+        "杰诺斯",
+        "饿狼",
+        "音速的索尼克",
+        "甜心假面"
+      ],
+      "answer": 0,
+      "explanation": "杰诺斯是埼玉的弟子兼室友。",
+      "difficulty": 2,
+      "tags": [
+        "一拳超人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0157",
+      "question": "大友克洋的动画电影《阿基拉》中，故事发生在哪座城市？",
+      "options": [
+        "新东京",
+        "旧东京",
+        "大阪",
+        "京都"
+      ],
+      "answer": 0,
+      "explanation": "《阿基拉》的舞台是 2019 年的新东京。",
+      "difficulty": 4,
+      "tags": [
+        "剧场版"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0158",
+      "question": "《混沌武士》中，无幻、仁和风三人一路寻找的是？",
+      "options": [
+        "向日葵香味的武士",
+        "传说中的宝藏",
+        "失落的王宫",
+        "邪恶的大魔王"
+      ],
+      "answer": 0,
+      "explanation": "三人踏上寻找“向日葵香味的武士”的旅程。",
+      "difficulty": 4,
+      "tags": [
+        "混沌武士"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0159",
+      "question": "《魔法少女小圆》中，巴麻美战斗时使用的武器是？",
+      "options": [
+        "火枪",
+        "长弓",
+        "长枪",
+        "流星锤"
+      ],
+      "answer": 0,
+      "explanation": "巴麻美用魔法变出大量火枪作战。",
+      "difficulty": 4,
+      "tags": [
+        "魔法少女小圆"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0160",
+      "question": "《魔法少女小圆》中，少女成为魔法少女时付出的代价是？",
+      "options": [
+        "灵魂被抽离制成宝石",
+        "失去此前全部记忆",
+        "剩余寿命直接减半",
+        "当场堕落成为魔女"
+      ],
+      "answer": 0,
+      "explanation": "丘比把少女的灵魂抽出体外，制成灵魂宝石。",
+      "difficulty": 3,
+      "tags": [
+        "魔法少女小圆"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0161",
+      "question": "动画电影《哪吒之魔童闹海》的导演是谁？",
+      "options": [
+        "饺子",
+        "田晓鹏",
+        "孙海鹏",
+        "赵霁"
+      ],
+      "answer": 0,
+      "explanation": "《哪吒之魔童闹海》由饺子（杨宇）执导。",
+      "difficulty": 2,
+      "tags": [
+        "国产动画"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0164",
+      "question": "动画电影《白蛇：缘起》由哪家公司制作？",
+      "options": [
+        "追光动画",
+        "玄机科技",
+        "若森数字",
+        "艺画开天"
+      ],
+      "answer": 0,
+      "explanation": "《白蛇：缘起》是追光动画的作品。",
+      "difficulty": 3,
+      "tags": [
+        "国产动画"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0165",
+      "question": "动画电影《长安三万里》的主人公是高适和哪位诗人？",
+      "options": [
+        "李白",
+        "杜甫",
+        "王维",
+        "白居易"
+      ],
+      "answer": 0,
+      "explanation": "影片以高适的视角讲述他与李白的相识与人生。",
+      "difficulty": 2,
+      "tags": [
+        "国产动画"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0167",
+      "question": "动画电影《雄狮少年》的导演是谁？",
+      "options": [
+        "孙海鹏",
+        "田晓鹏",
+        "赵霁",
+        "何小疯"
+      ],
+      "answer": 0,
+      "explanation": "《雄狮少年》由孙海鹏执导。",
+      "difficulty": 4,
+      "tags": [
+        "国产动画"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0168",
+      "question": "动画短片集《中国奇谭》由哪家制片厂出品？",
+      "options": [
+        "上海美术电影制片厂",
+        "追光动画",
+        "玄机科技",
+        "好传动画"
+      ],
+      "answer": 0,
+      "explanation": "《中国奇谭》由上海美术电影制片厂等联合出品。",
+      "difficulty": 3,
+      "tags": [
+        "国产动画"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0169",
+      "question": "经典动画《大闹天宫》的导演是谁？",
+      "options": [
+        "万籁鸣",
+        "特伟",
+        "靳夕",
+        "胡进庆"
+      ],
+      "answer": 0,
+      "explanation": "《大闹天宫》由万籁鸣执导，是上海美影厂的巅峰之作。",
+      "difficulty": 4,
+      "tags": [
+        "国产动画"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0170",
+      "question": "1979 年动画电影《哪吒闹海》由哪家制片厂出品？",
+      "options": [
+        "上海美术电影制片厂",
+        "长春电影制片厂",
+        "八一电影制片厂",
+        "北京电影制片厂"
+      ],
+      "answer": 0,
+      "explanation": "《哪吒闹海》是上海美术电影制片厂 1979 年的作品。",
+      "difficulty": 3,
+      "tags": [
+        "国产动画"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0171",
+      "question": "剪纸动画《葫芦兄弟》的导演是谁？",
+      "options": [
+        "胡进庆",
+        "万籁鸣",
+        "戴铁郎",
+        "严定宪"
+      ],
+      "answer": 0,
+      "explanation": "《葫芦兄弟》由胡进庆执导，采用剪纸动画形式。",
+      "difficulty": 4,
+      "tags": [
+        "国产动画"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0173",
+      "question": "动画《舒克和贝塔》改编自谁的同名童话？",
+      "options": [
+        "郑渊洁",
+        "张天翼",
+        "叶圣陶",
+        "严文井"
+      ],
+      "answer": 0,
+      "explanation": "《舒克和贝塔》出自郑渊洁的童话。",
+      "difficulty": 3,
+      "tags": [
+        "国产动画"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0174",
+      "question": "动画《喜羊羊与灰太狼》的制作公司是？",
+      "options": [
+        "原创动力",
+        "奥飞娱乐",
+        "方特动漫",
+        "玄机科技"
+      ],
+      "answer": 0,
+      "explanation": "《喜羊羊与灰太狼》由广东原创动力文化传播有限公司制作。",
+      "difficulty": 3,
+      "tags": [
+        "国产动画"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0175",
+      "question": "动画《熊出没》系列由哪家公司出品？",
+      "options": [
+        "华强方特",
+        "原创动力",
+        "奥飞娱乐",
+        "追光动画"
+      ],
+      "answer": 0,
+      "explanation": "《熊出没》由华强方特（深圳华强数字动漫）出品。",
+      "difficulty": 2,
+      "tags": [
+        "国产动画"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0177",
+      "question": "《狐妖小红娘》中，男主角白月初的身份是？",
+      "options": [
+        "道士",
+        "律师",
+        "医生",
+        "学生"
+      ],
+      "answer": 0,
+      "explanation": "白月初是一气道盟的道士，贪吃又爱财。",
+      "difficulty": 3,
+      "tags": [
+        "国漫"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0180",
+      "question": "国产动画《灵笼》由哪家公司制作？",
+      "options": [
+        "艺画开天",
+        "玄机科技",
+        "好传动画",
+        "绘梦动画"
+      ],
+      "answer": 0,
+      "explanation": "《灵笼》由艺画开天制作。",
+      "difficulty": 3,
+      "tags": [
+        "国产动画"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0181",
+      "question": "《时光代理人》中，程小时的特殊能力是？",
+      "options": [
+        "进入照片世界",
+        "时间暂停",
+        "读心术",
+        "预知未来"
+      ],
+      "answer": 0,
+      "explanation": "程小时能进入照片中的世界并附身拍摄者。",
+      "difficulty": 3,
+      "tags": [
+        "国产动画"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0182",
+      "question": "动画《雾山五行》的导演是谁？",
+      "options": [
+        "林魂",
+        "何小疯",
+        "李豪凌",
+        "RC"
+      ],
+      "answer": 0,
+      "explanation": "《雾山五行》由林魂执导，水墨武侠风格鲜明。",
+      "difficulty": 4,
+      "tags": [
+        "国产动画"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0184",
+      "question": "《刺客伍六七》的导演兼主角配音是谁？",
+      "options": [
+        "何小疯",
+        "林魂",
+        "李豪凌",
+        "MTJJ"
+      ],
+      "answer": 0,
+      "explanation": "何小疯是《刺客伍六七》的导演，也为伍六七配音。",
+      "difficulty": 3,
+      "tags": [
+        "国产动画"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0186",
+      "question": "吉卜力工作室除了宫崎骏，另一位核心导演是谁？",
+      "options": [
+        "高畑勋",
+        "细田守",
+        "新海诚",
+        "今敏"
+      ],
+      "answer": 0,
+      "explanation": "吉卜力由宫崎骏与高畑勋等人共同创立。",
+      "difficulty": 2,
+      "tags": [
+        "吉卜力"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0187",
+      "question": "《龙猫》中，草壁家搬到乡下的原因是什么？",
+      "options": [
+        "母亲住院疗养",
+        "父亲出国工作",
+        "照顾外婆",
+        "躲避台风"
+      ],
+      "answer": 0,
+      "explanation": "母亲在疗养院住院，姐妹俩搬去乡下方便探望。",
+      "difficulty": 3,
+      "tags": [
+        "吉卜力"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0188",
+      "question": "《天空之城》中，漂浮在空中的理想国叫什么？",
+      "options": [
+        "拉普达",
+        "亚特兰蒂斯",
+        "艾恩葛朗特",
+        "阿瓦隆"
+      ],
+      "answer": 0,
+      "explanation": "天空之城名为拉普达（Laputa）。",
+      "difficulty": 2,
+      "tags": [
+        "吉卜力"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0189",
+      "question": "《风之谷》的女主角叫什么名字？",
+      "options": [
+        "娜乌西卡",
+        "珊",
+        "琪琪",
+        "苏菲"
+      ],
+      "answer": 0,
+      "explanation": "娜乌西卡是风之谷的公主，能与王虫沟通。",
+      "difficulty": 2,
+      "tags": [
+        "吉卜力"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0190",
+      "question": "《哈尔的移动城堡》中，被诅咒变成老婆婆的少女是？",
+      "options": [
+        "苏菲",
+        "琪琪",
+        "千寻",
+        "波妞"
+      ],
+      "answer": 0,
+      "explanation": "苏菲被荒野女巫施咒变成了 90 岁的老婆婆。",
+      "difficulty": 2,
+      "tags": [
+        "吉卜力"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0191",
+      "question": "《魔女宅急便》中，琪琪外出修行时骑的是什么？",
+      "options": [
+        "扫帚",
+        "自行车",
+        "飞毯",
+        "小船"
+      ],
+      "answer": 0,
+      "explanation": "魔女琪琪骑着扫帚进行独立修行。",
+      "difficulty": 1,
+      "tags": [
+        "吉卜力"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0192",
+      "question": "《红猪》的主角原本是一名飞行员，他变成了什么模样？",
+      "options": [
+        "猪",
+        "狼",
+        "山羊",
+        "熊"
+      ],
+      "answer": 0,
+      "explanation": "主角因诅咒变成了猪，自嘲为“红猪”。",
+      "difficulty": 3,
+      "tags": [
+        "吉卜力"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0193",
+      "question": "宫崎骏哪部作品以航空工程师堀越二郎为原型？",
+      "options": [
+        "起风了",
+        "风之谷",
+        "天空之城",
+        "红猪"
+      ],
+      "answer": 0,
+      "explanation": "《起风了》主角原型是零式战机设计者堀越二郎。",
+      "difficulty": 3,
+      "tags": [
+        "吉卜力"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0194",
+      "question": "《萤火虫之墓》的导演是谁？",
+      "options": [
+        "高畑勋",
+        "宫崎骏",
+        "细田守",
+        "今敏"
+      ],
+      "answer": 0,
+      "explanation": "《萤火虫之墓》由高畑勋执导。",
+      "difficulty": 3,
+      "tags": [
+        "吉卜力"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0195",
+      "question": "《悬崖上的金鱼姬》中，波妞原本是什么样子？",
+      "options": [
+        "金鱼",
+        "章鱼",
+        "海豚",
+        "珊瑚精灵"
+      ],
+      "answer": 0,
+      "explanation": "波妞原本是藤本制成的人面鱼，外形像金鱼。",
+      "difficulty": 2,
+      "tags": [
+        "吉卜力"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0196",
+      "question": "《你的名字。》的男主角叫什么名字？",
+      "options": [
+        "立花泷",
+        "森岛帆高",
+        "宗像草太",
+        "远野贵树"
+      ],
+      "answer": 0,
+      "explanation": "立花泷是东京的高中生，与三叶交换了身体。",
+      "difficulty": 1,
+      "tags": [
+        "新海诚"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0197",
+      "question": "《天气之子》的女主角叫什么名字？",
+      "options": [
+        "天野阳菜",
+        "宫水三叶",
+        "岩户铃芽",
+        "雪野百香里"
+      ],
+      "answer": 0,
+      "explanation": "天野阳菜是能“让天空放晴”的少女。",
+      "difficulty": 2,
+      "tags": [
+        "新海诚"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0198",
+      "question": "《铃芽之旅》中，被变成椅子的是谁？",
+      "options": [
+        "宗像草太",
+        "岩户环",
+        "芹泽朋也",
+        "菊臣右近"
+      ],
+      "answer": 0,
+      "explanation": "闭门师宗像草太被大臣变成了椅子。",
+      "difficulty": 3,
+      "tags": [
+        "新海诚"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0199",
+      "question": "新海诚哪部作品有“樱花掉落的速度是每秒 5 厘米”这句台词？",
+      "options": [
+        "秒速 5 厘米",
+        "言叶之庭",
+        "云之彼端",
+        "追逐繁星的孩子"
+      ],
+      "answer": 0,
+      "explanation": "《秒速 5 厘米》以这句台词开篇。",
+      "difficulty": 3,
+      "tags": [
+        "新海诚"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0200",
+      "question": "《言叶之庭》中，与秋月孝雄在凉亭相识的女性是？",
+      "options": [
+        "雪野百香里",
+        "篠原明里",
+        "天野阳菜",
+        "宫水三叶"
+      ],
+      "answer": 0,
+      "explanation": "雪野百香里是孝雄在雨天凉亭遇到的高中古文老师。",
+      "difficulty": 3,
+      "tags": [
+        "新海诚"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0201",
+      "question": "今敏的《红辣椒》中，女主角在梦境中的分身叫？",
+      "options": [
+        "Paprika",
+        "千代子",
+        "未麻",
+        "美由纪"
+      ],
+      "answer": 0,
+      "explanation": "梦境治疗师千叶敦子在梦中化身 Paprika（红辣椒）。",
+      "difficulty": 3,
+      "tags": [
+        "今敏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0202",
+      "question": "今敏的《千年女优》中，女主角是谁？",
+      "options": [
+        "藤原千代子",
+        "岛敦子",
+        "雾越未麻",
+        "花"
+      ],
+      "answer": 0,
+      "explanation": "藤原千代子是一代传奇女演员，追寻着年轻时的约定。",
+      "difficulty": 4,
+      "tags": [
+        "今敏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0203",
+      "question": "《穿越时空的少女》中，绀野真琴获得的能力是？",
+      "options": [
+        "跳跃时间",
+        "穿越空间",
+        "读心术",
+        "预知未来"
+      ],
+      "answer": 0,
+      "explanation": "真琴偶然获得了回到过去的能力。",
+      "difficulty": 2,
+      "tags": [
+        "细田守"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0204",
+      "question": "《夏日大作战》中，人们使用的虚拟世界叫什么？",
+      "options": [
+        "OZ",
+        "SAO",
+        "艾恩葛朗特",
+        "LycoReco"
+      ],
+      "answer": 0,
+      "explanation": "OZ 是影片中连接全球的虚拟世界。",
+      "difficulty": 3,
+      "tags": [
+        "细田守"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0205",
+      "question": "《狼的孩子雨和雪》的导演是谁？",
+      "options": [
+        "细田守",
+        "新海诚",
+        "今敏",
+        "高畑勋"
+      ],
+      "answer": 0,
+      "explanation": "《狼的孩子雨和雪》由细田守执导。",
+      "difficulty": 3,
+      "tags": [
+        "细田守"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0206",
+      "question": "为《名侦探柯南》江户川柯南配音的声优是？",
+      "options": [
+        "高山南",
+        "林原惠美",
+        "山口胜平",
+        "山崎和佳奈"
+      ],
+      "answer": 0,
+      "explanation": "江户川柯南由高山南配音。",
+      "difficulty": 3,
+      "tags": [
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0207",
+      "question": "为《名侦探柯南》灰原哀配音的声优是？",
+      "options": [
+        "林原惠美",
+        "高山南",
+        "山崎和佳奈",
+        "大谷育江"
+      ],
+      "answer": 0,
+      "explanation": "灰原哀（宫野志保）由林原惠美配音。",
+      "difficulty": 3,
+      "tags": [
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0208",
+      "question": "为《名侦探柯南》工藤新一配音的声优是？",
+      "options": [
+        "山口胜平",
+        "高山南",
+        "井上和彦",
+        "小山力也"
+      ],
+      "answer": 0,
+      "explanation": "工藤新一与怪盗基德都由山口胜平配音。",
+      "difficulty": 3,
+      "tags": [
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0209",
+      "question": "为《银魂》坂田银时配音的声优是？",
+      "options": [
+        "杉田智和",
+        "神谷浩史",
+        "中村悠一",
+        "铃村健一"
+      ],
+      "answer": 0,
+      "explanation": "坂田银时由杉田智和配音。",
+      "difficulty": 2,
+      "tags": [
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0210",
+      "question": "为《夏目友人帐》夏目贵志配音的声优是？",
+      "options": [
+        "神谷浩史",
+        "杉田智和",
+        "福山润",
+        "樱井孝宏"
+      ],
+      "answer": 0,
+      "explanation": "神谷浩史是夏目贵志的声优，也配过阿良良木历。",
+      "difficulty": 3,
+      "tags": [
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0211",
+      "question": "为《叛逆的鲁路修》鲁路修配音的声优是？",
+      "options": [
+        "福山润",
+        "樱井孝宏",
+        "小野大辅",
+        "宫野真守"
+      ],
+      "answer": 0,
+      "explanation": "鲁路修由福山润配音。",
+      "difficulty": 3,
+      "tags": [
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0212",
+      "question": "为《命运石之门》冈部伦太郎配音的声优是？",
+      "options": [
+        "宫野真守",
+        "福山润",
+        "小野大辅",
+        "神谷浩史"
+      ],
+      "answer": 0,
+      "explanation": "宫野真守为冈部伦太郎配音。",
+      "difficulty": 3,
+      "tags": [
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0213",
+      "question": "为《Re:从零开始的异世界生活》雷姆配音的声优是？",
+      "options": [
+        "水濑祈",
+        "高桥李依",
+        "早见沙织",
+        "雨宫天"
+      ],
+      "answer": 0,
+      "explanation": "雷姆由水濑祈配音。",
+      "difficulty": 3,
+      "tags": [
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0214",
+      "question": "为《为美好的世界献上祝福！》阿库娅配音的声优是？",
+      "options": [
+        "雨宫天",
+        "高桥李依",
+        "茅野爱衣",
+        "水濑祈"
+      ],
+      "answer": 0,
+      "explanation": "阿库娅由雨宫天配音。",
+      "difficulty": 3,
+      "tags": [
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0215",
+      "question": "为《为美好的世界献上祝福！》惠惠配音的声优是？",
+      "options": [
+        "高桥李依",
+        "雨宫天",
+        "水濑祈",
+        "花泽香菜"
+      ],
+      "answer": 0,
+      "explanation": "惠惠由高桥李依配音。",
+      "difficulty": 3,
+      "tags": [
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0216",
+      "question": "为《刀剑神域》桐人配音的声优是？",
+      "options": [
+        "松冈祯丞",
+        "岛崎信长",
+        "梶裕贵",
+        "内山昂辉"
+      ],
+      "answer": 0,
+      "explanation": "桐谷和人（桐人）由松冈祯丞配音。",
+      "difficulty": 2,
+      "tags": [
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0217",
+      "question": "为《魔法少女小圆》鹿目圆配音的声优是？",
+      "options": [
+        "悠木碧",
+        "花泽香菜",
+        "早见沙织",
+        "泽城美雪"
+      ],
+      "answer": 0,
+      "explanation": "鹿目圆由悠木碧配音。",
+      "difficulty": 3,
+      "tags": [
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0218",
+      "question": "《无职转生》的主角叫什么名字？",
+      "options": [
+        "鲁迪乌斯·格雷拉特",
+        "希德·卡盖诺",
+        "利姆鲁·坦派斯特",
+        "安兹·乌尔·恭"
+      ],
+      "answer": 0,
+      "explanation": "鲁迪乌斯·格雷拉特转生到异世界。",
+      "difficulty": 3,
+      "tags": [
+        "无职转生"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0219",
+      "question": "《为美好的世界献上祝福！》中，队伍里的十字骑士是谁？",
+      "options": [
+        "达克妮斯",
+        "阿库娅",
+        "惠惠",
+        "伊丽丝"
+      ],
+      "answer": 0,
+      "explanation": "达克妮斯是防御力惊人的十字骑士。",
+      "difficulty": 3,
+      "tags": [
+        "为美好的世界"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0220",
+      "question": "《Overlord》中，安兹·乌尔·恭在游戏时期的名字是？",
+      "options": [
+        "飞鼠",
+        "塔其·米",
+        "乌尔·贝特",
+        "佩罗罗奇诺"
+      ],
+      "answer": 0,
+      "explanation": "安兹原名“飞鼠”，是公会成员中唯一留下的玩家。",
+      "difficulty": 3,
+      "tags": [
+        "Overlord"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0221",
+      "question": "《关于我转生变成史莱姆这档事》的主角转生后叫什么？",
+      "options": [
+        "利姆鲁·坦派斯特",
+        "鲁迪乌斯",
+        "希德",
+        "谭雅"
+      ],
+      "answer": 0,
+      "explanation": "三上悟转生为史莱姆，后来被命名为利姆鲁·坦派斯特。",
+      "difficulty": 2,
+      "tags": [
+        "转生史莱姆"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0222",
+      "question": "《盾之勇者成名录》的主角叫什么名字？",
+      "options": [
+        "岩谷尚文",
+        "川澄树",
+        "北村元康",
+        "天木炼"
+      ],
+      "answer": 0,
+      "explanation": "岩谷尚文是被召唤的四圣勇者之一，使用盾。",
+      "difficulty": 3,
+      "tags": [
+        "盾之勇者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0223",
+      "question": "《游戏人生》中，空与白成为国王的国家叫什么？",
+      "options": [
+        "艾尔奇亚",
+        "迪斯博德",
+        "拉诺亚",
+        "东部联邦"
+      ],
+      "answer": 0,
+      "explanation": "空与白成为人类种国度艾尔奇亚的国王。",
+      "difficulty": 4,
+      "tags": [
+        "游戏人生"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0224",
+      "question": "《埃罗芒阿老师》中，和泉正宗的妹妹叫什么？",
+      "options": [
+        "和泉纱雾",
+        "高坂桐乃",
+        "新垣绫濑",
+        "五更琉璃"
+      ],
+      "answer": 0,
+      "explanation": "和泉纱雾是足不出户的插画师“埃罗芒阿老师”。",
+      "difficulty": 2,
+      "tags": [
+        "埃罗芒阿老师"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0225",
+      "question": "《路人女主的养成方法》中，加藤惠等人所属的同人社团叫？",
+      "options": [
+        "Blessing Software",
+        "侍奉部",
+        "古典部",
+        "SOS 团"
+      ],
+      "answer": 0,
+      "explanation": "安艺伦也创立的同人游戏社团叫 Blessing Software。",
+      "difficulty": 3,
+      "tags": [
+        "路人女主"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0226",
+      "question": "《约会大作战》中，男主角叫什么名字？",
+      "options": [
+        "五河士道",
+        "五河琴里",
+        "蓝原延珠",
+        "里见莲太郎"
+      ],
+      "answer": 0,
+      "explanation": "五河士道拥有封印精灵之力的能力。",
+      "difficulty": 2,
+      "tags": [
+        "约会大作战"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0227",
+      "question": "《在地下城寻求邂逅》中，贝尔·克朗尼侍奉的女神是？",
+      "options": [
+        "赫斯缇雅",
+        "洛基",
+        "芙蕾雅",
+        "赫拉"
+      ],
+      "answer": 0,
+      "explanation": "贝尔是赫斯缇雅眷族的成员。",
+      "difficulty": 2,
+      "tags": [
+        "地错"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0228",
+      "question": "《灼眼的夏娜》中，男主角叫什么名字？",
+      "options": [
+        "坂井悠二",
+        "平贺才人",
+        "高坂京介",
+        "阿良良木历"
+      ],
+      "answer": 0,
+      "explanation": "坂井悠二被卷入红世使徒的战斗，与夏娜相遇。",
+      "difficulty": 3,
+      "tags": [
+        "灼眼的夏娜"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0229",
+      "question": "《零之使魔》中，被露易丝召唤到异世界的少年是？",
+      "options": [
+        "平贺才人",
+        "坂井悠二",
+        "高坂京介",
+        "阿良良木历"
+      ],
+      "answer": 0,
+      "explanation": "平贺才人被露易丝当作使魔召唤到异世界。",
+      "difficulty": 3,
+      "tags": [
+        "零之使魔"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0230",
+      "question": "《转生成蜘蛛又怎样！》中，主角转生为什么？",
+      "options": [
+        "蜘蛛",
+        "史莱姆",
+        "狐狸",
+        "龙"
+      ],
+      "answer": 0,
+      "explanation": "主角转生为地狱深渊中的小蜘蛛。",
+      "difficulty": 2,
+      "tags": [
+        "转生成蜘蛛"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0231",
+      "question": "《魔女之旅》的主角是谁？",
+      "options": [
+        "伊蕾娜",
+        "芙莉莲",
+        "猫猫",
+        "菲伦"
+      ],
+      "answer": 0,
+      "explanation": "伊蕾娜是四处旅行的灰之魔女。",
+      "difficulty": 2,
+      "tags": [
+        "魔女之旅"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0232",
+      "question": "《魔法科高校的劣等生》中，男主角叫什么？",
+      "options": [
+        "司波达也",
+        "司波深雪",
+        "一条将辉",
+        "十文字克人"
+      ],
+      "answer": 0,
+      "explanation": "司波达也因魔力评估低而被称为劣等生。",
+      "difficulty": 3,
+      "tags": [
+        "魔劣"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0233",
+      "question": "《欢迎来到实力至上主义的教室》的主角是？",
+      "options": [
+        "绫小路清隆",
+        "堀北铃音",
+        "栉田桔梗",
+        "坂柳有栖"
+      ],
+      "answer": 0,
+      "explanation": "绫小路清隆隐藏实力就读于高度育成高中 D 班。",
+      "difficulty": 2,
+      "tags": [
+        "实教"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0234",
+      "question": "《我的青春恋爱物语果然有问题》的男主角是？",
+      "options": [
+        "比企谷八幡",
+        "折木奉太郎",
+        "绫小路清隆",
+        "白银御行"
+      ],
+      "answer": 0,
+      "explanation": "比企谷八幡是侍奉部的部员，绰号“大老师”。",
+      "difficulty": 2,
+      "tags": [
+        "春物"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0235",
+      "question": "《我的青春恋爱物语果然有问题》中，侍奉部的部长是？",
+      "options": [
+        "雪之下雪乃",
+        "由比滨结衣",
+        "一色伊吕波",
+        "平冢静"
+      ],
+      "answer": 0,
+      "explanation": "雪之下雪乃是侍奉部的部长。",
+      "difficulty": 3,
+      "tags": [
+        "春物"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0236",
+      "question": "《五等分的新娘》中，上杉风太郎担任五胞胎的什么？",
+      "options": [
+        "家庭教师",
+        "司机",
+        "厨师",
+        "管家"
+      ],
+      "answer": 0,
+      "explanation": "风太郎为了还债给中野五胞胎当家庭教师。",
+      "difficulty": 2,
+      "tags": [
+        "五等分"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0237",
+      "question": "《五等分的新娘》中，中野家一共几姐妹？",
+      "options": [
+        "5 人",
+        "4 人",
+        "6 人",
+        "3 人"
+      ],
+      "answer": 0,
+      "explanation": "中野家五胞胎是作品的核心设定。",
+      "difficulty": 1,
+      "tags": [
+        "五等分"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0238",
+      "question": "《想要成为影之实力者》的主角叫什么？",
+      "options": [
+        "希德·卡盖诺",
+        "鲁迪乌斯",
+        "安兹·乌尔·恭",
+        "利姆鲁"
+      ],
+      "answer": 0,
+      "explanation": "希德·卡盖诺一边扮演路人，一边扮演暗影。",
+      "difficulty": 3,
+      "tags": [
+        "影之实力者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0239",
+      "question": "《谭雅战记》中，主角转生前的身份是？",
+      "options": [
+        "日本上班族",
+        "高中生",
+        "医生",
+        "士兵"
+      ],
+      "answer": 0,
+      "explanation": "谭雅前世是人事部精英上班族。",
+      "difficulty": 3,
+      "tags": [
+        "谭雅战记"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0240",
+      "question": "《无职转生》中，鲁迪乌斯转生前的身份是？",
+      "options": [
+        "34 岁家里蹲",
+        "高中生",
+        "上班族",
+        "医生"
+      ],
+      "answer": 0,
+      "explanation": "鲁迪乌斯前世是 34 岁的家里蹲。",
+      "difficulty": 3,
+      "tags": [
+        "无职转生"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0241",
+      "question": "《Overlord》中，安兹在 YGGDRASIL 里所属的公会叫？",
+      "options": [
+        "安兹·乌尔·恭",
+        "纳萨力克地下大坟墓",
+        "漆黑圣典",
+        "九大世界"
+      ],
+      "answer": 0,
+      "explanation": "公会名“安兹·乌尔·恭”，据点则是纳萨力克地下大坟墓。",
+      "difficulty": 4,
+      "tags": [
+        "Overlord"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0242",
+      "question": "《Re:从零开始的异世界生活》中，爱蜜莉雅的精灵搭档是？",
+      "options": [
+        "帕克",
+        "贝蒂",
+        "罗姆爷",
+        "卡德蒙"
+      ],
+      "answer": 0,
+      "explanation": "帕克是爱蜜莉雅契约的猫型大精灵。",
+      "difficulty": 2,
+      "tags": [
+        "Re:0"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0243",
+      "question": "《Re:从零开始的异世界生活》中，碧翠丝的小名是？",
+      "options": [
+        "贝蒂",
+        "帕克",
+        "拉姆",
+        "雷姆"
+      ],
+      "answer": 0,
+      "explanation": "碧翠丝昵称“贝蒂”，是罗兹瓦尔宅邸禁书库的守护者。",
+      "difficulty": 2,
+      "tags": [
+        "Re:0"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0244",
+      "question": "《【我推的孩子】》中，有马加奈小时候曾被称为？",
+      "options": [
+        "天才童星",
+        "最强偶像",
+        "神秘少女",
+        "天才导演"
+      ],
+      "answer": 0,
+      "explanation": "有马加奈是曾经红极一时的天才童星。",
+      "difficulty": 3,
+      "tags": [
+        "我推的孩子"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0245",
+      "question": "《【我推的孩子】》中，阿库亚与露比的母亲是谁？",
+      "options": [
+        "星野爱",
+        "有马加奈",
+        "黑川茜",
+        "齐藤美弥子"
+      ],
+      "answer": 0,
+      "explanation": "星野爱是传奇偶像，也是阿库亚与露比的母亲。",
+      "difficulty": 1,
+      "tags": [
+        "我推的孩子"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0246",
+      "question": "《葬送的芙莉莲》中，芙莉莲的同伴、人类僧侣是谁？",
+      "options": [
+        "海塔",
+        "艾森",
+        "辛美尔",
+        "修塔尔克"
+      ],
+      "answer": 0,
+      "explanation": "海塔是勇者小队的人类僧侣。",
+      "difficulty": 3,
+      "tags": [
+        "葬送的芙莉莲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0247",
+      "question": "《葬送的芙莉莲》中，芙莉莲的同伴、矮人战士是谁？",
+      "options": [
+        "艾森",
+        "海塔",
+        "辛美尔",
+        "修塔尔克"
+      ],
+      "answer": 0,
+      "explanation": "艾森是勇者小队的矮人战士。",
+      "difficulty": 3,
+      "tags": [
+        "葬送的芙莉莲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0248",
+      "question": "《灌篮高手》中，自称“天才”的是谁？",
+      "options": [
+        "樱木花道",
+        "流川枫",
+        "三井寿",
+        "宫城良田"
+      ],
+      "answer": 0,
+      "explanation": "樱木花道总以“天才”自称。",
+      "difficulty": 1,
+      "tags": [
+        "灌篮高手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0249",
+      "question": "《灌篮高手》中，湘北队的控球后卫是？",
+      "options": [
+        "宫城良田",
+        "三井寿",
+        "赤木刚宪",
+        "流川枫"
+      ],
+      "answer": 0,
+      "explanation": "宫城良田是湘北的控球后卫，速度极快。",
+      "difficulty": 3,
+      "tags": [
+        "灌篮高手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0250",
+      "question": "《幽游白书》的男主角是谁？",
+      "options": [
+        "浦饭幽助",
+        "绯村剑心",
+        "藤原拓海",
+        "不动明"
+      ],
+      "answer": 0,
+      "explanation": "浦饭幽助是不良少年，死后成为灵界侦探。",
+      "difficulty": 2,
+      "tags": [
+        "幽游白书"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0251",
+      "question": "《幽游白书》中，藏马的真实身份是？",
+      "options": [
+        "妖狐",
+        "吸血鬼",
+        "狼人",
+        "半妖"
+      ],
+      "answer": 0,
+      "explanation": "藏马前世是魔界的妖狐，转生为人类。",
+      "difficulty": 3,
+      "tags": [
+        "幽游白书"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0252",
+      "question": "《游戏王》中，武藤游戏的“黑魔导”属于哪个种族？",
+      "options": [
+        "魔法师族",
+        "战士族",
+        "龙族",
+        "恶魔族"
+      ],
+      "answer": 0,
+      "explanation": "黑魔导是魔法师族的代表性怪兽。",
+      "difficulty": 3,
+      "tags": [
+        "游戏王"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0253",
+      "question": "《游戏王》中，海马濑人的招牌怪兽是？",
+      "options": [
+        "青眼白龙",
+        "黑魔导",
+        "真红眼黑龙",
+        "欧西里斯之天空龙"
+      ],
+      "answer": 0,
+      "explanation": "青眼白龙是海马濑人的王牌怪兽。",
+      "difficulty": 2,
+      "tags": [
+        "游戏王"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0254",
+      "question": "《数码宝贝大冒险》中，八神太一的搭档是？",
+      "options": [
+        "亚古兽",
+        "加布兽",
+        "比丘兽",
+        "迪路兽"
+      ],
+      "answer": 0,
+      "explanation": "八神太一的搭档是亚古兽。",
+      "difficulty": 2,
+      "tags": [
+        "数码宝贝"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0255",
+      "question": "《宝可梦》中，小智最经典的搭档宝可梦是？",
+      "options": [
+        "皮卡丘",
+        "妙蛙种子",
+        "小火龙",
+        "杰尼龟"
+      ],
+      "answer": 0,
+      "explanation": "皮卡丘是小智的招牌搭档。",
+      "difficulty": 1,
+      "tags": [
+        "宝可梦"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0256",
+      "question": "《哆啦A梦》中，哆啦A梦从什么地方掏出道具？",
+      "options": [
+        "四次元口袋",
+        "帽子",
+        "铃铛",
+        "背包"
+      ],
+      "answer": 0,
+      "explanation": "道具都从四次元口袋里拿出来。",
+      "difficulty": 1,
+      "tags": [
+        "哆啦A梦"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0257",
+      "question": "《哆啦A梦》中，大雄喜欢的女生是谁？",
+      "options": [
+        "源静香",
+        "哆啦美",
+        "星野堇",
+        "野比玉子"
+      ],
+      "answer": 0,
+      "explanation": "大雄喜欢静香，后来两人结婚。",
+      "difficulty": 1,
+      "tags": [
+        "哆啦A梦"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0258",
+      "question": "《蜡笔小新》中，野原新之助最爱的零食是？",
+      "options": [
+        "巧克比",
+        "铜锣烧",
+        "鲷鱼烧",
+        "糯米团子"
+      ],
+      "answer": 0,
+      "explanation": "小新最爱鳄鱼造型的零食“巧克比”。",
+      "difficulty": 3,
+      "tags": [
+        "蜡笔小新"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0259",
+      "question": "《名侦探柯南》中，使工藤新一身体变小的药物是？",
+      "options": [
+        "APTX4869",
+        "ATPX-4869",
+        "T 病毒",
+        "P-0810"
+      ],
+      "answer": 0,
+      "explanation": "黑衣组织研发的 APTX4869 让新一缩小成了柯南。",
+      "difficulty": 3,
+      "tags": [
+        "名侦探柯南"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0260",
+      "question": "《名侦探柯南》中，怪盗基德的真实身份是？",
+      "options": [
+        "黑羽快斗",
+        "工藤新一",
+        "服部平次",
+        "白马探"
+      ],
+      "answer": 0,
+      "explanation": "怪盗基德是黑羽快斗，与工藤新一长相酷似。",
+      "difficulty": 2,
+      "tags": [
+        "名侦探柯南"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0261",
+      "question": "《美少女战士》中，月野兔的恋人、夜礼服假面的真身是？",
+      "options": [
+        "地场卫",
+        "天王遥",
+        "月野进悟",
+        "海野栗雄"
+      ],
+      "answer": 0,
+      "explanation": "夜礼服假面真身是地场卫。",
+      "difficulty": 3,
+      "tags": [
+        "美少女战士"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0262",
+      "question": "《魔卡少女樱》中，守护库洛牌的封印兽叫什么？",
+      "options": [
+        "可鲁贝洛斯",
+        "知世",
+        "桃矢",
+        "月城雪兔"
+      ],
+      "answer": 0,
+      "explanation": "封印兽可鲁贝洛斯平时以小可的模样出现。",
+      "difficulty": 3,
+      "tags": [
+        "魔卡少女樱"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0263",
+      "question": "《犬夜叉》中，女主角是谁？",
+      "options": [
+        "日暮戈薇",
+        "桔梗",
+        "神乐",
+        "铃"
+      ],
+      "answer": 0,
+      "explanation": "日暮戈薇穿越到战国时代，与犬夜叉一同寻玉。",
+      "difficulty": 2,
+      "tags": [
+        "犬夜叉"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0264",
+      "question": "《圣斗士星矢》中，天马座青铜圣斗士是？",
+      "options": [
+        "星矢",
+        "紫龙",
+        "冰河",
+        "瞬"
+      ],
+      "answer": 0,
+      "explanation": "星矢是天马座青铜圣斗士。",
+      "difficulty": 2,
+      "tags": [
+        "圣斗士星矢"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0265",
+      "question": "《北斗神拳》的男主角叫什么？",
+      "options": [
+        "健次郎",
+        "空条承太郎",
+        "不动明",
+        "明日之丈"
+      ],
+      "answer": 0,
+      "explanation": "健次郎是北斗神拳的继承者。",
+      "difficulty": 4,
+      "tags": [
+        "北斗神拳"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0266",
+      "question": "《新世纪福音战士》TV 版主题曲《残酷天使的行动纲领》由谁演唱？",
+      "options": [
+        "高桥洋子",
+        "宇多田光",
+        "坂本真绫",
+        "米仓千寻"
+      ],
+      "answer": 0,
+      "explanation": "《残酷天使的行动纲领》由高桥洋子演唱。",
+      "difficulty": 3,
+      "tags": [
+        "主题曲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0267",
+      "question": "《数码宝贝大冒险》主题曲《Butter-Fly》由谁演唱？",
+      "options": [
+        "和田光司",
+        "光永亮太",
+        "宫崎步",
+        "Ayumi"
+      ],
+      "answer": 0,
+      "explanation": "《Butter-Fly》由和田光司演唱。",
+      "difficulty": 3,
+      "tags": [
+        "主题曲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0268",
+      "question": "《灌篮高手》片尾曲《直到世界尽头》由哪支乐队演唱？",
+      "options": [
+        "WANDS",
+        "BAAD",
+        "ZARD",
+        "B'z"
+      ],
+      "answer": 0,
+      "explanation": "《直到世界尽头》由 WANDS 演唱，片头曲则由 BAAD 演唱。",
+      "difficulty": 4,
+      "tags": [
+        "主题曲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0269",
+      "question": "《未闻花名》片尾曲《secret base》的原唱组合是？",
+      "options": [
+        "ZONE",
+        "AKB48",
+        "FLOW",
+        "DAOKO"
+      ],
+      "answer": 0,
+      "explanation": "《secret base ～你给我的全部～》原唱是 ZONE，动画版由声优翻唱。",
+      "difficulty": 3,
+      "tags": [
+        "主题曲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0270",
+      "question": "《化物语》片尾曲《你不知道的故事》由哪个团体演唱？",
+      "options": [
+        "supercell",
+        "fripSide",
+        "ClariS",
+        "EGOIST"
+      ],
+      "answer": 0,
+      "explanation": "《你不知道的故事》由 supercell 演唱。",
+      "difficulty": 4,
+      "tags": [
+        "主题曲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0271",
+      "question": "《某科学的超电磁炮》主题曲《only my railgun》由谁演唱？",
+      "options": [
+        "fripSide",
+        "ClariS",
+        "supercell",
+        "蓝井艾露"
+      ],
+      "answer": 0,
+      "explanation": "《only my railgun》由 fripSide 演唱。",
+      "difficulty": 3,
+      "tags": [
+        "主题曲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0272",
+      "question": "《魔法少女小圆》主题曲《Connect》由哪个组合演唱？",
+      "options": [
+        "ClariS",
+        "fripSide",
+        "Kalafina",
+        "EGOIST"
+      ],
+      "answer": 0,
+      "explanation": "《Connect》由 ClariS 演唱。",
+      "difficulty": 3,
+      "tags": [
+        "主题曲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0273",
+      "question": "《东京喰种》主题曲《unravel》由谁演唱？",
+      "options": [
+        "TK from 凛冽时雨",
+        "米津玄师",
+        "UVERworld",
+        "King Gnu"
+      ],
+      "answer": 0,
+      "explanation": "《unravel》由 TK from 凛冽时雨（凛冽时雨主唱）演唱。",
+      "difficulty": 4,
+      "tags": [
+        "主题曲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0274",
+      "question": "《钢之炼金术师 FULLMETAL ALCHEMIST》由哪家公司制作？",
+      "options": [
+        "BONES",
+        "ufotable",
+        "A-1 Pictures",
+        "MAPPA"
+      ],
+      "answer": 0,
+      "explanation": "《钢炼 FA》由 BONES 制作。",
+      "difficulty": 3,
+      "tags": [
+        "制作公司"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0275",
+      "question": "《孤独摇滚！》的 TV 动画由哪家公司制作？",
+      "options": [
+        "CloverWorks",
+        "动画工房",
+        "京都动画",
+        "BONES"
+      ],
+      "answer": 0,
+      "explanation": "《孤独摇滚！》由 CloverWorks 制作。",
+      "difficulty": 3,
+      "tags": [
+        "制作公司"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0276",
+      "question": "《【我推的孩子】》的 TV 动画由哪家公司制作？",
+      "options": [
+        "动画工房",
+        "CloverWorks",
+        "MAPPA",
+        "A-1 Pictures"
+      ],
+      "answer": 0,
+      "explanation": "《【我推的孩子】》由动画工房制作。",
+      "difficulty": 4,
+      "tags": [
+        "制作公司"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0277",
+      "question": "《葬送的芙莉莲》的 TV 动画由哪家公司制作？",
+      "options": [
+        "MADHOUSE",
+        "MAPPA",
+        "WIT STUDIO",
+        "Production I.G"
+      ],
+      "answer": 0,
+      "explanation": "《葬送的芙莉莲》由 MADHOUSE 制作。",
+      "difficulty": 4,
+      "tags": [
+        "制作公司"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0278",
+      "question": "《斩服少女》的动画制作公司是？",
+      "options": [
+        "TRIGGER",
+        "京都动画",
+        "BONES",
+        "A-1 Pictures"
+      ],
+      "answer": 0,
+      "explanation": "《斩服少女》由今石洋之率领的 TRIGGER 制作。",
+      "difficulty": 3,
+      "tags": [
+        "制作公司"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0279",
+      "question": "《灵能百分百》（路人超能 100）的动画制作公司是？",
+      "options": [
+        "BONES",
+        "MAPPA",
+        "J.C.STAFF",
+        "SHAFT"
+      ],
+      "answer": 0,
+      "explanation": "《灵能百分百》由 BONES 制作。",
+      "difficulty": 3,
+      "tags": [
+        "制作公司"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0280",
+      "question": "《辉夜大小姐想让我告白》的 TV 动画由哪家公司制作？",
+      "options": [
+        "A-1 Pictures",
+        "动画工房",
+        "CloverWorks",
+        "SHAFT"
+      ],
+      "answer": 0,
+      "explanation": "《辉夜大小姐想让我告白》由 A-1 Pictures 制作。",
+      "difficulty": 3,
+      "tags": [
+        "制作公司"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0286",
+      "question": "《海贼王》中，路飞觉醒后进入的“五档”形态被称为？",
+      "options": [
+        "尼卡形态",
+        "太阳形态",
+        "巨人形态",
+        "雷神形态"
+      ],
+      "answer": 0,
+      "explanation": "路飞橡胶果实的真名是人人果实·幻兽种·尼卡形态，五档即尼卡形态。",
+      "difficulty": 4,
+      "tags": [
+        "海贼王"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0287",
+      "question": "《海贼王》中，索隆的名刀“阎魔”原本属于谁？",
+      "options": [
+        "光月御田",
+        "霜月龙马",
+        "耕四郎",
+        "鹰眼米霍克"
+      ],
+      "answer": 0,
+      "explanation": "阎魔是光月御田的佩刀，后来由光月日和赠予索隆。",
+      "difficulty": 4,
+      "tags": [
+        "海贼王"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0289",
+      "question": "“顶上战争”中，白胡子率海贼团攻打马林梵多是为了救谁？",
+      "options": [
+        "艾斯",
+        "萨博",
+        "路飞",
+        "甚平"
+      ],
+      "answer": 0,
+      "explanation": "白胡子为营救被押上处刑台的艾斯，发动了顶上战争。",
+      "difficulty": 2,
+      "tags": [
+        "海贼王"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0295",
+      "question": "《火影忍者》中，尾兽一共有几只？",
+      "options": [
+        "九只",
+        "三只",
+        "五只",
+        "十二只"
+      ],
+      "answer": 0,
+      "explanation": "尾兽从一尾守鹤到九尾九喇嘛，共九只。",
+      "difficulty": 2,
+      "tags": [
+        "火影忍者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0296",
+      "question": "“晓”组织的首领佩恩，本体是谁？",
+      "options": [
+        "长门",
+        "弥彦",
+        "小南",
+        "宇智波斑"
+      ],
+      "answer": 0,
+      "explanation": "佩恩是长门操纵的尸体，本体是长门。",
+      "difficulty": 3,
+      "tags": [
+        "火影忍者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0299",
+      "question": "《死神》中，朽木白哉是护廷十三队第几番队队长？",
+      "options": [
+        "第六番队",
+        "第五番队",
+        "第十番队",
+        "第十三番队"
+      ],
+      "answer": 0,
+      "explanation": "朽木白哉是六番队队长，露琪亚的义兄。",
+      "difficulty": 4,
+      "tags": [
+        "死神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0300",
+      "question": "黑崎一护最初成为死神，是借了谁的死神之力？",
+      "options": [
+        "朽木露琪亚",
+        "石田雨龙",
+        "茶渡泰虎",
+        "井上织姬"
+      ],
+      "answer": 0,
+      "explanation": "露琪亚为救一护一家，将死神之力借给了他。",
+      "difficulty": 2,
+      "tags": [
+        "死神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0302",
+      "question": "《死神》十刃中，排名第一的是谁？",
+      "options": [
+        "史塔克",
+        "拜勒岗",
+        "哈里贝尔",
+        "乌尔奇奥拉"
+      ],
+      "answer": 0,
+      "explanation": "柯雅泰·史塔克是十刃中的 No.1。",
+      "difficulty": 4,
+      "tags": [
+        "死神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0304",
+      "question": "《龙珠》中，孙悟空最初的师父是谁？",
+      "options": [
+        "龟仙人",
+        "界王",
+        "比克",
+        "维斯"
+      ],
+      "answer": 0,
+      "explanation": "悟空在龟仙屋拜龟仙人为师，习得龟派气功。",
+      "difficulty": 2,
+      "tags": [
+        "龙珠"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0305",
+      "question": "《龙珠》中，悟饭达到超级赛亚人 2 后击败的敌人是？",
+      "options": [
+        "沙鲁",
+        "弗利萨",
+        "布欧",
+        "贝吉塔"
+      ],
+      "answer": 0,
+      "explanation": "沙鲁游戏中，悟饭觉醒为超级赛亚人 2 并击败沙鲁。",
+      "difficulty": 3,
+      "tags": [
+        "龙珠"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0307",
+      "question": "《龙珠》中，能瞬间恢复伤势的小豆子叫什么？",
+      "options": [
+        "仙豆",
+        "筋斗云",
+        "全王",
+        "石板"
+      ],
+      "answer": 0,
+      "explanation": "仙豆由卡林仙人种植，一颗就能填饱肚子并治愈伤势。",
+      "difficulty": 3,
+      "tags": [
+        "龙珠"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0309",
+      "question": "《龙珠》中，孙悟空的妻子是谁？",
+      "options": [
+        "琪琪",
+        "布尔玛",
+        "兰琪",
+        "比迪丽"
+      ],
+      "answer": 0,
+      "explanation": "琪琪是牛魔王的女儿，与悟空结婚并育有悟饭和悟天。",
+      "difficulty": 2,
+      "tags": [
+        "龙珠"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0310",
+      "question": "《进击的巨人》中，超大型巨人的变身者是谁？",
+      "options": [
+        "贝尔托特·胡佛",
+        "莱纳·布朗",
+        "阿妮·利昂哈特",
+        "吉克·耶格尔"
+      ],
+      "answer": 0,
+      "explanation": "贝尔托特是超大型巨人的持有者，莱纳是铠之巨人。",
+      "difficulty": 3,
+      "tags": [
+        "进击的巨人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0311",
+      "question": "《进击的巨人》中，兽之巨人的变身者是谁？",
+      "options": [
+        "吉克",
+        "莱纳",
+        "阿尔敏",
+        "法尔科"
+      ],
+      "answer": 0,
+      "explanation": "吉克·耶格尔是兽之巨人，艾伦同父异母的哥哥。",
+      "difficulty": 3,
+      "tags": [
+        "进击的巨人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0312",
+      "question": "调查兵团中被称为“人类最强士兵”的是谁？",
+      "options": [
+        "利威尔",
+        "三笠",
+        "艾伦",
+        "埃尔文"
+      ],
+      "answer": 0,
+      "explanation": "利威尔·阿克曼被称为人类最强的士兵。",
+      "difficulty": 2,
+      "tags": [
+        "进击的巨人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0314",
+      "question": "《进击的巨人》中，“地鸣”指的是什么？",
+      "options": [
+        "巨人踏平大地",
+        "引爆雷枪",
+        "城墙倒塌阴谋",
+        "兵团总攻"
+      ],
+      "answer": 0,
+      "explanation": "地鸣是唤醒城墙内无数超大型巨人踏平世界的行动。",
+      "difficulty": 3,
+      "tags": [
+        "进击的巨人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0319",
+      "question": "《鬼灭之刃》中，炭治郎使用的“火之神神乐”源自哪种呼吸法？",
+      "options": [
+        "日之呼吸",
+        "炎之呼吸",
+        "火之呼吸",
+        "霞之呼吸"
+      ],
+      "answer": 0,
+      "explanation": "火之神神乐是日之呼吸的传承形式，源自继国缘一。",
+      "difficulty": 3,
+      "tags": [
+        "鬼灭之刃"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0320",
+      "question": "《鬼灭之刃》中，上弦之叁的鬼是谁？",
+      "options": [
+        "猗窝座",
+        "童磨",
+        "黑死牟",
+        "玉壶"
+      ],
+      "answer": 0,
+      "explanation": "猗窝座是上弦之叁，上弦之贰是童磨，上弦之一为黑死牟。",
+      "difficulty": 3,
+      "tags": [
+        "鬼灭之刃"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0322",
+      "question": "《咒术回战》中，五条悟的领域展开叫什么？",
+      "options": [
+        "无量空处",
+        "伏魔御厨子",
+        "嵌合暗翳庭",
+        "盖棺铁围山"
+      ],
+      "answer": 0,
+      "explanation": "五条悟的领域是“无量空处”，会向对手灌注无限信息。",
+      "difficulty": 2,
+      "tags": [
+        "咒术回战"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0323",
+      "question": "《咒术回战》中，两面宿傩的领域展开叫什么？",
+      "options": [
+        "伏魔御厨子",
+        "无量空处",
+        "嵌合暗翳庭",
+        "自闭圆顿裹"
+      ],
+      "answer": 0,
+      "explanation": "宿傩的领域是“伏魔御厨子”。",
+      "difficulty": 3,
+      "tags": [
+        "咒术回战"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0324",
+      "question": "《咒术回战》中，五条悟使用的术式是？",
+      "options": [
+        "无下限术式",
+        "十种影法术",
+        "咒灵操术",
+        "投射咒法"
+      ],
+      "answer": 0,
+      "explanation": "五条悟的术式是“无下限术式”，衍生出苍、赫、茈。",
+      "difficulty": 3,
+      "tags": [
+        "咒术回战"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0325",
+      "question": "《咒术回战》中，夏油杰使用的术式是？",
+      "options": [
+        "咒灵操术",
+        "十种影法术",
+        "无下限术式",
+        "不义游戏"
+      ],
+      "answer": 0,
+      "explanation": "夏油杰能吸收并驱使咒灵，术式为“咒灵操术”。",
+      "difficulty": 3,
+      "tags": [
+        "咒术回战"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0327",
+      "question": "《咒术回战》中，七海建人的术式名为？",
+      "options": [
+        "十划咒法",
+        "不义游戏",
+        "十种影法术",
+        "赤血操术"
+      ],
+      "answer": 0,
+      "explanation": "七海建人用“十划咒法”在 7:3 处制造弱点。",
+      "difficulty": 4,
+      "tags": [
+        "咒术回战"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0328",
+      "question": "《电锯人》中，电次与波奇塔融合后变身的形态是？",
+      "options": [
+        "电锯人",
+        "枪之魔人",
+        "炸弹魔人",
+        "血之魔人"
+      ],
+      "answer": 0,
+      "explanation": "波奇塔成为电次的心脏，电次可以变身成电锯人。",
+      "difficulty": 2,
+      "tags": [
+        "电锯人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0329",
+      "question": "《电锯人》中，帕瓦最珍视的宠物猫叫什么名字？",
+      "options": [
+        "喵子",
+        "小咪",
+        "尼克",
+        "汤姆"
+      ],
+      "answer": 0,
+      "explanation": "帕瓦非常珍视她的猫“喵子”（Meowy）。",
+      "difficulty": 4,
+      "tags": [
+        "电锯人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0330",
+      "question": "《电锯人》中，玛奇玛最崇拜、最想得到的恶魔是？",
+      "options": [
+        "电锯人",
+        "枪之恶魔",
+        "暗之恶魔",
+        "地狱恶魔"
+      ],
+      "answer": 0,
+      "explanation": "玛奇玛的真正目标是电锯人（电锯恶魔）。",
+      "difficulty": 4,
+      "tags": [
+        "电锯人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0331",
+      "question": "《电锯人》中，电次和帕瓦一起住在谁的家里？",
+      "options": [
+        "早川秋",
+        "玛奇玛",
+        "岸边",
+        "姬野"
+      ],
+      "answer": 0,
+      "explanation": "电次和帕瓦后来与早川秋同住，组成了奇妙的“家庭”。",
+      "difficulty": 2,
+      "tags": [
+        "电锯人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0332",
+      "question": "《间谍过家家》中，约尔·福杰的真实职业是？",
+      "options": [
+        "杀手",
+        "医生",
+        "教师",
+        "记者"
+      ],
+      "answer": 0,
+      "explanation": "约尔表面是市政厅职员，实际是代号“荆棘公主”的杀手。",
+      "difficulty": 2,
+      "tags": [
+        "间谍过家家"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0333",
+      "question": "《间谍过家家》中，“荆棘公主”是谁的代号？",
+      "options": [
+        "约尔",
+        "阿尼亚",
+        "尤利",
+        "夜帷"
+      ],
+      "answer": 0,
+      "explanation": "约尔的杀手代号是“荆棘公主”。",
+      "difficulty": 2,
+      "tags": [
+        "间谍过家家"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0334",
+      "question": "《间谍过家家》中，劳埃德的间谍代号是？",
+      "options": [
+        "黄昏",
+        "荆棘公主",
+        "夜帷",
+        "铁幕"
+      ],
+      "answer": 0,
+      "explanation": "劳埃德·福杰是西国顶尖间谍，代号“黄昏”。",
+      "difficulty": 2,
+      "tags": [
+        "间谍过家家"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0335",
+      "question": "《间谍过家家》中，阿尼亚就读的学校是？",
+      "options": [
+        "伊甸学园",
+        "秀知院学园",
+        "樱丘高中",
+        "北宇治高中"
+      ],
+      "answer": 0,
+      "explanation": "阿尼亚就读于名门伊甸学园。",
+      "difficulty": 2,
+      "tags": [
+        "间谍过家家"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0336",
+      "question": "《葬送的芙莉莲》中，红发的人类战士叫什么名字？",
+      "options": [
+        "修塔尔克",
+        "艾森",
+        "海塔",
+        "辛美尔"
+      ],
+      "answer": 0,
+      "explanation": "修塔尔克是菲伦的同伴，使用大斧的战士。",
+      "difficulty": 3,
+      "tags": [
+        "葬送的芙莉莲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0337",
+      "question": "《葬送的芙莉莲》中，断头台阿乌拉使用的魔法是？",
+      "options": [
+        "服从的天平",
+        "暗之魔法",
+        "火焰魔法",
+        "时间魔法"
+      ],
+      "answer": 0,
+      "explanation": "阿乌拉用“服从的天平”比较魔力，弱者会被迫服从。",
+      "difficulty": 4,
+      "tags": [
+        "葬送的芙莉莲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0338",
+      "question": "《葬送的芙莉莲》中，芙莉莲在勇者小队担任什么职业？",
+      "options": [
+        "魔法使",
+        "僧侣",
+        "战士",
+        "盗贼"
+      ],
+      "answer": 0,
+      "explanation": "芙莉莲是勇者小队的魔法使。",
+      "difficulty": 1,
+      "tags": [
+        "葬送的芙莉莲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0339",
+      "question": "《葬送的芙莉莲》中，赛丽艾活了多久？",
+      "options": [
+        "一千年以上",
+        "一百年左右",
+        "五百年上下",
+        "三千年左右"
+      ],
+      "answer": 0,
+      "explanation": "赛丽艾是与芙莉莲同族的精灵，已活了千年以上。",
+      "difficulty": 4,
+      "tags": [
+        "葬送的芙莉莲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0340",
+      "question": "《【我推的孩子】》中，阿库亚转生前是一名？",
+      "options": [
+        "医生",
+        "演员",
+        "偶像",
+        "导演"
+      ],
+      "answer": 0,
+      "explanation": "阿库亚前世是妇产科医生雨宫吾郎。",
+      "difficulty": 3,
+      "tags": [
+        "我推的孩子"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0341",
+      "question": "《药屋少女的呢喃》中，猫猫在宫中遇到的俊美宦官是？",
+      "options": [
+        "壬氏",
+        "李白",
+        "罗汉",
+        "高顺"
+      ],
+      "answer": 0,
+      "explanation": "壬氏是管理后宫事务的俊美宦官，实际身份另有隐情。",
+      "difficulty": 2,
+      "tags": [
+        "药屋少女的呢喃"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0342",
+      "question": "《孤独摇滚！》中，结束乐队的鼓手是？",
+      "options": [
+        "伊地知虹夏",
+        "喜多郁代",
+        "山田凉",
+        "后藤一里"
+      ],
+      "answer": 0,
+      "explanation": "伊地知虹夏是结束乐队的鼓手兼创建者。",
+      "difficulty": 3,
+      "tags": [
+        "孤独摇滚"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0343",
+      "question": "《孤独摇滚！》中，结束乐队的贝斯手是？",
+      "options": [
+        "山田凉",
+        "伊地知虹夏",
+        "喜多郁代",
+        "后藤一里"
+      ],
+      "answer": 0,
+      "explanation": "山田凉是结束乐队的贝斯手。",
+      "difficulty": 3,
+      "tags": [
+        "孤独摇滚"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0344",
+      "question": "《莉可丽丝》中，千束所属的暗杀组织简称是？",
+      "options": [
+        "DA",
+        "AL",
+        "TA",
+        "AD"
+      ],
+      "answer": 0,
+      "explanation": "千束属于秘密组织 DA（Direct Attack）的 Lycoris。",
+      "difficulty": 3,
+      "tags": [
+        "莉可丽丝"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0345",
+      "question": "《辉夜大小姐想让我告白》中，学生会的书记是？",
+      "options": [
+        "藤原千花",
+        "石上优",
+        "伊井野弥子",
+        "早坂爱"
+      ],
+      "answer": 0,
+      "explanation": "藤原千花是秀知院学生会的书记。",
+      "difficulty": 2,
+      "tags": [
+        "辉夜大小姐"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0346",
+      "question": "《Re:从零开始的异世界生活》中，爱蜜莉雅是？",
+      "options": [
+        "半精灵",
+        "人类公主",
+        "猫族少女",
+        "魔族少女"
+      ],
+      "answer": 0,
+      "explanation": "爱蜜莉雅是银发紫瞳的半精灵。",
+      "difficulty": 2,
+      "tags": [
+        "Re:0"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0347",
+      "question": "《Re:从零开始的异世界生活》中，绰号“猎肠者”的刺客是？",
+      "options": [
+        "艾尔莎",
+        "梅莉",
+        "莎缇拉",
+        "艾姬多娜"
+      ],
+      "answer": 0,
+      "explanation": "艾尔莎·葛兰希尔特是被称为“猎肠者”的暗杀者。",
+      "difficulty": 4,
+      "tags": [
+        "Re:0"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0348",
+      "question": "《银魂》中，万事屋的老板是谁？",
+      "options": [
+        "坂田银时",
+        "志村新八",
+        "神乐",
+        "高杉晋助"
+      ],
+      "answer": 0,
+      "explanation": "坂田银时是万事屋的老板。",
+      "difficulty": 1,
+      "tags": [
+        "银魂"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0349",
+      "question": "《银魂》中，以吃货属性著称的少女是？",
+      "options": [
+        "神乐",
+        "志村妙",
+        "月咏",
+        "今井信女"
+      ],
+      "answer": 0,
+      "explanation": "神乐是万事屋的成员，食量惊人。",
+      "difficulty": 2,
+      "tags": [
+        "银魂"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0350",
+      "question": "《排球少年！！》中，乌野高中的二传手是谁？",
+      "options": [
+        "影山飞雄",
+        "日向翔阳",
+        "月岛萤",
+        "泽村大地"
+      ],
+      "answer": 0,
+      "explanation": "影山飞雄是乌野的二传手，被称为“球场上的王者”。",
+      "difficulty": 2,
+      "tags": [
+        "排球少年"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0351",
+      "question": "《黑子的篮球》中，诚凛高中的篮球队队长是谁？",
+      "options": [
+        "日向顺平",
+        "火神大我",
+        "黑子哲也",
+        "相田丽子"
+      ],
+      "answer": 0,
+      "explanation": "日向顺平是诚凛篮球队队长。",
+      "difficulty": 4,
+      "tags": [
+        "黑子的篮球"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0352",
+      "question": "《足球小将》的主角是谁？",
+      "options": [
+        "大空翼",
+        "日向小次郎",
+        "若林源三",
+        "岬太郎"
+      ],
+      "answer": 0,
+      "explanation": "大空翼是《足球小将》的主角，梦想成为世界第一球员。",
+      "difficulty": 2,
+      "tags": [
+        "足球小将"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0353",
+      "question": "《网球王子》中，青学网球部的部长是谁？",
+      "options": [
+        "手冢国光",
+        "不二周助",
+        "越前龙马",
+        "迹部景吾"
+      ],
+      "answer": 0,
+      "explanation": "手冢国光是青春学园网球部部长。",
+      "difficulty": 2,
+      "tags": [
+        "网球王子"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0354",
+      "question": "《幽游白书》中，使用“邪王炎杀拳”的是谁？",
+      "options": [
+        "飞影",
+        "藏马",
+        "桑原和真",
+        "浦饭幽助"
+      ],
+      "answer": 0,
+      "explanation": "飞影使用邪王炎杀拳，解放黑炎的力量。",
+      "difficulty": 3,
+      "tags": [
+        "幽游白书"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0355",
+      "question": "《浪客剑心》中，剑心脸上的十字伤疤是谁留下的？",
+      "options": [
+        "雪代巴",
+        "神谷薰",
+        "斋藤一",
+        "志志雄真实"
+      ],
+      "answer": 0,
+      "explanation": "十字伤的第二道是雪代巴临死前留下的。",
+      "difficulty": 4,
+      "tags": [
+        "浪客剑心"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0356",
+      "question": "《我的英雄学院》中，绿谷出久的竞争对手兼青梅竹马是？",
+      "options": [
+        "爆豪胜己",
+        "轰焦冻",
+        "饭田天哉",
+        "死柄木弔"
+      ],
+      "answer": 0,
+      "explanation": "爆豪胜己与绿谷出久从小相识，自尊心极强。",
+      "difficulty": 2,
+      "tags": [
+        "我的英雄学院"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0357",
+      "question": "《我的英雄学院》中，轰焦冻的个性是？",
+      "options": [
+        "半冷半燃",
+        "爆破",
+        "消除个性",
+        "影缝"
+      ],
+      "answer": 0,
+      "explanation": "轰焦冻右半身冰冷、左半身燃烧，个性为“半冷半燃”。",
+      "difficulty": 3,
+      "tags": [
+        "我的英雄学院"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0358",
+      "question": "《一拳超人》中，英雄协会 S 级排名第一的英雄是？",
+      "options": [
+        "爆破",
+        "埼玉",
+        "龙卷",
+        "King"
+      ],
+      "answer": 0,
+      "explanation": "爆破是 S 级第 1 位英雄，行踪神秘。",
+      "difficulty": 4,
+      "tags": [
+        "一拳超人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0359",
+      "question": "《妖精的尾巴》中，纳兹的猫型搭档叫什么？",
+      "options": [
+        "哈比",
+        "夏露露",
+        "潘萨利力",
+        "弗洛西"
+      ],
+      "answer": 0,
+      "explanation": "哈比是纳兹的猫型搭档，能说人话。",
+      "difficulty": 3,
+      "tags": [
+        "妖精的尾巴"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0360",
+      "question": "《七大罪》中，梅利奥达斯在猪帽子亭的职务是？",
+      "options": [
+        "店长",
+        "厨师",
+        "服务员",
+        "会计"
+      ],
+      "answer": 0,
+      "explanation": "梅利奥达斯是猪帽子亭的店长。",
+      "difficulty": 2,
+      "tags": [
+        "七大罪"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0361",
+      "question": "《黑色五叶草》的主角是谁？",
+      "options": [
+        "阿斯塔",
+        "尤诺",
+        "夜见",
+        "马格纳"
+      ],
+      "answer": 0,
+      "explanation": "阿斯塔没有魔力，却靠反魔法剑加入黑色暴牛团。",
+      "difficulty": 2,
+      "tags": [
+        "黑色五叶草"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0362",
+      "question": "《东京喰种》中，有马贵将被称为什么？",
+      "options": [
+        "CCG 死神",
+        "独眼之王",
+        "青铜树首领",
+        "白鸽搜查官"
+      ],
+      "answer": 0,
+      "explanation": "有马贵将是 CCG 的最强搜查官，被称为“CCG 的死神”。",
+      "difficulty": 4,
+      "tags": [
+        "东京喰种"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0363",
+      "question": "漫画《亚人》的主角叫什么名字？",
+      "options": [
+        "永井圭",
+        "中野攻",
+        "佐藤",
+        "户崎优"
+      ],
+      "answer": 0,
+      "explanation": "永井圭是身份被发现的亚人，被迫逃亡。",
+      "difficulty": 3,
+      "tags": [
+        "亚人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0364",
+      "question": "《东京复仇者》的主角是谁？",
+      "options": [
+        "花垣武道",
+        "佐野万次郎",
+        "场地圭介",
+        "松野千冬"
+      ],
+      "answer": 0,
+      "explanation": "花垣武道穿越回中学时代，试图改变朋友的命运。",
+      "difficulty": 3,
+      "tags": [
+        "东京复仇者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0365",
+      "question": "《迷宫饭》中，莱欧斯一行人如何解决迷宫里的粮食问题？",
+      "options": [
+        "用魔物做料理",
+        "向冒险者购买",
+        "靠魔法变食物",
+        "挖野菜充饥"
+      ],
+      "answer": 0,
+      "explanation": "他们自食其力，把迷宫里的魔物做成各种料理。",
+      "difficulty": 3,
+      "tags": [
+        "迷宫饭"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0366",
+      "question": "《为美好的世界献上祝福！》中，佐藤和真转生时带走的女神是？",
+      "options": [
+        "阿库娅",
+        "惠惠",
+        "达克妮斯",
+        "伊丽丝"
+      ],
+      "answer": 0,
+      "explanation": "和真转生异世界时把女神阿库娅一起带走了。",
+      "difficulty": 2,
+      "tags": [
+        "为美好的世界"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0367",
+      "question": "《Overlord》中，安兹等人的据点叫什么？",
+      "options": [
+        "纳萨力克",
+        "艾尔奇亚",
+        "阿克塞尔",
+        "安兹公国"
+      ],
+      "answer": 0,
+      "explanation": "纳萨力克地下大坟墓是公会据点。",
+      "difficulty": 3,
+      "tags": [
+        "Overlord"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0368",
+      "question": "《钢之炼金术师》中，爱德华兄弟的炼金术师父是谁？",
+      "options": [
+        "伊兹米·卡迪斯",
+        "霍恩海姆",
+        "马斯坦",
+        "阿姆斯特朗"
+      ],
+      "answer": 0,
+      "explanation": "伊兹米·卡迪斯是艾尔利克兄弟的严师。",
+      "difficulty": 4,
+      "tags": [
+        "钢之炼金术师"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0369",
+      "question": "《钢之炼金术师》中，爱德华用炼金术修复失去的右臂，装上了什么？",
+      "options": [
+        "机械铠",
+        "义肢木手",
+        "炼成阵",
+        "银之手"
+      ],
+      "answer": 0,
+      "explanation": "爱德华用机械铠代替失去的右臂和左腿。",
+      "difficulty": 2,
+      "tags": [
+        "钢之炼金术师"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0370",
+      "question": "《家庭教师 HITMAN REBORN!》中，泽田纲吉的家庭教师是谁？",
+      "options": [
+        "里包恩",
+        "云雀恭弥",
+        "狱寺隼人",
+        "山本武"
+      ],
+      "answer": 0,
+      "explanation": "里包恩是彭格列家族派来的婴儿杀手家庭教师。",
+      "difficulty": 3,
+      "tags": [
+        "家庭教师"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0371",
+      "question": "《犬夜叉》中，与犬夜叉争夺“四魂之玉”的邪恶半妖是谁？",
+      "options": [
+        "奈落",
+        "杀生丸",
+        "钢牙",
+        "弥勒"
+      ],
+      "answer": 0,
+      "explanation": "奈落是收集四魂之玉、制造种种阴谋的半妖。",
+      "difficulty": 2,
+      "tags": [
+        "犬夜叉"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0372",
+      "question": "《乱马 1/2》中，早乙女乱马被冷水泼到后会变成什么？",
+      "options": [
+        "女生",
+        "熊猫",
+        "猪",
+        "猫"
+      ],
+      "answer": 0,
+      "explanation": "乱马遇冷水会变成女生，遇热水才变回来。",
+      "difficulty": 2,
+      "tags": [
+        "乱马1/2"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0373",
+      "question": "《头文字 D》的主角是谁？",
+      "options": [
+        "藤原拓海",
+        "高桥凉介",
+        "中里毅",
+        "须藤京一"
+      ],
+      "answer": 0,
+      "explanation": "藤原拓海是豆腐店的儿子，驾驶 AE86 在山路漂移。",
+      "difficulty": 2,
+      "tags": [
+        "头文字D"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0374",
+      "question": "《声之形》的男主角是谁？",
+      "options": [
+        "石田将也",
+        "立花泷",
+        "有马公生",
+        "折木奉太郎"
+      ],
+      "answer": 0,
+      "explanation": "石田将也小时候欺凌过西宫硝子，后来寻求赎罪与沟通。",
+      "difficulty": 3,
+      "tags": [
+        "剧场版"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0375",
+      "question": "《声之形》的女主角是谁？",
+      "options": [
+        "西宫硝子",
+        "西宫结弦",
+        "植野直花",
+        "川井未希"
+      ],
+      "answer": 0,
+      "explanation": "西宫硝子是听障少女，转学到石田的班级。",
+      "difficulty": 3,
+      "tags": [
+        "剧场版"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0376",
+      "question": "《声之形》的动画由哪家公司制作？",
+      "options": [
+        "京都动画",
+        "P.A.WORKS",
+        "MAPPA",
+        "A-1 Pictures"
+      ],
+      "answer": 0,
+      "explanation": "《声之形》是京都动画制作的剧场版。",
+      "difficulty": 2,
+      "tags": [
+        "制作公司"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0377",
+      "question": "《吹响吧！上低音号》中，主角是谁？",
+      "options": [
+        "黄前久美子",
+        "高坂丽奈",
+        "加藤叶月",
+        "川岛绿辉"
+      ],
+      "answer": 0,
+      "explanation": "黄前久美子是北宇治高中吹奏乐部的成员，吹上低音号。",
+      "difficulty": 3,
+      "tags": [
+        "吹响吧上低音号"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0378",
+      "question": "《利兹与青鸟》中，两位主角分别演奏双簧管和？",
+      "options": [
+        "长笛",
+        "小号",
+        "单簧管",
+        "萨克斯"
+      ],
+      "answer": 0,
+      "explanation": "铠冢霙吹双簧管，伞木希美吹长笛。",
+      "difficulty": 4,
+      "tags": [
+        "剧场版"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0379",
+      "question": "剧场版动画《普罗米亚》的导演是？",
+      "options": [
+        "今石洋之",
+        "细田守",
+        "新海诚",
+        "汤浅政明"
+      ],
+      "answer": 0,
+      "explanation": "《普罗米亚》由今石洋之执导，TRIGGER 制作。",
+      "difficulty": 4,
+      "tags": [
+        "剧场版"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0380",
+      "question": "《声之形》的导演是？",
+      "options": [
+        "山田尚子",
+        "新海诚",
+        "细田守",
+        "武本康弘"
+      ],
+      "answer": 0,
+      "explanation": "《声之形》由山田尚子执导。",
+      "difficulty": 4,
+      "tags": [
+        "剧场版"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0381",
+      "question": "动画电影《我想吃掉你的胰脏》的女主角是？",
+      "options": [
+        "山内有樱",
+        "志贺春树",
+        "山内一叶",
+        "香澄"
+      ],
+      "answer": 0,
+      "explanation": "山内有樱是身患胰脏疾病的少女，志贺春树是男主角。",
+      "difficulty": 4,
+      "tags": [
+        "剧场版"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0383",
+      "question": "《福音战士新剧场版》四部曲的最后一部是？",
+      "options": [
+        "终",
+        "破",
+        "序",
+        "Q"
+      ],
+      "answer": 0,
+      "explanation": "四部曲顺序为序、破、Q、终。",
+      "difficulty": 3,
+      "tags": [
+        "EVA"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0384",
+      "question": "《灌篮高手》剧场版《THE FIRST SLAM DUNK》由谁执导？",
+      "options": [
+        "井上雄彦",
+        "尾田荣一郎",
+        "汤浅政明",
+        "山田尚子"
+      ],
+      "answer": 0,
+      "explanation": "原作者井上雄彦亲自执导了该剧场版。",
+      "difficulty": 3,
+      "tags": [
+        "剧场版"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0385",
+      "question": "汤浅政明执导、改编自森见登美彦小说的动画电影是？",
+      "options": [
+        "春宵苦短",
+        "有顶天家族",
+        "四叠半神话",
+        "乒乓"
+      ],
+      "answer": 0,
+      "explanation": "《春宵苦短，少女前进吧！》是汤浅政明执导的动画电影。",
+      "difficulty": 4,
+      "tags": [
+        "剧场版"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0386",
+      "question": "动画电影《声之形》改编自谁的同名漫画？",
+      "options": [
+        "大今良时",
+        "小畑健",
+        "横枪萌果",
+        "藤本树"
+      ],
+      "answer": 0,
+      "explanation": "《声之形》原作是大今良时的漫画。",
+      "difficulty": 4,
+      "tags": [
+        "剧场版"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0387",
+      "question": "《某科学的超电磁炮》的动画制作公司是？",
+      "options": [
+        "J.C.STAFF",
+        "A-1 Pictures",
+        "BONES",
+        "SHAFT"
+      ],
+      "answer": 0,
+      "explanation": "《某科学的超电磁炮》由 J.C.STAFF 制作。",
+      "difficulty": 3,
+      "tags": [
+        "制作公司"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0388",
+      "question": "《灼眼的夏娜》的动画制作公司是？",
+      "options": [
+        "J.C.Staff",
+        "京都动画",
+        "MAPPA",
+        "ufotable"
+      ],
+      "answer": 0,
+      "explanation": "《灼眼的夏娜》由 J.C.Staff 制作。",
+      "difficulty": 4,
+      "tags": [
+        "制作公司"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0389",
+      "question": "《刀剑神域》的 TV 动画由哪家公司制作？",
+      "options": [
+        "A-1 Pictures",
+        "京都动画",
+        "BONES",
+        "J.C.Staff"
+      ],
+      "answer": 0,
+      "explanation": "《刀剑神域》由 A-1 Pictures 制作。",
+      "difficulty": 3,
+      "tags": [
+        "制作公司"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0390",
+      "question": "《物语系列》的动画制作公司是？",
+      "options": [
+        "SHAFT",
+        "京都动画",
+        "A-1 Pictures",
+        "J.C.Staff"
+      ],
+      "answer": 0,
+      "explanation": "《物语系列》由 SHAFT 制作。",
+      "difficulty": 3,
+      "tags": [
+        "制作公司"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0391",
+      "question": "《Fate/Zero》的动画制作公司是？",
+      "options": [
+        "ufotable",
+        "A-1 Pictures",
+        "MAPPA",
+        "BONES"
+      ],
+      "answer": 0,
+      "explanation": "《Fate/Zero》由 ufotable 制作。",
+      "difficulty": 3,
+      "tags": [
+        "制作公司"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0392",
+      "question": "《赛马娘 Pretty Derby》第一季动画由哪家公司制作？",
+      "options": [
+        "P.A.WORKS",
+        "京都动画",
+        "BONES",
+        "SHAFT"
+      ],
+      "answer": 0,
+      "explanation": "《赛马娘》第一季由 P.A.WORKS 制作，第二季起由 Studio KAI 制作。",
+      "difficulty": 4,
+      "tags": [
+        "制作公司"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0393",
+      "question": "动画《白箱》讲述的是哪个行业的故事？",
+      "options": [
+        "动画制作",
+        "声优行业",
+        "电竞",
+        "摄影"
+      ],
+      "answer": 0,
+      "explanation": "《白箱》以动画制作公司为舞台，讲述制作进行等人的日常。",
+      "difficulty": 2,
+      "tags": [
+        "动画题材"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0394",
+      "question": "初代《机动战士高达》的导演是？",
+      "options": [
+        "富野由悠季",
+        "庵野秀明",
+        "安彦良和",
+        "大河原邦男"
+      ],
+      "answer": 0,
+      "explanation": "富野由悠季执导了初代高达，安彦良和负责角色设计。",
+      "difficulty": 4,
+      "tags": [
+        "高达"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0395",
+      "question": "动画中每集开头播放的歌曲通常简称为？",
+      "options": [
+        "OP",
+        "ED",
+        "OST",
+        "PV"
+      ],
+      "answer": 0,
+      "explanation": "OP 即片头曲（Opening），ED 为片尾曲。",
+      "difficulty": 1,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0396",
+      "question": "动画术语“ED”通常指什么？",
+      "options": [
+        "片尾曲",
+        "片头曲",
+        "预告片",
+        "原声带"
+      ],
+      "answer": 0,
+      "explanation": "ED 是 Ending 的缩写，指片尾曲。",
+      "difficulty": 1,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0397",
+      "question": "将漫画改编成动画的作品通常被称作？",
+      "options": [
+        "漫改",
+        "轻改",
+        "原创",
+        "游戏改"
+      ],
+      "answer": 0,
+      "explanation": "漫画改编简称“漫改”，轻小说改编简称“轻改”。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0398",
+      "question": "动画制作中，负责检查并修正作画质量的职位叫？",
+      "options": [
+        "作画监督",
+        "制片人",
+        "声优监督",
+        "音效监督"
+      ],
+      "answer": 0,
+      "explanation": "作画监督负责统一和修正原画、保证画面质量。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0403",
+      "question": "特拉法尔加·罗是哪种恶魔果实的能力者？",
+      "options": [
+        "手术果实",
+        "烧烧果实",
+        "线线果实",
+        "魂魂果实"
+      ],
+      "answer": 0,
+      "explanation": "罗是“红心海贼团”船长，手术果实能力者。",
+      "difficulty": 3,
+      "tags": [
+        "海贼王"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0408",
+      "question": "开发出飞雷神之术与影分身之术的是哪位火影？",
+      "options": [
+        "千手扉间",
+        "千手柱间",
+        "猿飞日斩",
+        "波风水门"
+      ],
+      "answer": 0,
+      "explanation": "二代目火影千手扉间开发了飞雷神、影分身等忍术。",
+      "difficulty": 4,
+      "tags": [
+        "火影忍者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0410",
+      "question": "《火影忍者》中，漩涡鸣人的母亲是谁？",
+      "options": [
+        "漩涡玖辛奈",
+        "日向雏田",
+        "春野芽吹",
+        "宇智波美琴"
+      ],
+      "answer": 0,
+      "explanation": "漩涡玖辛奈是来自涡之国的九尾人柱力，鸣人的母亲。",
+      "difficulty": 3,
+      "tags": [
+        "火影忍者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0411",
+      "question": "《死神》中，日番谷冬狮郎是护廷十三队第几番队队长？",
+      "options": [
+        "十番队",
+        "三番队",
+        "六番队",
+        "十三番队"
+      ],
+      "answer": 0,
+      "explanation": "日番谷冬狮郎是十番队队长，卍解为大红莲冰轮丸。",
+      "difficulty": 4,
+      "tags": [
+        "死神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0415",
+      "question": "《死神》十刃中，归刃名为“黑翼大魔”的是谁？",
+      "options": [
+        "乌尔奇奥拉",
+        "葛力姆乔",
+        "史塔克",
+        "拜勒岗"
+      ],
+      "answer": 0,
+      "explanation": "乌尔奇奥拉是十刃 No.4，归刃为黑翼大魔。",
+      "difficulty": 4,
+      "tags": [
+        "死神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0419",
+      "question": "悟空从北界王处学会的、能暂时成倍提升战斗力的招式是？",
+      "options": [
+        "界王拳",
+        "元气弹",
+        "太阳拳",
+        "瞬间移动"
+      ],
+      "answer": 0,
+      "explanation": "界王拳能暂时成倍提升力量，元气弹则是收集外界元气。",
+      "difficulty": 3,
+      "tags": [
+        "龙珠"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0420",
+      "question": "利威尔与三笠同属于哪个被王政府忌惮的家族？",
+      "options": [
+        "阿克曼",
+        "弗里茨",
+        "尤弥尔",
+        "雷斯"
+      ],
+      "answer": 0,
+      "explanation": "阿克曼一族拥有超越常人的战斗本能，曾遭王政府迫害。",
+      "difficulty": 3,
+      "tags": [
+        "进击的巨人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0431",
+      "question": "《电锯人》中，蕾塞变身后是哪种魔人？",
+      "options": [
+        "炸弹魔人",
+        "枪之魔人",
+        "血之魔人",
+        "电锯人"
+      ],
+      "answer": 0,
+      "explanation": "蕾塞是炸弹魔人，脖子上的拉环一拉就会爆炸。",
+      "difficulty": 4,
+      "tags": [
+        "电锯人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0432",
+      "question": "《电锯人》中，右眼戴眼罩的公安恶魔猎人姬野与哪种恶魔签订了契约？",
+      "options": [
+        "幽灵恶魔",
+        "狐狸恶魔",
+        "蛇之恶魔",
+        "未来恶魔"
+      ],
+      "answer": 0,
+      "explanation": "姬野以右眼为代价与幽灵恶魔签约。",
+      "difficulty": 3,
+      "tags": [
+        "电锯人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0434",
+      "question": "《间谍过家家》中，约尔的弟弟尤利表面上的职业是？",
+      "options": [
+        "秘密警察",
+        "杀手",
+        "医生",
+        "记者"
+      ],
+      "answer": 0,
+      "explanation": "尤利是国家保安局的秘密警察，暗中监视着劳埃德。",
+      "difficulty": 2,
+      "tags": [
+        "间谍过家家"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0435",
+      "question": "《间谍过家家》中，劳埃德圆眼镜的情报伙伴是？",
+      "options": [
+        "弗兰基",
+        "尤利",
+        "达米安",
+        "邦德"
+      ],
+      "answer": 0,
+      "explanation": "弗兰基是劳埃德的情报商兼技术伙伴。",
+      "difficulty": 3,
+      "tags": [
+        "间谍过家家"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0436",
+      "question": "《间谍过家家》中，阿尼亚的同班同学、德斯蒙德家次子是？",
+      "options": [
+        "达米安",
+        "邦德",
+        "尤利",
+        "弗兰基"
+      ],
+      "answer": 0,
+      "explanation": "达米安·德斯蒙德是阿尼亚在伊甸学园的同班同学。",
+      "difficulty": 3,
+      "tags": [
+        "间谍过家家"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0437",
+      "question": "《葬送的芙莉莲》中，菲伦的养父是谁？",
+      "options": [
+        "海塔",
+        "艾森",
+        "辛美尔",
+        "修塔尔克"
+      ],
+      "answer": 0,
+      "explanation": "海塔曾收养菲伦，临终前将菲伦托付给芙莉莲。",
+      "difficulty": 3,
+      "tags": [
+        "葬送的芙莉莲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0438",
+      "question": "《葬送的芙莉莲》中，参加一级魔法使考试的老魔法使是？",
+      "options": [
+        "邓肯",
+        "维亚贝鲁",
+        "赞泽",
+        "康涅"
+      ],
+      "answer": 0,
+      "explanation": "邓肯是年迈的一级魔法使考生，后来补入一级名额。",
+      "difficulty": 4,
+      "tags": [
+        "葬送的芙莉莲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0439",
+      "question": "《葬送的芙莉莲》中，芙莉莲的恩师、大魔法使是？",
+      "options": [
+        "芙拉梅",
+        "赛丽艾",
+        "菲伦",
+        "阿乌拉"
+      ],
+      "answer": 0,
+      "explanation": "芙拉梅是千年前的大魔法使，曾教导芙莉莲与赛丽艾。",
+      "difficulty": 4,
+      "tags": [
+        "葬送的芙莉莲"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0440",
+      "question": "《【我推的孩子】》中，黑川茜凭借什么能力在真人秀中脱颖而出？",
+      "options": [
+        "演技",
+        "唱功",
+        "舞蹈",
+        "绘画"
+      ],
+      "answer": 0,
+      "explanation": "黑川茜拥有极强的演技与观察模仿能力。",
+      "difficulty": 3,
+      "tags": [
+        "我推的孩子"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0441",
+      "question": "《【我推的孩子】》中，五反田泰志的职业是？",
+      "options": [
+        "电影导演",
+        "偶像制作人",
+        "医生",
+        "律师"
+      ],
+      "answer": 0,
+      "explanation": "五反田泰志是照看阿库亚的电影导演。",
+      "difficulty": 4,
+      "tags": [
+        "我推的孩子"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0442",
+      "question": "《药屋少女的呢喃》中，猫猫的养父是谁？",
+      "options": [
+        "罗门",
+        "罗汉",
+        "高顺",
+        "李白"
+      ],
+      "answer": 0,
+      "explanation": "罗门原是宫廷医生，收养了猫猫；罗汉是猫猫的生父。",
+      "difficulty": 4,
+      "tags": [
+        "药屋少女的呢喃"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0443",
+      "question": "《药屋少女的呢喃》的小说原作者是谁？",
+      "options": [
+        "日向夏",
+        "春场葱",
+        "赤坂明",
+        "横枪萌果"
+      ],
+      "answer": 0,
+      "explanation": "《药屋少女的呢喃》由日向夏原作，しのとうこ负责插画。",
+      "difficulty": 3,
+      "tags": [
+        "药屋少女的呢喃"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0444",
+      "question": "《孤独摇滚！》中，喜多郁代在乐队里担任？",
+      "options": [
+        "主唱兼吉他",
+        "鼓手",
+        "贝斯手",
+        "键盘手"
+      ],
+      "answer": 0,
+      "explanation": "喜多郁代是结束乐队的主唱兼吉他手。",
+      "difficulty": 3,
+      "tags": [
+        "孤独摇滚"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0445",
+      "question": "《莉可丽丝》中，锦木千束的搭档是谁？",
+      "options": [
+        "井之上泷奈",
+        "真岛",
+        "中原瑞希",
+        "胡桃"
+      ],
+      "answer": 0,
+      "explanation": "井之上泷奈是千束在 LycoReco 的搭档。",
+      "difficulty": 2,
+      "tags": [
+        "莉可丽丝"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0446",
+      "question": "《莉可丽丝》中，追求“平衡”的恐怖分子首领是？",
+      "options": [
+        "真岛",
+        "泷奈",
+        "千束",
+        "胡桃"
+      ],
+      "answer": 0,
+      "explanation": "真岛是策划袭击、追求所谓“平衡”的敌人。",
+      "difficulty": 3,
+      "tags": [
+        "莉可丽丝"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0447",
+      "question": "《辉夜大小姐想让我告白》中，学生会的会计是谁？",
+      "options": [
+        "石上优",
+        "白银御行",
+        "藤原千花",
+        "早坂爱"
+      ],
+      "answer": 0,
+      "explanation": "石上优是秀知院学生会的会计。",
+      "difficulty": 2,
+      "tags": [
+        "辉夜大小姐"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0448",
+      "question": "《Re:从零开始的异世界生活》中，昴最得力的内政官朋友是？",
+      "options": [
+        "奥托·苏文",
+        "尤里乌斯",
+        "罗兹瓦尔",
+        "加菲尔"
+      ],
+      "answer": 0,
+      "explanation": "奥托·苏文被昴救下后，成为其阵营的重要内政官。",
+      "difficulty": 3,
+      "tags": [
+        "Re:0"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0449",
+      "question": "《刀剑神域》中，血盟骑士团团长“希兹克利夫”的真身是？",
+      "options": [
+        "茅场晶彦",
+        "须乡伸之",
+        "菊冈诚二郎",
+        "比嘉健"
+      ],
+      "answer": 0,
+      "explanation": "希兹克利夫就是 SAO 的创造者茅场晶彦伪装的。",
+      "difficulty": 4,
+      "tags": [
+        "刀剑神域"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0450",
+      "question": "《命运石之门》中，自称“嘟嘟噜”、是冈部青梅竹马的是？",
+      "options": [
+        "椎名真由理",
+        "牧濑红莉栖",
+        "阿万音铃羽",
+        "菲利斯"
+      ],
+      "answer": 0,
+      "explanation": "椎名真由理的口头禅是“嘟嘟噜”。",
+      "difficulty": 2,
+      "tags": [
+        "命运石之门"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0451",
+      "question": "《命运石之门》中，被称作“打工战士”的是谁？",
+      "options": [
+        "阿万音铃羽",
+        "椎名真由理",
+        "桐生萌郁",
+        "漆原琉华"
+      ],
+      "answer": 0,
+      "explanation": "阿万音铃羽从未来穿越而来，以“打工战士”的身份行动。",
+      "difficulty": 3,
+      "tags": [
+        "命运石之门"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0452",
+      "question": "《凉宫春日的忧郁》中，男主角被称作？",
+      "options": [
+        "阿虚",
+        "古泉一树",
+        "谷口",
+        "国木田"
+      ],
+      "answer": 0,
+      "explanation": "男主角的真实姓名没有交代，被称作“阿虚”。",
+      "difficulty": 2,
+      "tags": [
+        "凉宫春日"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0453",
+      "question": "《轻音少女》中，秋山澪在轻音部担任？",
+      "options": [
+        "贝斯",
+        "吉他",
+        "鼓",
+        "键盘"
+      ],
+      "answer": 0,
+      "explanation": "秋山澪是轻音部的贝斯手，同时也是主唱之一。",
+      "difficulty": 2,
+      "tags": [
+        "轻音少女"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0454",
+      "question": "《轻音少女》中，被平泽唯取名“梓喵”的后辈是谁？",
+      "options": [
+        "中野梓",
+        "平泽忧",
+        "琴吹紬",
+        "田井中律"
+      ],
+      "answer": 0,
+      "explanation": "中野梓是晚一年加入轻音部的吉他手，外号“梓喵”。",
+      "difficulty": 3,
+      "tags": [
+        "轻音少女"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0455",
+      "question": "《全职猎人》中，小杰的挚友、出身杀手家族的是？",
+      "options": [
+        "奇犽",
+        "酷拉皮卡",
+        "雷欧力",
+        "西索"
+      ],
+      "answer": 0,
+      "explanation": "奇犽·揍敌客出身巴托奇亚共和国的杀手世家。",
+      "difficulty": 2,
+      "tags": [
+        "全职猎人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0456",
+      "question": "《全职猎人》中，为了夺回族人的“火红眼”而成为猎人的是？",
+      "options": [
+        "酷拉皮卡",
+        "奇犽",
+        "雷欧力",
+        "凯特"
+      ],
+      "answer": 0,
+      "explanation": "酷拉皮卡是窟卢塔族唯一的幸存者，誓要夺回火红眼。",
+      "difficulty": 3,
+      "tags": [
+        "全职猎人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0457",
+      "question": "《全职猎人》嵌合蚁篇中，蚁王的名字是？",
+      "options": [
+        "梅路艾姆",
+        "尼特罗",
+        "凯特",
+        "库洛洛"
+      ],
+      "answer": 0,
+      "explanation": "蚁王梅路艾姆是嵌合蚁篇的核心角色。",
+      "difficulty": 4,
+      "tags": [
+        "全职猎人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0458",
+      "question": "《银魂》中，万事屋里戴眼镜、负责吐槽的是谁？",
+      "options": [
+        "志村新八",
+        "桂小太郎",
+        "土方十四郎",
+        "冲田总悟"
+      ],
+      "answer": 0,
+      "explanation": "志村新八是万事屋的吐槽役，被银时吐槽“本体是眼镜”。",
+      "difficulty": 2,
+      "tags": [
+        "银魂"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0459",
+      "question": "《银魂》中，真选组副长、蛋黄酱狂热爱好者是谁？",
+      "options": [
+        "土方十四郎",
+        "近藤勋",
+        "冲田总悟",
+        "桂小太郎"
+      ],
+      "answer": 0,
+      "explanation": "土方十四郎是鬼之副长，吃什么都加蛋黄酱。",
+      "difficulty": 2,
+      "tags": [
+        "银魂"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0460",
+      "question": "《排球少年！！》中，白鸟泽学园排球部的主将是？",
+      "options": [
+        "牛岛若利",
+        "及川彻",
+        "孤爪研磨",
+        "宫侑"
+      ],
+      "answer": 0,
+      "explanation": "牛岛若利是白鸟泽的“绝对王者”主将，重炮接应。",
+      "difficulty": 3,
+      "tags": [
+        "排球少年"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0461",
+      "question": "《排球少年！！》中，音驹高中的二传手、爱打游戏的是？",
+      "options": [
+        "孤爪研磨",
+        "黑尾铁朗",
+        "及川彻",
+        "宫侑"
+      ],
+      "answer": 0,
+      "explanation": "孤爪研磨是音驹的大脑二传，私下是游戏宅。",
+      "difficulty": 3,
+      "tags": [
+        "排球少年"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0462",
+      "question": "《排球少年！！》中，青叶城西的二传手、被称作“大王”的是？",
+      "options": [
+        "及川彻",
+        "影山飞雄",
+        "宫侑",
+        "赤苇京治"
+      ],
+      "answer": 0,
+      "explanation": "及川彻是影山的前辈，被称作“青叶城西的大王”。",
+      "difficulty": 3,
+      "tags": [
+        "排球少年"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0463",
+      "question": "《黑子的篮球》中，奇迹世代的队长、后来效力洛山高校的是？",
+      "options": [
+        "赤司征十郎",
+        "青峰大辉",
+        "黄濑凉太",
+        "绿间真太郎"
+      ],
+      "answer": 0,
+      "explanation": "赤司征十郎是奇迹世代的队长，拥有天帝之眼。",
+      "difficulty": 3,
+      "tags": [
+        "黑子的篮球"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0464",
+      "question": "《黑子的篮球》中，以“不定式投篮”闻名的是？",
+      "options": [
+        "青峰大辉",
+        "绿间真太郎",
+        "紫原敦",
+        "黄濑凉太"
+      ],
+      "answer": 0,
+      "explanation": "青峰大辉拥有超高速的“不定式投篮”。",
+      "difficulty": 3,
+      "tags": [
+        "黑子的篮球"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0465",
+      "question": "《网球王子》中，不二周助的“三种回击”不包括下列哪一招？",
+      "options": [
+        "零式削球",
+        "飞燕还巢",
+        "棕熊落网",
+        "白鲸"
+      ],
+      "answer": 0,
+      "explanation": "不二的三种回击是飞燕还巢、棕熊落网、白鲸；零式削球属于手冢国光。",
+      "difficulty": 4,
+      "tags": [
+        "网球王子"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0466",
+      "question": "《灌篮高手》中，湘北篮球队的王牌球员是？",
+      "options": [
+        "流川枫",
+        "樱木花道",
+        "三井寿",
+        "宫城良田"
+      ],
+      "answer": 0,
+      "explanation": "流川枫是湘北篮球队的王牌，被称为“进攻之鬼”。",
+      "difficulty": 1,
+      "tags": [
+        "灌篮高手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0467",
+      "question": "《灌篮高手》中，陵南高中的王牌球员是？",
+      "options": [
+        "仙道彰",
+        "牧绅一",
+        "藤真健司",
+        "泽北荣治"
+      ],
+      "answer": 0,
+      "explanation": "仙道彰是陵南的王牌，才华横溢的控球前锋。",
+      "difficulty": 3,
+      "tags": [
+        "灌篮高手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0468",
+      "question": "《灌篮高手》中，山王工业篮球队的王牌球员是？",
+      "options": [
+        "泽北荣治",
+        "仙道彰",
+        "牧绅一",
+        "诸星大"
+      ],
+      "answer": 0,
+      "explanation": "泽北荣治是山王工业的王牌，被誉为日本第一高中生。",
+      "difficulty": 4,
+      "tags": [
+        "灌篮高手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0469",
+      "question": "《幽游白书》暗黑武术会篇中，浦饭幽助于决胜战击败的是？",
+      "options": [
+        "户愚吕弟",
+        "仙水忍",
+        "户愚吕兄",
+        "铃木"
+      ],
+      "answer": 0,
+      "explanation": "暗黑武术会决赛中，幽助击败了户愚吕弟。",
+      "difficulty": 4,
+      "tags": [
+        "幽游白书"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0470",
+      "question": "《浪客剑心》中，绯村剑心的师父、飞天御剑流的继承人是？",
+      "options": [
+        "比古清十郎",
+        "斋藤一",
+        "志志雄真实",
+        "相乐左之助"
+      ],
+      "answer": 0,
+      "explanation": "比古清十郎是飞天御剑流第十三代继承人，剑心的师父。",
+      "difficulty": 3,
+      "tags": [
+        "浪客剑心"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0471",
+      "question": "《钢之炼金术师》中，称号为“焰之炼金术师”的是谁？",
+      "options": [
+        "罗伊·马斯坦",
+        "爱德华",
+        "阿尔冯斯",
+        "休斯"
+      ],
+      "answer": 0,
+      "explanation": "罗伊·马斯坦是国军大佐兼国家炼金术师“焰之炼金术师”。",
+      "difficulty": 2,
+      "tags": [
+        "钢之炼金术师"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0472",
+      "question": "《钢之炼金术师》中，阿尔冯斯失去肉体后，灵魂被固定在什么里？",
+      "options": [
+        "铠甲",
+        "机械铠",
+        "石头",
+        "玩偶"
+      ],
+      "answer": 0,
+      "explanation": "爱德华将阿尔冯斯的灵魂炼成在铠甲上。",
+      "difficulty": 2,
+      "tags": [
+        "钢之炼金术师"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0473",
+      "question": "《钢之炼金术师》中，能提供巨大炼成能量、代价昂贵的红色石头是？",
+      "options": [
+        "贤者之石",
+        "机械铠",
+        "炼成阵",
+        "太阳之石"
+      ],
+      "answer": 0,
+      "explanation": "贤者之石可无视等价交换原则辅助炼成，原料是活人的灵魂。",
+      "difficulty": 3,
+      "tags": [
+        "钢之炼金术师"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0474",
+      "question": "《妖精的尾巴》中，使用“星灵魔法”的金发少女是？",
+      "options": [
+        "露西",
+        "艾露莎",
+        "温蒂",
+        "朱毕安"
+      ],
+      "answer": 0,
+      "explanation": "露西·哈特菲利亚是星灵魔导士，用钥匙召唤星灵。",
+      "difficulty": 2,
+      "tags": [
+        "妖精的尾巴"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0475",
+      "question": "《妖精的尾巴》中，人称“妖精女王”、使用换装魔法的剑士是？",
+      "options": [
+        "艾露莎",
+        "米拉杰",
+        "温蒂",
+        "朱毕安"
+      ],
+      "answer": 0,
+      "explanation": "艾露莎·舒卡勒托能瞬间换装各种铠甲与武器。",
+      "difficulty": 3,
+      "tags": [
+        "妖精的尾巴"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0476",
+      "question": "《七大罪》中，拥有不死之身、背负“贪婪之罪”的是？",
+      "options": [
+        "班",
+        "金",
+        "高瑟",
+        "艾斯卡诺"
+      ],
+      "answer": 0,
+      "explanation": "班喝下生命之泉变得不死，罪名是贪婪。",
+      "difficulty": 3,
+      "tags": [
+        "七大罪"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0477",
+      "question": "《黑色五叶草》中，与阿斯塔一起长大、使用风魔法的竞争对手是？",
+      "options": [
+        "尤诺",
+        "夜见",
+        "马格纳",
+        "拉克"
+      ],
+      "answer": 0,
+      "explanation": "尤诺与阿斯塔同在教堂长大，拥有风精灵加护。",
+      "difficulty": 3,
+      "tags": [
+        "黑色五叶草"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0478",
+      "question": "《黑色五叶草》中，黑色暴牛团的团长是谁？",
+      "options": [
+        "夜见·介大",
+        "尤诺",
+        "威廉·凡强斯",
+        "费根里昂"
+      ],
+      "answer": 0,
+      "explanation": "夜见·介大是黑色暴牛团的团长，使用暗魔法。",
+      "difficulty": 3,
+      "tags": [
+        "黑色五叶草"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0479",
+      "question": "《我的英雄学院》中，丽日御茶子的个性是什么？",
+      "options": [
+        "无重力",
+        "爆破",
+        "半冷半燃",
+        "蛙"
+      ],
+      "answer": 0,
+      "explanation": "丽日御茶子的个性是“无重力”，能让触碰到的物体失重。",
+      "difficulty": 2,
+      "tags": [
+        "我的英雄学院"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0480",
+      "question": "《一拳超人》中，师从邦古、自称“英雄猎人”的是？",
+      "options": [
+        "饿狼",
+        "音速的索尼克",
+        "杰诺斯",
+        "无证骑士"
+      ],
+      "answer": 0,
+      "explanation": "饿狼原是邦古的弟子，后来走上猎杀英雄的道路。",
+      "difficulty": 3,
+      "tags": [
+        "一拳超人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0481",
+      "question": "《东京喰种》中，金木研在 20 区咖啡厅“古董”认识的喰种少女是？",
+      "options": [
+        "雾岛董香",
+        "神代利世",
+        "笛口雏实",
+        "艾特"
+      ],
+      "answer": 0,
+      "explanation": "雾岛董香是古董咖啡厅的店员，也是金木的重要同伴。",
+      "difficulty": 3,
+      "tags": [
+        "东京喰种"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0482",
+      "question": "《为美好的世界献上祝福！》中，红魔族少女惠惠最痴迷的魔法是？",
+      "options": [
+        "爆裂魔法",
+        "治愈魔法",
+        "召唤魔法",
+        "空间魔法"
+      ],
+      "answer": 0,
+      "explanation": "惠惠每天都要放一发爆裂魔法，否则浑身不适。",
+      "difficulty": 2,
+      "tags": [
+        "为美好的世界"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0483",
+      "question": "《关于我转生变成史莱姆这档事》中，被利姆鲁吞下的暴风龙叫什么？",
+      "options": [
+        "维鲁德拉",
+        "静",
+        "岚牙",
+        "红丸"
+      ],
+      "answer": 0,
+      "explanation": "暴风龙维鲁德拉被封印在洞窟中，后被利姆鲁吞入体内。",
+      "difficulty": 3,
+      "tags": [
+        "转生史莱姆"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0484",
+      "question": "《幽灵公主》中，被狼神养大的少女叫什么？",
+      "options": [
+        "珊",
+        "娜乌西卡",
+        "琪琪",
+        "苏菲"
+      ],
+      "answer": 0,
+      "explanation": "珊由白狼神养大，是幽灵公主。",
+      "difficulty": 3,
+      "tags": [
+        "吉卜力"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0485",
+      "question": "《借东西的小人阿莉埃蒂》的导演是谁？",
+      "options": [
+        "米林宏昌",
+        "近藤喜文",
+        "高畑勋",
+        "宫崎骏"
+      ],
+      "answer": 0,
+      "explanation": "米林宏昌执导了《借东西的小人阿莉埃蒂》。",
+      "difficulty": 4,
+      "tags": [
+        "吉卜力"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0486",
+      "question": "吉卜力作品《侧耳倾听》的导演是谁？",
+      "options": [
+        "近藤喜文",
+        "米林宏昌",
+        "细田守",
+        "庵野秀明"
+      ],
+      "answer": 0,
+      "explanation": "《侧耳倾听》由近藤喜文执导，宫崎骏负责剧本。",
+      "difficulty": 4,
+      "tags": [
+        "吉卜力"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0487",
+      "question": "以圣诞夜三个流浪者为主角的动画电影《东京教父》的导演是？",
+      "options": [
+        "今敏",
+        "押井守",
+        "大友克洋",
+        "今石洋之"
+      ],
+      "answer": 0,
+      "explanation": "《东京教父》由今敏执导。",
+      "difficulty": 3,
+      "tags": [
+        "今敏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0488",
+      "question": "《紫罗兰永恒花园》的女主角是谁？",
+      "options": [
+        "薇尔莉特",
+        "宫水三叶",
+        "岩户铃芽",
+        "千代子"
+      ],
+      "answer": 0,
+      "explanation": "薇尔莉特·伊芙加登是一名代笔写信的“自动手记人偶”。",
+      "difficulty": 2,
+      "tags": [
+        "紫罗兰永恒花园"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0489",
+      "question": "《摇曳露营△》中，喜欢单人露营的女主角是？",
+      "options": [
+        "志摩凛",
+        "各务原抚子",
+        "大垣千明",
+        "犬山葵"
+      ],
+      "answer": 0,
+      "explanation": "志摩凛喜欢独自露营，后来结识了抚子。",
+      "difficulty": 3,
+      "tags": [
+        "摇曳露营"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0490",
+      "question": "为《龙与虎》逢坂大河配音的声优是？",
+      "options": [
+        "钉宫理惠",
+        "花泽香菜",
+        "早见沙织",
+        "堀江由衣"
+      ],
+      "answer": 0,
+      "explanation": "钉宫理惠是逢坂大河的声优，以傲娇角色闻名。",
+      "difficulty": 3,
+      "tags": [
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0491",
+      "question": "为《物语系列》千石抚子配音的声优是？",
+      "options": [
+        "花泽香菜",
+        "坂本真绫",
+        "泽城美雪",
+        "斋藤千和"
+      ],
+      "answer": 0,
+      "explanation": "千石抚子由花泽香菜配音，她还演唱了角色歌《恋爱循环》。",
+      "difficulty": 4,
+      "tags": [
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0492",
+      "question": "为《黑执事》塞巴斯蒂安配音的声优是？",
+      "options": [
+        "小野大辅",
+        "樱井孝宏",
+        "杉田智和",
+        "神谷浩史"
+      ],
+      "answer": 0,
+      "explanation": "小野大辅为恶魔执事塞巴斯蒂安配音。",
+      "difficulty": 4,
+      "tags": [
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0493",
+      "question": "为《我的青春恋爱物语果然有问题》雪之下雪乃配音的声优是？",
+      "options": [
+        "早见沙织",
+        "东山奈央",
+        "佐仓绫音",
+        "水濑祈"
+      ],
+      "answer": 0,
+      "explanation": "雪之下雪乃由早见沙织配音。",
+      "difficulty": 3,
+      "tags": [
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0495",
+      "question": "《新世纪福音战士》TV 版的导演是谁？",
+      "options": [
+        "庵野秀明",
+        "富野由悠季",
+        "渡边信一郎",
+        "水岛精二"
+      ],
+      "answer": 0,
+      "explanation": "庵野秀明是《新世纪福音战士》的导演与编剧。",
+      "difficulty": 2,
+      "tags": [
+        "EVA"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0496",
+      "question": "执导《星际牛仔》《混沌武士》的导演是？",
+      "options": [
+        "渡边信一郎",
+        "今石洋之",
+        "渡边步",
+        "几原邦彦"
+      ],
+      "answer": 0,
+      "explanation": "渡边信一郎执导了《星际牛仔》《混沌武士》等作品。",
+      "difficulty": 4,
+      "tags": [
+        "导演"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0497",
+      "question": "《未闻花名》的导演是谁？",
+      "options": [
+        "长井龙雪",
+        "冈田麿里",
+        "田中将贺",
+        "石原立也"
+      ],
+      "answer": 0,
+      "explanation": "《未闻花名》由长井龙雪执导，冈田麿里负责脚本。",
+      "difficulty": 4,
+      "tags": [
+        "导演"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0498",
+      "question": "《未闻花名》的系列构成与脚本是谁？",
+      "options": [
+        "冈田麿里",
+        "虚渊玄",
+        "大河内一楼",
+        "花田十辉"
+      ],
+      "answer": 0,
+      "explanation": "冈田麿里负责《未闻花名》的脚本与系列构成。",
+      "difficulty": 4,
+      "tags": [
+        "编剧"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0499",
+      "question": "《海贼王》TV 动画由哪家公司制作？",
+      "options": [
+        "东映动画",
+        "吉卜力工作室",
+        "SUNRISE",
+        "BONES"
+      ],
+      "answer": 0,
+      "explanation": "《海贼王》动画由东映动画制作。",
+      "difficulty": 2,
+      "tags": [
+        "制作公司"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0500",
+      "question": "动画制作中，决定每个镜头的构图与演出节奏、相当于“设计图”的职位叫？",
+      "options": [
+        "分镜",
+        "中割",
+        "上色",
+        "摄影"
+      ],
+      "answer": 0,
+      "explanation": "分镜（绘分镜）决定情节推进、镜头与演出节奏，是动画制作的设计图。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0501",
+      "question": "《Fate/stay night》中，冬木市的圣杯战争每多少年举行一次？",
+      "options": [
+        "60 年",
+        "10 年",
+        "30 年",
+        "100 年"
+      ],
+      "answer": 0,
+      "explanation": "圣杯战争原则上每 60 年举行一次，第四届与第五届只隔了 10 年。",
+      "difficulty": 4,
+      "tags": [
+        "Fate"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0502",
+      "question": "《Fate/stay night》中，Archer 的真名是？",
+      "options": [
+        "卫宫",
+        "吉尔伽美什",
+        "库·丘林",
+        "美狄亚"
+      ],
+      "answer": 0,
+      "explanation": "Archer 的真名是卫宫（EMIYA），来自未来的卫宫士郎。",
+      "difficulty": 4,
+      "tags": [
+        "Fate"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0503",
+      "question": "Fate 系列中，拥有“王之财宝”、被称作“金闪闪”的英灵是？",
+      "options": [
+        "吉尔伽美什",
+        "伊斯坎达尔",
+        "库·丘林",
+        "哈桑"
+      ],
+      "answer": 0,
+      "explanation": "吉尔伽美什是英雄王，宝具“王之财宝”能射出无数宝具。",
+      "difficulty": 2,
+      "tags": [
+        "Fate"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0504",
+      "question": "《Fate/stay night》中，远坂凛是哪个魔术家族的继承人？",
+      "options": [
+        "远坂",
+        "间桐",
+        "爱因兹贝伦",
+        "卫宫"
+      ],
+      "answer": 0,
+      "explanation": "远坂凛是冬木市管理者的远坂家继承人。",
+      "difficulty": 3,
+      "tags": [
+        "Fate"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0505",
+      "question": "《Fate/stay night》中，间桐樱在过继给间桐家之前姓什么？",
+      "options": [
+        "远坂",
+        "卫宫",
+        "爱因兹贝伦",
+        "藤村"
+      ],
+      "answer": 0,
+      "explanation": "樱原本是远坂家的女儿，被过继到间桐家。",
+      "difficulty": 4,
+      "tags": [
+        "Fate"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0506",
+      "question": "Fate 系列中，职阶“Lancer”通常使用什么武器？",
+      "options": [
+        "长枪",
+        "双刀",
+        "弓",
+        "法杖"
+      ],
+      "answer": 0,
+      "explanation": "Lancer 意为枪兵，代表英灵多使用长枪。",
+      "difficulty": 2,
+      "tags": [
+        "Fate"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0507",
+      "question": "《Fate/Zero》中，Saber 的御主是谁？",
+      "options": [
+        "卫宫切嗣",
+        "远坂时臣",
+        "间桐雁夜",
+        "肯尼斯"
+      ],
+      "answer": 0,
+      "explanation": "卫宫切嗣与 Saber 缔结契约；时臣的从者是 Archer。",
+      "difficulty": 3,
+      "tags": [
+        "Fate"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0508",
+      "question": "《Fate/Zero》中，Rider 的御主是谁？",
+      "options": [
+        "韦伯",
+        "卫宫切嗣",
+        "言峰绮礼",
+        "远坂时臣"
+      ],
+      "answer": 0,
+      "explanation": "韦伯·维尔维特召唤了 Rider 伊斯坎达尔，后来被称为埃尔梅罗二世。",
+      "difficulty": 3,
+      "tags": [
+        "Fate"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0509",
+      "question": "《Fate/stay night》中，与 Saber 缔结契约的御主是？",
+      "options": [
+        "卫宫士郎",
+        "远坂凛",
+        "间桐樱",
+        "言峰绮礼"
+      ],
+      "answer": 0,
+      "explanation": "卫宫士郎意外召唤 Saber 并成为她的御主；凛的从者是 Archer。",
+      "difficulty": 2,
+      "tags": [
+        "Fate"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0510",
+      "question": "Fate 系列中，七位常规从者职阶不包括下列哪一个？",
+      "options": [
+        "Ruler（裁定者）",
+        "Saber（剑之骑士）",
+        "Lancer（枪之骑士）",
+        "Archer（弓之骑士）"
+      ],
+      "answer": 0,
+      "explanation": "七大常规职阶为 Saber、Lancer、Archer、Rider、Caster、Assassin、Berserker；Ruler 是额外职阶。",
+      "difficulty": 4,
+      "tags": [
+        "Fate"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0511",
+      "question": "《中二病也要谈恋爱！》的女主角是谁？",
+      "options": [
+        "小鸟游六花",
+        "凸守早苗",
+        "丹生谷森夏",
+        "五月七日茴香"
+      ],
+      "answer": 0,
+      "explanation": "小鸟游六花自称拥有“邪王真眼”的中二病少女。",
+      "difficulty": 2,
+      "tags": [
+        "中二恋"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0512",
+      "question": "《中二病也要谈恋爱！》中，六花称自己的右眼封印着什么？",
+      "options": [
+        "邪王真眼",
+        "写轮眼",
+        "轮回眼",
+        "心眼"
+      ],
+      "answer": 0,
+      "explanation": "六花戴着眼罩，宣称右眼封印着“邪王真眼”。",
+      "difficulty": 3,
+      "tags": [
+        "中二恋"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0513",
+      "question": "《中二病也要谈恋爱！》的男主角是谁？",
+      "options": [
+        "富樫勇太",
+        "富樫樟叶",
+        "丹生谷森夏",
+        "一色诚"
+      ],
+      "answer": 0,
+      "explanation": "富樫勇太曾是中二病“漆黑烈焰使”，一心想告别黑历史。",
+      "difficulty": 3,
+      "tags": [
+        "中二恋"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0514",
+      "question": "《中二病也要谈恋爱！》中，把六花称作“主人”的初中生是谁？",
+      "options": [
+        "凸守早苗",
+        "丹生谷森夏",
+        "五月七日茴香",
+        "小友"
+      ],
+      "answer": 0,
+      "explanation": "凸守早苗自称是六花的“Servant”，常用“Death”收尾。",
+      "difficulty": 3,
+      "tags": [
+        "中二恋"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0515",
+      "question": "《败犬女主太多了！》的男主角叫什么？",
+      "options": [
+        "温水和彦",
+        "小鞠知花",
+        "八奈见杏菜",
+        "温水佳树"
+      ],
+      "answer": 0,
+      "explanation": "温水和彦是作品男主角，石蕗高中学生。",
+      "difficulty": 3,
+      "tags": [
+        "败犬女主"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0516",
+      "question": "《败犬女主太多了！》中，食量惊人的吃货系女主是谁？",
+      "options": [
+        "八奈见杏菜",
+        "烧盐柠檬",
+        "小鞠知花",
+        "月之木古都"
+      ],
+      "answer": 0,
+      "explanation": "八奈见杏菜是石蕗高中的吃货败犬女主。",
+      "difficulty": 3,
+      "tags": [
+        "败犬女主"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0517",
+      "question": "《败犬女主太多了！》中，温水最初加入的社团是？",
+      "options": [
+        "文艺部",
+        "轻音部",
+        "侍奉部",
+        "古典部"
+      ],
+      "answer": 0,
+      "explanation": "温水被拉进石蕗高中的文艺部。",
+      "difficulty": 4,
+      "tags": [
+        "败犬女主"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0518",
+      "question": "《败犬女主太多了！》文艺部里怕生、爱聊作品的少女是？",
+      "options": [
+        "小鞠知花",
+        "烧盐柠檬",
+        "八奈见杏菜",
+        "温水佳树"
+      ],
+      "answer": 0,
+      "explanation": "小鞠知花是文艺部里怕生又爱写东西的少女。",
+      "difficulty": 3,
+      "tags": [
+        "败犬女主"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0519",
+      "question": "动画《败犬女主太多了！》由哪家公司制作？",
+      "options": [
+        "A-1 Pictures",
+        "动画工房",
+        "CloverWorks",
+        "P.A.WORKS"
+      ],
+      "answer": 0,
+      "explanation": "《败犬女主太多了！》TV 动画由 A-1 Pictures 制作。",
+      "difficulty": 4,
+      "tags": [
+        "败犬女主"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0520",
+      "question": "《JOJO 的奇妙冒险》第一篇的主角是谁？",
+      "options": [
+        "乔纳森·乔斯达",
+        "乔瑟夫·乔斯达",
+        "空条承太郎",
+        "乔鲁诺·乔巴拿"
+      ],
+      "answer": 0,
+      "explanation": "乔纳森·乔斯达是第一部《幻影之血》的主角，初代 JOJO。",
+      "difficulty": 3,
+      "tags": [
+        "JOJO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0521",
+      "question": "JOJO 第二部中，乔瑟夫·乔斯达使用的能力是？",
+      "options": [
+        "波纹",
+        "替身",
+        "回旋",
+        "念能力"
+      ],
+      "answer": 0,
+      "explanation": "第二部《战斗潮流》中，乔瑟夫使用波纹气功对抗柱之男。",
+      "difficulty": 3,
+      "tags": [
+        "JOJO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0522",
+      "question": "《JOJO 的奇妙冒险》第三部中，空条承太郎的替身名字是？",
+      "options": [
+        "世界",
+        "白金之星",
+        "隐者之紫",
+        "银色战车"
+      ],
+      "answer": 1,
+      "explanation": "承太郎的替身是白金之星（Star Platinum），精密与力量极强。",
+      "difficulty": 2,
+      "tags": [
+        "JOJO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0523",
+      "question": "JOJO 第三部《星尘斗士》中，DIO 的替身名字是？",
+      "options": [
+        "世界",
+        "白金之星",
+        "疯狂钻石",
+        "黄金体验"
+      ],
+      "answer": 0,
+      "explanation": "DIO 的替身“世界”（The World）能暂停时间。",
+      "difficulty": 3,
+      "tags": [
+        "JOJO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0524",
+      "question": "《JOJO 的奇妙冒险》第四部《不灭钻石》的主角是谁？",
+      "options": [
+        "东方仗助",
+        "乔鲁诺·乔巴拿",
+        "空条徐伦",
+        "乔尼·乔斯达"
+      ],
+      "answer": 0,
+      "explanation": "东方仗助是第四部主角，替身为疯狂钻石。",
+      "difficulty": 3,
+      "tags": [
+        "JOJO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0525",
+      "question": "JOJO 第五部《黄金之风》中，乔鲁诺·乔巴拿的替身名字是？",
+      "options": [
+        "黄金体验",
+        "钢链手指",
+        "航空史密斯",
+        "紫色隐者"
+      ],
+      "answer": 0,
+      "explanation": "乔鲁诺的替身是黄金体验，后来进化为黄金体验镇魂曲。",
+      "difficulty": 4,
+      "tags": [
+        "JOJO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0526",
+      "question": "JOJO 第六部《石之海》的主角、首位女性 JOJO 是？",
+      "options": [
+        "空条徐伦",
+        "莉莎莉莎",
+        "特莉休",
+        "艾梅斯"
+      ],
+      "answer": 0,
+      "explanation": "空条徐伦是承太郎的女儿，第六部主角。",
+      "difficulty": 3,
+      "tags": [
+        "JOJO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0527",
+      "question": "《碧蓝之海》（Grand Blue）的男主角叫什么？",
+      "options": [
+        "北原伊织",
+        "今村耕平",
+        "古手川千纱",
+        "时田信治"
+      ],
+      "answer": 0,
+      "explanation": "北原伊织来到大学后被拉进了奇葩的潜水社团。",
+      "difficulty": 3,
+      "tags": [
+        "碧蓝之海"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0528",
+      "question": "《碧蓝之海》中，伊织他们喝的“乌龙茶”实际上是什么？",
+      "options": [
+        "酒",
+        "茶",
+        "汽水",
+        "果汁"
+      ],
+      "answer": 0,
+      "explanation": "社团成员把烈性酒装在乌龙茶瓶里，伪装成茶来喝。",
+      "difficulty": 3,
+      "tags": [
+        "碧蓝之海"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0529",
+      "question": "《碧蓝之海》中，伊织加入的潜水社团名叫？",
+      "options": [
+        "Peek a Boo",
+        "LycoReco",
+        "Blessing Software",
+        "结束乐队"
+      ],
+      "answer": 0,
+      "explanation": "潜水社团的全称是“Peek a Boo”（ピーカブー）。",
+      "difficulty": 4,
+      "tags": [
+        "碧蓝之海"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0530",
+      "question": "《碧蓝之海》的漫画原作（编剧）是谁？",
+      "options": [
+        "井上坚二",
+        "吉冈公威",
+        "晓なつめ",
+        "丸户史明"
+      ],
+      "answer": 0,
+      "explanation": "《碧蓝之海》由井上坚二原作、吉冈公威作画。",
+      "difficulty": 4,
+      "tags": [
+        "碧蓝之海"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0531",
+      "question": "《冰菓》中，折木奉太郎奉行的人生信条被称为什么？",
+      "options": [
+        "节能主义",
+        "我很好奇",
+        "真相只有一个",
+        "以眼还眼"
+      ],
+      "answer": 0,
+      "explanation": "折木奉行“能不做的事就不做，必须做的事就尽快做”的节能主义。",
+      "difficulty": 3,
+      "tags": [
+        "冰菓"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0532",
+      "question": "《冰菓》古典部中，自称“数据库”、知识广博的部员是？",
+      "options": [
+        "福部里志",
+        "折木奉太郎",
+        "伊原摩耶花",
+        "入须冬实"
+      ],
+      "answer": 0,
+      "explanation": "福部里志爱收集各类知识，自称“数据库”，从不自己下结论。",
+      "difficulty": 4,
+      "tags": [
+        "冰菓"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0533",
+      "question": "《境界的彼方》的女主角是谁？",
+      "options": [
+        "栗山未来",
+        "神原秋人",
+        "名濑美月",
+        "名濑博臣"
+      ],
+      "answer": 0,
+      "explanation": "栗山未来是戴着眼镜的异界士少女，操控血液战斗。",
+      "difficulty": 3,
+      "tags": [
+        "境界的彼方"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0534",
+      "question": "《境界的彼方》中，栗山未来的口头禅是？",
+      "options": [
+        "我不高兴",
+        "我很好奇",
+        "真相只有一个",
+        "喵内"
+      ],
+      "answer": 0,
+      "explanation": "栗山未来总是说“我不高兴”（不愉快です）。",
+      "difficulty": 2,
+      "tags": [
+        "境界的彼方"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0535",
+      "question": "《境界的彼方》的男主角是谁？",
+      "options": [
+        "神原秋人",
+        "名濑博臣",
+        "名濑美月",
+        "伊波樱"
+      ],
+      "answer": 0,
+      "explanation": "神原秋人是半妖，体内寄宿着“境界的彼方”。",
+      "difficulty": 3,
+      "tags": [
+        "境界的彼方"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0536",
+      "question": "《境界的彼方》中，栗山未来使用什么能力战斗？",
+      "options": [
+        "操血能力",
+        "火焰能力",
+        "寒冰能力",
+        "雷电能力"
+      ],
+      "answer": 0,
+      "explanation": "栗山未来是操血型异界士，用血液凝成的武器战斗。",
+      "difficulty": 3,
+      "tags": [
+        "境界的彼方"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0537",
+      "question": "《天使降临到我身边！》中，被叫做“喵内”的社恐大学生是？",
+      "options": [
+        "星野宫子",
+        "白咲花",
+        "星野日向",
+        "姬坂乃爱"
+      ],
+      "answer": 0,
+      "explanation": "星野宫子（喵内）是星野日向的姐姐，喜爱制作点心和 Cosplay。",
+      "difficulty": 3,
+      "tags": [
+        "天使降临到我身边"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0538",
+      "question": "《天使降临到我身边！》中，让宫子一见钟情的“天使”小学生是？",
+      "options": [
+        "白咲花",
+        "星野日向",
+        "姬坂乃爱",
+        "小之森夏音"
+      ],
+      "answer": 0,
+      "explanation": "白咲花是宫子妹妹的朋友，被宫子视为天使。",
+      "difficulty": 3,
+      "tags": [
+        "天使降临到我身边"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0539",
+      "question": "动画《天使降临到我身边！》由哪家公司制作？",
+      "options": [
+        "动画工房",
+        "京都动画",
+        "CloverWorks",
+        "P.A.WORKS"
+      ],
+      "answer": 0,
+      "explanation": "《天使降临到我身边！》由动画工房制作。",
+      "difficulty": 3,
+      "tags": [
+        "天使降临到我身边"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0540",
+      "question": "《青春猪头少年》系列的男主角叫什么？",
+      "options": [
+        "梓川咲太",
+        "梓川枫",
+        "樱岛麻衣",
+        "牧之原翔子"
+      ],
+      "answer": 0,
+      "explanation": "梓川咲太是峰原高中的学生，总是“猪头少年”自嘲。",
+      "difficulty": 3,
+      "tags": [
+        "青春猪头少年"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0541",
+      "question": "《青春猪头少年》中，与咲太在图书馆相遇的兔女郎学姐是？",
+      "options": [
+        "樱岛麻衣",
+        "双叶理央",
+        "古贺朋绘",
+        "丰滨和香"
+      ],
+      "answer": 0,
+      "explanation": "樱岛麻衣是当红演员、咲太的学姐，因青春期症候群被人看不见。",
+      "difficulty": 2,
+      "tags": [
+        "青春猪头少年"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0542",
+      "question": "《青春猪头少年》中，咲太的妹妹叫什么？",
+      "options": [
+        "梓川枫",
+        "古贺朋绘",
+        "双叶理央",
+        "牧之原翔子"
+      ],
+      "answer": 0,
+      "explanation": "梓川枫因青春期症候群失去记忆并惧怕外出。",
+      "difficulty": 4,
+      "tags": [
+        "青春猪头少年"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0543",
+      "question": "《青春猪头少年》中，对青春期症候群有研究、人称“理科研”的学姐是？",
+      "options": [
+        "双叶理央",
+        "樱岛麻衣",
+        "牧之原翔子",
+        "古贺朋绘"
+      ],
+      "answer": 0,
+      "explanation": "双叶理央是咲太的学姐，用科学方式研究青春期症候群。",
+      "difficulty": 3,
+      "tags": [
+        "青春猪头少年"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0544",
+      "question": "动画《青春猪头少年不会梦到兔女郎学姐》由哪家公司制作？",
+      "options": [
+        "CloverWorks",
+        "京都动画",
+        "A-1 Pictures",
+        "SHAFT"
+      ],
+      "answer": 0,
+      "explanation": "该动画由 CloverWorks 制作。",
+      "difficulty": 4,
+      "tags": [
+        "青春猪头少年"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0545",
+      "question": "《辉夜大小姐想让我告白》中，秀知院学生会的副会长是？",
+      "options": [
+        "四宫辉夜",
+        "藤原千花",
+        "石上优",
+        "伊井野弥子"
+      ],
+      "answer": 0,
+      "explanation": "四宫辉夜是学生会副会长，白银御行是会长。",
+      "difficulty": 3,
+      "tags": [
+        "辉夜大小姐"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0546",
+      "question": "《辉夜大小姐想让我告白》中，白银御行的妹妹叫什么？",
+      "options": [
+        "白银圭",
+        "伊井野弥子",
+        "柏木渚",
+        "早坂爱"
+      ],
+      "answer": 0,
+      "explanation": "白银圭是白银御行的妹妹，在秀知院就读。",
+      "difficulty": 4,
+      "tags": [
+        "辉夜大小姐"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0547",
+      "question": "《来自风平浪静的明天》中，向井户爱花属于哪一族？",
+      "options": [
+        "海之民",
+        "陆地上的人类",
+        "雪之民",
+        "森之民"
+      ],
+      "answer": 0,
+      "explanation": "向井户爱花是生活在海底村落“汐鹿生”的海之民。",
+      "difficulty": 4,
+      "tags": [
+        "来自风平浪静的明天"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0548",
+      "question": "《来自风平浪静的明天》的系列构成与脚本是谁？",
+      "options": [
+        "冈田麿里",
+        "虚渊玄",
+        "大河内一楼",
+        "花田十辉"
+      ],
+      "answer": 0,
+      "explanation": "该作由冈田麿里负责系列构成与脚本，P.A.WORKS 制作。",
+      "difficulty": 4,
+      "tags": [
+        "来自风平浪静的明天"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0549",
+      "question": "《花开伊吕波》中，松前绪花来到外婆经营的什么店工作？",
+      "options": [
+        "温泉旅馆",
+        "咖啡店",
+        "面包店",
+        "书店"
+      ],
+      "answer": 0,
+      "explanation": "松前绪花来到外婆经营的温泉旅馆“喜翠庄”工作。",
+      "difficulty": 3,
+      "tags": [
+        "花开伊吕波"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0550",
+      "question": "《花开伊吕波》的女主角叫什么？",
+      "options": [
+        "松前绪花",
+        "鹤来民子",
+        "押水菜子",
+        "和仓结名"
+      ],
+      "answer": 0,
+      "explanation": "松前绪花是《花开伊吕波》的女主角。",
+      "difficulty": 3,
+      "tags": [
+        "花开伊吕波"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0551",
+      "question": "《白箱》的女主角宫森葵在动画公司担任什么职位？",
+      "options": [
+        "制作进行",
+        "原画师",
+        "声优",
+        "监督"
+      ],
+      "answer": 0,
+      "explanation": "宫森葵是武藏野动画的制作进行，负责协调制作进度。",
+      "difficulty": 3,
+      "tags": [
+        "白箱"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0552",
+      "question": "《白箱》中，宫森葵所在的动画公司名叫？",
+      "options": [
+        "武藏野动画",
+        "京都动画",
+        "I.G 工作室",
+        "SUNRISE"
+      ],
+      "answer": 0,
+      "explanation": "宫森葵就职于武藏野动画（Musashino Animation）。",
+      "difficulty": 4,
+      "tags": [
+        "白箱"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0553",
+      "question": "《少女与战车》中，西住美穗转学到的学校是？",
+      "options": [
+        "大洗女子学园",
+        "黑森峰女学园",
+        "圣葛罗莉安娜女学园",
+        "安齐奥高中"
+      ],
+      "answer": 0,
+      "explanation": "西住美穗转学到大洗女子学园并加入战车道部。",
+      "difficulty": 3,
+      "tags": [
+        "少女与战车"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0554",
+      "question": "《少女与战车》中，西住美穗原本所属的学校是？",
+      "options": [
+        "黑森峰女学园",
+        "大洗女子学园",
+        "桑德斯大学附属",
+        "真理高中"
+      ],
+      "answer": 0,
+      "explanation": "美穗原本是强豪黑森峰女学园的副队长。",
+      "difficulty": 4,
+      "tags": [
+        "少女与战车"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0555",
+      "question": "《游戏人生》中，空与白被召唤到的棋盘世界叫什么？",
+      "options": [
+        "迪斯博德",
+        "艾尔奇亚",
+        "米德加尔特",
+        "亚斯特拉"
+      ],
+      "answer": 0,
+      "explanation": "异世界名为迪斯博德（Disboard），一切由游戏决定。",
+      "difficulty": 4,
+      "tags": [
+        "游戏人生"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0556",
+      "question": "《寒蝉鸣泣之时》的故事舞台是哪个村子？",
+      "options": [
+        "雏见泽村",
+        "木叶村",
+        "神山町",
+        "见泷原町"
+      ],
+      "answer": 0,
+      "explanation": "故事发生在虚构的雏见泽村，围绕绵流祭发生连续怪死事件。",
+      "difficulty": 3,
+      "tags": [
+        "寒蝉鸣泣之时"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0557",
+      "question": "《罪恶王冠》的男主角是谁？",
+      "options": [
+        "樱满集",
+        "楪祈",
+        "恙神涯",
+        "达利尔"
+      ],
+      "answer": 0,
+      "explanation": "樱满集获得“王之能力”，能从他人体内抽出虚空。",
+      "difficulty": 3,
+      "tags": [
+        "罪恶王冠"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0558",
+      "question": "《狼与香辛料》中，赫萝的真实身份是？",
+      "options": [
+        "掌管丰收的狼神",
+        "四处流浪的魔女",
+        "被诅咒的王国公主",
+        "远古龙族的后裔"
+      ],
+      "answer": 0,
+      "explanation": "赫萝是约伊兹的贤狼，司掌麦子丰收的狼神。",
+      "difficulty": 2,
+      "tags": [
+        "狼与香辛料"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0559",
+      "question": "《狼与香辛料》中，男主角克拉福·罗伦斯的职业是？",
+      "options": [
+        "旅行商人",
+        "炼金术师",
+        "骑士",
+        "盗贼"
+      ],
+      "answer": 0,
+      "explanation": "罗伦斯是驾着马车四处经商的旅行商人。",
+      "difficulty": 2,
+      "tags": [
+        "狼与香辛料"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0560",
+      "question": "《来自深渊》中，莉可前往深渊之底是为了寻找谁？",
+      "options": [
+        "母亲",
+        "父亲",
+        "哥哥",
+        "师父"
+      ],
+      "answer": 0,
+      "explanation": "莉可的母亲莱莎是传说中的白笛探窟家，她留下一封信后深入深渊。",
+      "difficulty": 3,
+      "tags": [
+        "来自深渊"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0561",
+      "question": "《约定的梦幻岛》中，带领孩子们计划越狱的核心人物是？",
+      "options": [
+        "艾玛",
+        "伊莎贝拉",
+        "诺曼",
+        "雷"
+      ],
+      "answer": 0,
+      "explanation": "艾玛是 GF 之家编号 63194 的孩子，主张带所有孩子一起逃出农场。",
+      "difficulty": 3,
+      "tags": [
+        "约定的梦幻岛"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0562",
+      "question": "《Dr.STONE 石纪元》中，石神千空复活后想用什么力量重建人类文明？",
+      "options": [
+        "科学",
+        "魔法",
+        "武力",
+        "宗教"
+      ],
+      "answer": 0,
+      "explanation": "千空是拥有超人智慧的科学少年，口号是“用科学夺回一切”。",
+      "difficulty": 2,
+      "tags": [
+        "石纪元"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0563",
+      "question": "《文豪野犬》中，太宰治的异能力名称是？",
+      "options": [
+        "人间失格",
+        "月下兽",
+        "罗生门",
+        "细雪"
+      ],
+      "answer": 0,
+      "explanation": "太宰治的异能力是“人间失格”，能无效化其他异能力。",
+      "difficulty": 3,
+      "tags": [
+        "文豪野犬"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0564",
+      "question": "《无头骑士异闻录》的故事主要发生在东京的哪个区？",
+      "options": [
+        "池袋",
+        "涩谷",
+        "新宿",
+        "秋叶原"
+      ],
+      "answer": 0,
+      "explanation": "故事以池袋为舞台，围绕无头骑士、街头帮派和都市传说展开。",
+      "difficulty": 2,
+      "tags": [
+        "无头骑士异闻录"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0565",
+      "question": "《棋魂》中，附身在进藤光棋盘上的天才棋士幽灵是谁？",
+      "options": [
+        "藤原佐为",
+        "塔矢亮",
+        "绪方精次",
+        "加贺铁男"
+      ],
+      "answer": 0,
+      "explanation": "藤原佐为是平安时代的棋士，附身棋盘等待百年后遇见了光。",
+      "difficulty": 3,
+      "tags": [
+        "棋魂"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0566",
+      "question": "《花牌情缘》中，主角们参加的比赛项目是？",
+      "options": [
+        "竞技歌牌",
+        "日本将棋",
+        "围棋",
+        "书道"
+      ],
+      "answer": 0,
+      "explanation": "《花牌情缘》以竞技歌牌（百人一首）为主题。",
+      "difficulty": 2,
+      "tags": [
+        "花牌情缘"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0567",
+      "question": "《三月的狮子》中，主角桐山零的身份是？",
+      "options": [
+        "将棋棋士",
+        "围棋棋士",
+        "代笔人",
+        "医生"
+      ],
+      "answer": 0,
+      "explanation": "桐山零是将棋界最年轻的职业棋士之一。",
+      "difficulty": 3,
+      "tags": [
+        "三月的狮子"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0568",
+      "question": "《冰上的尤里》中，胜生勇利从事的运动是？",
+      "options": [
+        "花样滑冰",
+        "速度滑冰",
+        "冰球",
+        "竞技体操"
+      ],
+      "answer": 0,
+      "explanation": "胜生勇利是花样滑冰选手，维克托是他的偶像兼教练。",
+      "difficulty": 1,
+      "tags": [
+        "冰上的尤里"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0569",
+      "question": "《元气少女缘结神》中，男主角巴卫的真身是？",
+      "options": [
+        "狐妖",
+        "犬神",
+        "狸猫",
+        "龙族"
+      ],
+      "answer": 0,
+      "explanation": "巴卫是成为桃园奈奈生神使的妖狐。",
+      "difficulty": 2,
+      "tags": [
+        "元气少女缘结神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "anime_0570",
+      "question": "《胆大党》（Dandadan）的女主角是谁？",
+      "options": [
+        "绫濑桃",
+        "高仓健",
+        "星子",
+        "爱罗"
+      ],
+      "answer": 0,
+      "explanation": "绫濑桃相信幽灵，与相信外星人的高仓健一同被卷入怪异事件。",
+      "difficulty": 3,
+      "tags": [
+        "胆大党"
+      ],
+      "src": "self"
+    }
+  ]
+}

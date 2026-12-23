@@ -1,0 +1,30 @@
+{
+  "id": "my_bank",
+  "name": "我的题库",
+  "description": "在这里写一句简介（可选）",
+  "source": "来源与许可（可选，例如：自编 / CC BY-SA 4.0 ...）",
+  "version": 1,
+  "questions": [
+    {
+      "id": "my_bank_0001",
+      "question": "题干写在这里，尽量一句话说清，不要出现“以上都对”这类选项",
+      "options": ["正确选项", "干扰项 1", "干扰项 2", "干扰项 3"],
+      "answer": 0,
+      "explanation": "一句简短解析（可选）",
+      "difficulty": 2,
+      "tags": ["标签1"],
+      "src": "self",
+      "verified": true
+    },
+    {
+      "id": "my_bank_0002",
+      "question": "answer 也可以写字母：\"B\" 等价于索引 1",
+      "options": ["选项 A", "选项 B", "选项 C", "选项 D"],
+      "answer": "B",
+      "explanation": "字母不区分大小写",
+      "difficulty": 1,
+      "tags": ["示例"],
+      "src": "self"
+    }
+  ]
+}

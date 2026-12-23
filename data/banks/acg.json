@@ -1,0 +1,8512 @@
+{
+  "id": "acg",
+  "name": "二次元",
+  "description": "轻小说创作圈、Galgame、虚拟歌手/VOCALOID、东方、VTuber、二次元梗/术语/萌属性（500 题）",
+  "source": "自编为主；参考 ACG-SimpleQA (MIT)、藏海 canghai（核对）；二游角色名以国服为准",
+  "version": 6,
+  "questions": [
+    {
+      "id": "acg_0001",
+      "question": "轻小说《凉宫春日的忧郁》的作者是谁？",
+      "options": [
+        "谷川流",
+        "西尾维新",
+        "川原砾",
+        "支仓冻砂"
+      ],
+      "answer": 0,
+      "explanation": "《凉宫春日》系列由谷川流创作，いとうのいぢ 插画。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0002",
+      "question": "《刀剑神域》的作者是谁？",
+      "options": [
+        "谷川流",
+        "川原砾",
+        "大森藤野",
+        "丸户史明"
+      ],
+      "answer": 1,
+      "explanation": "《刀剑神域》由川原砾创作。",
+      "difficulty": 1,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0003",
+      "question": "《Re:从零开始的异世界生活》的轻小说作者是谁？",
+      "options": [
+        "长月达平",
+        "川原砾",
+        "丸户史明",
+        "伏见司"
+      ],
+      "answer": 0,
+      "explanation": "《Re:从零开始的异世界生活》由长月达平创作，大冢真一郎负责插画。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0004",
+      "question": "《为美好的世界献上祝福！》的轻小说作者是谁？",
+      "options": [
+        "暁なつめ",
+        "长月达平",
+        "丸户史明",
+        "伏见司"
+      ],
+      "answer": 0,
+      "explanation": "《为美好的世界献上祝福！》由暁なつめ创作，三嶋くろね负责插画。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0005",
+      "question": "《魔法禁书目录》的男主角是谁？",
+      "options": [
+        "一方通行",
+        "上条当麻",
+        "滨面仕上",
+        "右方之火"
+      ],
+      "answer": 1,
+      "explanation": "上条当麻是学园都市中“幻想杀手”的持有者。",
+      "difficulty": 1,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0006",
+      "question": "《物语系列》的作者是谁？",
+      "options": [
+        "西尾维新",
+        "奈须蘑菇",
+        "虚渊玄",
+        "平坂读"
+      ],
+      "answer": 0,
+      "explanation": "《物语系列》由西尾维新创作。",
+      "difficulty": 2,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0007",
+      "question": "《CLANNAD》是哪家公司开发的？",
+      "options": [
+        "Key",
+        "Leaf",
+        "TYPE-MOON",
+        "Nitroplus"
+      ],
+      "answer": 0,
+      "explanation": "《CLANNAD》由 Key（Visual Arts 旗下）开发。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0008",
+      "question": "《Fate/stay night》最初于 2004 年发售时属于哪类作品？",
+      "options": [
+        "视觉小说",
+        "街机格斗",
+        "电视动画",
+        "手机卡牌"
+      ],
+      "answer": 0,
+      "explanation": "《Fate/stay night》是 TYPE-MOON 于 2004 年推出的视觉小说（最初为成人向）。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0009",
+      "question": "《月姬》是哪家公司开发的？",
+      "options": [
+        "Nitroplus",
+        "Key",
+        "TYPE-MOON",
+        "5pb."
+      ],
+      "answer": 2,
+      "explanation": "《月姬》是 TYPE-MOON 的同人作品，后商业化。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0010",
+      "question": "通常所说的“Galgame”指的是哪类游戏？",
+      "options": [
+        "以恋爱剧情为核心的美少女游戏",
+        "射击游戏",
+        "卡牌对战游戏",
+        "策略战棋游戏"
+      ],
+      "answer": 0,
+      "explanation": "Galgame 一般指以恋爱剧情和美少女角色为核心的视觉小说类游戏。",
+      "difficulty": 1,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0011",
+      "question": "轻小说《无职转生》最初连载于哪个网站？",
+      "options": [
+        "成为小说家吧",
+        "起点中文网",
+        "哔哩哔哩专栏",
+        "Pixiv 小说"
+      ],
+      "answer": 0,
+      "explanation": "《无职转生》由理不尽な孫の手创作，最初连载于“成为小说家吧”（小説家になろう）。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0012",
+      "question": "轻小说《关于我转生变成史莱姆这档事》的作者是谁？",
+      "options": [
+        "伏濑",
+        "长月达平",
+        "晓なつめ",
+        "川原砾"
+      ],
+      "answer": 0,
+      "explanation": "该作由伏濑（伏瀬）创作，みっつばー负责插画。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0013",
+      "question": "初音未来的官方设定身高是多少？",
+      "options": [
+        "148cm",
+        "158cm",
+        "168cm",
+        "152cm"
+      ],
+      "answer": 1,
+      "explanation": "初音未来官方设定身高 158cm，体重 42kg。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0014",
+      "question": "初音未来名曲《甩葱歌》的原曲来自哪个国家？",
+      "options": [
+        "芬兰",
+        "俄罗斯",
+        "日本",
+        "瑞典"
+      ],
+      "answer": 0,
+      "explanation": "《甩葱歌》（Ievan Polkka）原曲是一首芬兰民谣。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0015",
+      "question": "初音未来是哪家公司开发的？",
+      "options": [
+        "Crypton Future Media",
+        "Yamaha",
+        "SEGA",
+        "Sony"
+      ],
+      "answer": 0,
+      "explanation": "初音未来由日本 Crypton Future Media 开发，声库基于 Yamaha 的 VOCALOID 引擎。",
+      "difficulty": 3,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0016",
+      "question": "VOCALOID 歌声合成引擎由哪家公司开发？",
+      "options": [
+        "Crypton",
+        "SEGA",
+        "Yamaha",
+        "Sony"
+      ],
+      "answer": 2,
+      "explanation": "VOCALOID 引擎由 Yamaha 开发，各厂商在此基础上制作声库。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0017",
+      "question": "洛天依的特殊身份是什么？",
+      "options": [
+        "首个中文 VOCALOID 虚拟歌手",
+        "日本虚拟歌手",
+        "游戏角色",
+        "美国虚拟歌手"
+      ],
+      "answer": 0,
+      "explanation": "洛天依是首个中文 VOCALOID 虚拟歌手，2012 年出道。",
+      "difficulty": 2,
+      "tags": [
+        "虚拟歌手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0018",
+      "question": "被称为“虚拟主播（VTuber）先驱”的是谁？",
+      "options": [
+        "绊爱",
+        "噶呜·古拉",
+        "星街彗星",
+        "桐生可可"
+      ],
+      "answer": 0,
+      "explanation": "绊爱（Kizuna AI）于 2016 年出道，被广泛视为 VTuber 先驱。",
+      "difficulty": 2,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0019",
+      "question": "以鲨鱼形象著称、常被称作“Gura”的 VTuber 是谁？",
+      "options": [
+        "星街彗星",
+        "噶呜·古拉",
+        "兔田佩克拉",
+        "百鬼绫目"
+      ],
+      "answer": 1,
+      "explanation": "噶呜·古拉（Gawr Gura）是 hololive English 的鲨鱼形象 VTuber。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0020",
+      "question": "弹幕梗“AWSL”的原意是什么？",
+      "options": [
+        "啊我死了",
+        "爱我算了",
+        "按我睡了",
+        "爱我死了"
+      ],
+      "answer": 0,
+      "explanation": "AWSL 是“啊我死了”的拼音首字母，用来表达被可爱到受不了。",
+      "difficulty": 1,
+      "tags": [
+        "梗"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0021",
+      "question": "“你也想起舞吗？”这句台词出自《火影忍者》中的谁？",
+      "options": [
+        "宇智波斑",
+        "宇智波鼬",
+        "佩恩",
+        "大蛇丸"
+      ],
+      "answer": 0,
+      "explanation": "这是宇智波斑在第四次忍界大战中对忍者联军说的话。",
+      "difficulty": 3,
+      "tags": [
+        "梗",
+        "火影忍者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0022",
+      "question": "弹幕“前方高能”常被认为最早出自哪部动画？",
+      "options": [
+        "《新世纪福音战士》",
+        "《机动战士高达》",
+        "《宇宙战舰大和号》",
+        "《攻壳机动队》"
+      ],
+      "answer": 1,
+      "explanation": "“前方高能反应”出自《机动战士高达》中的舰桥报告用语。",
+      "difficulty": 4,
+      "tags": [
+        "梗"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0023",
+      "question": "二次元圈子里的“钉宫病”指的是什么？",
+      "options": [
+        "对声优钉宫理惠所配角色的狂热喜爱",
+        "一种感冒",
+        "对钉宫理惠的厌恶",
+        "某款游戏的通关术语"
+      ],
+      "answer": 0,
+      "explanation": "钉宫病是粉丝对钉宫理惠配音的傲娇角色（如夏娜、露易丝）的狂热追捧。",
+      "difficulty": 3,
+      "tags": [
+        "梗",
+        "声优"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0024",
+      "question": "著名的“SOS 团舞”出自哪部作品？",
+      "options": [
+        "《凉宫春日的忧郁》",
+        "《幸运星》",
+        "《轻音少女》",
+        "《日常》"
+      ],
+      "answer": 0,
+      "explanation": "SOS 团舞是《凉宫春日的忧郁》片尾曲《晴天好心情》的舞蹈。",
+      "difficulty": 2,
+      "tags": [
+        "梗",
+        "凉宫春日"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0025",
+      "question": "在二次元语境中，“炮姐”指的是哪个角色？",
+      "options": [
+        "御坂美琴",
+        "白井黑子",
+        "佐天泪子",
+        "初春饰利"
+      ],
+      "answer": 0,
+      "explanation": "御坂美琴能操纵电磁力，被称作“超电磁炮”，昵称“炮姐”。",
+      "difficulty": 2,
+      "tags": [
+        "梗"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0026",
+      "question": "“傲娇”角色的典型特征是什么？",
+      "options": [
+        "口是心非，外冷内热",
+        "永远面无表情",
+        "总是懦弱退缩",
+        "性格天然呆"
+      ],
+      "answer": 0,
+      "explanation": "傲娇指明明在意却嘴硬、外冷内热的性格。",
+      "difficulty": 1,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0027",
+      "question": "“病娇”这一属性指的是什么？",
+      "options": [
+        "因爱意过深而表现出极端占有欲",
+        "体质虚弱经常生病",
+        "性格冷淡不爱说话",
+        "过度活泼吵闹"
+      ],
+      "answer": 0,
+      "explanation": "病娇指对某人爱意过深，表现为极端占有欲与控制欲的状态。",
+      "difficulty": 1,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0028",
+      "question": "“中二病”指的是什么？",
+      "options": [
+        "幻想自己有特殊能力或神秘设定",
+        "一种真实的疾病",
+        "指初中生的学习压力",
+        "讨厌二次元的人"
+      ],
+      "answer": 0,
+      "explanation": "中二病指青少年时期自我意识过剩、幻想自己拥有特殊设定或力量的心理状态。",
+      "difficulty": 1,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0029",
+      "question": "动画声优列表中的“CV”是什么的缩写？",
+      "options": [
+        "Character Voice",
+        "Computer Vision",
+        "Creative Video",
+        "Color Value"
+      ],
+      "answer": 0,
+      "explanation": "CV 是 Character Voice 的缩写，指角色配音（声优）。",
+      "difficulty": 1,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0030",
+      "question": "动画信息里的“OP”通常指什么？",
+      "options": [
+        "片头曲",
+        "片尾曲",
+        "插曲",
+        "原声带"
+      ],
+      "answer": 0,
+      "explanation": "OP 是 Opening 的缩写，指片头曲；片尾曲用 ED 表示。",
+      "difficulty": 1,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0031",
+      "question": "“三无”角色通常指哪三种“无”？",
+      "options": [
+        "无口、无心、无表情",
+        "无能、无用、无趣",
+        "无钱、无权、无势",
+        "无声、无色、无味"
+      ],
+      "answer": 0,
+      "explanation": "三无角色指无口（少言）、无心（不表露感情）、无表情。",
+      "difficulty": 2,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0032",
+      "question": "“同人”创作最初的含义是什么？",
+      "options": [
+        "志同道合的人自主（非商业）创作",
+        "同一家公司出品",
+        "同一作者的全部作品",
+        "翻译过来的作品"
+      ],
+      "answer": 0,
+      "explanation": "同人原指志趣相投的人自行创作，后来泛指基于已有作品或原创的非商业创作。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0033",
+      "question": "初音未来角色形象的代表色是？",
+      "options": [
+        "葱绿色",
+        "天蓝色",
+        "樱花粉",
+        "罗兰紫"
+      ],
+      "answer": 0,
+      "explanation": "初音未来的经典配色是葱绿/青绿色，粉丝以“葱”作为吉祥物。",
+      "difficulty": 2,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0034",
+      "question": "初音未来名曲《World is Mine》中，反复出现的自称是？",
+      "options": [
+        "公主殿下",
+        "魔法少女",
+        "宇宙船长",
+        "剑士"
+      ],
+      "answer": 0,
+      "explanation": "《World is Mine》的歌词“世界で一番お姫様”常译作“世界第一的公主殿下”。",
+      "difficulty": 3,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0035",
+      "question": "初音未来的角色原画设计者是谁？",
+      "options": [
+        "KEI",
+        "ZUN",
+        "村田雄介",
+        "天野喜孝"
+      ],
+      "answer": 0,
+      "explanation": "初音未来的形象由插画师 KEI 设计。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0036",
+      "question": "“镜音双子”是指镜音铃和谁？",
+      "options": [
+        "镜音连",
+        "巡音流歌",
+        "KAITO",
+        "MEIKO"
+      ],
+      "answer": 0,
+      "explanation": "镜音铃和镜音连是成对的 VOCALOID 声库。",
+      "difficulty": 2,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0037",
+      "question": "巡音流歌的声源提供者是谁？",
+      "options": [
+        "浅川悠",
+        "藤田咲",
+        "下田麻美",
+        "拜乡芽衣子"
+      ],
+      "answer": 0,
+      "explanation": "巡音流歌的声源是声优浅川悠。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0038",
+      "question": "初音未来的声源提供者是谁？",
+      "options": [
+        "藤田咲",
+        "下田麻美",
+        "浅川悠",
+        "喜多村英梨"
+      ],
+      "answer": 0,
+      "explanation": "初音未来的声源是声优藤田咲，镜音双子则是下田麻美。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0039",
+      "question": "洛天依的声源（配音）提供者是哪位声优？",
+      "options": [
+        "山新",
+        "鹿乃",
+        "泠鸢yousa",
+        "Hanser"
+      ],
+      "answer": 0,
+      "explanation": "洛天依的声源由配音演员山新提供。",
+      "difficulty": 4,
+      "tags": [
+        "虚拟歌手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0040",
+      "question": "与洛天依同属 Vsinger 的男声虚拟歌手是？",
+      "options": [
+        "乐正龙牙",
+        "星尘",
+        "心华",
+        "徵羽摩柯"
+      ],
+      "answer": 0,
+      "explanation": "乐正龙牙是 Vsinger 旗下的男声虚拟歌手，乐正绫的哥哥。",
+      "difficulty": 4,
+      "tags": [
+        "虚拟歌手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0041",
+      "question": "MikuMikuDance（MMD）的主要用途是？",
+      "options": [
+        "制作角色动画",
+        "制作音乐软件",
+        "绘画工具",
+        "游戏引擎"
+      ],
+      "answer": 0,
+      "explanation": "MMD 是免费的 3D 角色动画制作软件，常用于 VOCALOID 曲 PV 创作。",
+      "difficulty": 2,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0042",
+      "question": "重音テト（重音Teto）最初是作为什么诞生的？",
+      "options": [
+        "恶搞产物",
+        "官方声库",
+        "动画角色",
+        "真人声优"
+      ],
+      "answer": 0,
+      "explanation": "重音Teto 最初是 2008 年愚人节恶搞出的“假 VOCALOID”，后来成为真实存在的虚拟歌手。",
+      "difficulty": 4,
+      "tags": [
+        "虚拟歌手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0043",
+      "question": "在 niconico 上，播放量达到多少的 VOCALOID 曲通常被称为“殿堂曲”？",
+      "options": [
+        "10 万",
+        "1 万",
+        "100 万",
+        "50 万"
+      ],
+      "answer": 0,
+      "explanation": "10 万播放为“殿堂入り”，100 万为“传说入り”。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0044",
+      "question": "在 niconico 上，播放量达到多少的 VOCALOID 曲通常被称为“传说曲”？",
+      "options": [
+        "100 万",
+        "10 万",
+        "500 万",
+        "50 万"
+      ],
+      "answer": 0,
+      "explanation": "100 万播放即“传说入り”。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0045",
+      "question": "上海禾念推出的中文虚拟歌手品牌叫？",
+      "options": [
+        "Vsinger",
+        "Crypton",
+        "SynthV",
+        "UTAU"
+      ],
+      "answer": 0,
+      "explanation": "Vsinger 是上海禾念旗下的中文虚拟歌手品牌，包括洛天依、言和等。",
+      "difficulty": 3,
+      "tags": [
+        "虚拟歌手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0046",
+      "question": "初音未来的生日（发售日）是哪一天？",
+      "options": [
+        "8 月 31 日",
+        "3 月 9 日",
+        "4 月 1 日",
+        "12 月 27 日"
+      ],
+      "answer": 0,
+      "explanation": "初音未来于 2007 年 8 月 31 日发售。",
+      "difficulty": 3,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0047",
+      "question": "粉丝把 3 月 9 日定为“初音日”，因为数字 39 在日语里可读作？",
+      "options": [
+        "ミク",
+        "テト",
+        "リン",
+        "レン"
+      ],
+      "answer": 0,
+      "explanation": "3 读作ミ、9 读作ク，合起来就是“ミク（Miku）”。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0048",
+      "question": "《东方Project》系列由哪位制作人（被称为“神主”）独立创作？",
+      "options": [
+        "ZUN",
+        "KEI",
+        "龙骑士07",
+        "虚渊玄"
+      ],
+      "answer": 0,
+      "explanation": "东方 Project 由 ZUN（太田顺也）一人主导制作。",
+      "difficulty": 3,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0049",
+      "question": "东方 Project 中，博丽神社的巫女是谁？",
+      "options": [
+        "博丽灵梦",
+        "雾雨魔理沙",
+        "十六夜咲夜",
+        "八云紫"
+      ],
+      "answer": 0,
+      "explanation": "博丽灵梦是博丽神社的巫女，解决异变的主角之一。",
+      "difficulty": 2,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0050",
+      "question": "东方 Project 中，被称为“普通魔法使”的是谁？",
+      "options": [
+        "雾雨魔理沙",
+        "博丽灵梦",
+        "爱丽丝·玛格特罗伊德",
+        "琪露诺"
+      ],
+      "answer": 0,
+      "explanation": "雾雨魔理沙使用魔法，自称“普通魔法使”。",
+      "difficulty": 3,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0051",
+      "question": "东方 Project 中，被粉丝戏称为“⑨”的冰之妖精是谁？",
+      "options": [
+        "琪露诺",
+        "芙兰朵露",
+        "帕秋莉",
+        "咲夜"
+      ],
+      "answer": 0,
+      "explanation": "琪露诺是冰之妖精，因“9=笨蛋”的梗被称为“⑨”。",
+      "difficulty": 2,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0052",
+      "question": "东方 Project 中，红魔馆的女仆长是谁？",
+      "options": [
+        "十六夜咲夜",
+        "犬走椛",
+        "射命丸文",
+        "东风谷早苗"
+      ],
+      "answer": 0,
+      "explanation": "十六夜咲夜是红魔馆的女仆长，拥有操纵时间的能力。",
+      "difficulty": 3,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0053",
+      "question": "东方 Project 中，红魔馆的吸血鬼大小姐是谁？",
+      "options": [
+        "蕾米莉亚·斯卡蕾特",
+        "芙兰朵露·斯卡蕾特",
+        "帕秋莉·诺蕾姬",
+        "古明地觉"
+      ],
+      "answer": 0,
+      "explanation": "蕾米莉亚是红魔馆馆主，芙兰朵露是她的妹妹。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0054",
+      "question": "东方 Project 中，被称为“不动的大图书馆”的帕秋莉·诺蕾姬擅长什么？",
+      "options": [
+        "魔法",
+        "剑术",
+        "烹饪",
+        "占卜"
+      ],
+      "answer": 0,
+      "explanation": "帕秋莉是红魔馆的魔法使，通晓各类属性魔法。",
+      "difficulty": 3,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0055",
+      "question": "东方 Project 中，发行《文々。新闻》的天狗记者是谁？",
+      "options": [
+        "射命丸文",
+        "东风谷早苗",
+        "八云紫",
+        "魂魄妖梦"
+      ],
+      "answer": 0,
+      "explanation": "射命丸文是幻想乡的天狗记者，经营报纸《文々。新闻》。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0056",
+      "question": "hololive 旗下以兔耳形象著称、常喊“Peko”的 VTuber 是？",
+      "options": [
+        "兔田佩克拉",
+        "星街彗星",
+        "百鬼绫目",
+        "噶呜·古拉"
+      ],
+      "answer": 0,
+      "explanation": "兔田佩克拉是 hololive 三期生，口头禅“ぺこ”。",
+      "difficulty": 2,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0057",
+      "question": "hololive 旗下蓝发、以歌唱见长的 VTuber 是？",
+      "options": [
+        "星街彗星",
+        "白上吹雪",
+        "桐生可可",
+        "百鬼绫目"
+      ],
+      "answer": 0,
+      "explanation": "星街彗星是 hololive 的蓝发歌手型 VTuber。",
+      "difficulty": 3,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0058",
+      "question": "hololive 一期生、白发兽耳形象的 VTuber 是？",
+      "options": [
+        "白上吹雪",
+        "百鬼绫目",
+        "兔田佩克拉",
+        "星街彗星"
+      ],
+      "answer": 0,
+      "explanation": "白上吹雪是 hololive 一期生，人称“吹雪”。",
+      "difficulty": 3,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0059",
+      "question": "彩虹社一期生、被称为“委员长”的 VTuber 是？",
+      "options": [
+        "月之美兔",
+        "本间向日葵",
+        "剑持刀也",
+        "葛叶"
+      ],
+      "answer": 0,
+      "explanation": "月之美兔是彩虹社一期生，被粉丝称为委员长。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0060",
+      "question": "彩虹社中以“男高中生”设定活跃的 VTuber 是？",
+      "options": [
+        "剑持刀也",
+        "葛叶",
+        "叶",
+        "本间向日葵"
+      ],
+      "answer": 0,
+      "explanation": "剑持刀也是彩虹社的男性 VTuber，设定为高中生。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0061",
+      "question": "中国虚拟偶像女团 A-SOUL 的成员不包括下列哪位？",
+      "options": [
+        "嘉然",
+        "向晚",
+        "星街彗星",
+        "噶呜·古拉"
+      ],
+      "answer": 2,
+      "explanation": "A-SOUL 成员有向晚、贝拉、珈乐、嘉然、乃琳；星街彗星和噶呜·古拉是 hololive 的 VTuber。",
+      "difficulty": 3,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0062",
+      "question": "A-SOUL 中，口头禅为“嘉然今天吃什么”的成员是？",
+      "options": [
+        "嘉然",
+        "向晚",
+        "贝拉",
+        "珈乐"
+      ],
+      "answer": 0,
+      "explanation": "嘉然（Diana）是 A-SOUL 成员，粉丝常以“嘉然今天吃什么”玩梗。",
+      "difficulty": 3,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0063",
+      "question": "“虚拟主播（VTuber）”指的是？",
+      "options": [
+        "虚拟形象主播",
+        "游戏里的角色",
+        "动画制作公司",
+        "电台主持人"
+      ],
+      "answer": 0,
+      "explanation": "VTuber 指使用虚拟形象在网络上直播、投稿内容的创作者。",
+      "difficulty": 2,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0064",
+      "question": "hololive English 中以“死神弟子”人设、擅长说唱的 VTuber 是？",
+      "options": [
+        "森美声",
+        "噶呜·古拉",
+        "小鸟游琪亚拉",
+        "一伊那尔栖"
+      ],
+      "answer": 0,
+      "explanation": "森美声（Mori Calliope）是 hololive English 的说唱歌手。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0065",
+      "question": "hololive English 中以侦探人设活跃的红发 VTuber 是？",
+      "options": [
+        "华生",
+        "噶呜·古拉",
+        "小鸟游琪亚拉",
+        "森美声"
+      ],
+      "answer": 0,
+      "explanation": "华生·艾米莉亚（Watson Amelia）以侦探形象活跃。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0066",
+      "question": "以“鹿乃”名义活动、以翻唱见长的虚拟歌手/唱见是？",
+      "options": [
+        "鹿乃",
+        "泠鸢yousa",
+        "Hanser",
+        "星街彗星"
+      ],
+      "answer": 0,
+      "explanation": "鹿乃原是日本女性唱见，后以虚拟形象继续活动。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0067",
+      "question": "运营虚拟主播团体“彩虹社”的公司位于哪个国家？",
+      "options": [
+        "日本",
+        "中国",
+        "美国",
+        "韩国"
+      ],
+      "answer": 0,
+      "explanation": "彩虹社（にじさんじ）由日本 Anycolor 公司运营。",
+      "difficulty": 2,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0068",
+      "question": "轻小说《灼眼的夏娜》的作者是？",
+      "options": [
+        "高桥弥七郎",
+        "川原砾（SAO）",
+        "谷川流（凉宫）",
+        "镰池和马"
+      ],
+      "answer": 0,
+      "explanation": "《灼眼的夏娜》由高桥弥七郎创作。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0069",
+      "question": "轻小说《魔法禁书目录》的作者是？",
+      "options": [
+        "镰池和马",
+        "谷川流",
+        "西尾维新",
+        "川原砾"
+      ],
+      "answer": 0,
+      "explanation": "《魔法禁书目录》由镰池和马创作。",
+      "difficulty": 2,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0070",
+      "question": "轻小说《我的妹妹哪有这么可爱！》的作者是？",
+      "options": [
+        "伏见司",
+        "川原砾",
+        "平坂读",
+        "渡航"
+      ],
+      "answer": 0,
+      "explanation": "《我的妹妹哪有这么可爱！》由伏见司创作。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0071",
+      "question": "轻小说《埃罗芒阿老师》的作者是？",
+      "options": [
+        "伏见司",
+        "丸户史明",
+        "鸭志田一",
+        "平坂读"
+      ],
+      "answer": 0,
+      "explanation": "《埃罗芒阿老师》同样由伏见司创作。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0072",
+      "question": "轻小说《我的朋友很少》的作者是？",
+      "options": [
+        "平坂读",
+        "伏见司",
+        "渡航",
+        "竹宫悠由子"
+      ],
+      "answer": 0,
+      "explanation": "《我的朋友很少》由平坂读创作。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0073",
+      "question": "轻小说《龙与虎》的作者是？",
+      "options": [
+        "竹宫悠由子",
+        "鸭志田一",
+        "丸户史明",
+        "高桥弥七郎"
+      ],
+      "answer": 0,
+      "explanation": "《龙与虎》由竹宫悠由子创作。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0074",
+      "question": "轻小说《狼与香辛料》的作者是？",
+      "options": [
+        "支仓冻砂",
+        "时雨泽惠一",
+        "成田良悟",
+        "奈须蘑菇"
+      ],
+      "answer": 0,
+      "explanation": "《狼与香辛料》由支仓冻砂创作。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0075",
+      "question": "轻小说《奇诺之旅》的作者是？",
+      "options": [
+        "时雨泽惠一",
+        "支仓冻砂",
+        "西尾维新",
+        "高桥弥七郎"
+      ],
+      "answer": 0,
+      "explanation": "《奇诺之旅》由时雨泽惠一创作。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0076",
+      "question": "轻小说《无头骑士异闻录》的作者是？",
+      "options": [
+        "成田良悟",
+        "奈须蘑菇",
+        "西尾维新",
+        "镰池和马"
+      ],
+      "answer": 0,
+      "explanation": "《无头骑士异闻录》由成田良悟创作。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0077",
+      "question": "轻小说《文学少女》的作者是？",
+      "options": [
+        "野村美月",
+        "竹宫悠由子",
+        "桥本纺",
+        "有川浩"
+      ],
+      "answer": 0,
+      "explanation": "《文学少女》由野村美月创作。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0078",
+      "question": "轻小说《加速世界》的作者是？",
+      "options": [
+        "川原砾",
+        "伏见司",
+        "平坂读",
+        "谷川流"
+      ],
+      "answer": 0,
+      "explanation": "《加速世界》和《刀剑神域》都由川原砾创作。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0079",
+      "question": "轻小说《游戏人生》（No Game No Life）的作者是？",
+      "options": [
+        "榎宫祐",
+        "川原砾",
+        "丸户史明",
+        "衣笠彰梧"
+      ],
+      "answer": 0,
+      "explanation": "《游戏人生》由榎宫祐创作并负责插画。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0080",
+      "question": "轻小说《欢迎来到实力至上主义的教室》的作者是？",
+      "options": [
+        "衣笠彰梧",
+        "渡航",
+        "伏见司",
+        "鸭志田一"
+      ],
+      "answer": 0,
+      "explanation": "该作由衣笠彰梧创作，トモセシュンサク负责插画。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0081",
+      "question": "轻小说《我的青春恋爱物语果然有问题》的作者是？",
+      "options": [
+        "渡航",
+        "竹宫悠由子",
+        "鸭志田一",
+        "丸户史明"
+      ],
+      "answer": 0,
+      "explanation": "《春物》由渡航创作。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0082",
+      "question": "轻小说《路人女主的养成方法》的作者是？",
+      "options": [
+        "丸户史明",
+        "鸭志田一",
+        "伏见司",
+        "平坂读"
+      ],
+      "answer": 0,
+      "explanation": "《路人女主的养成方法》由丸户史明创作。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0083",
+      "question": "轻小说《樱花庄的宠物女孩》的作者是？",
+      "options": [
+        "鸭志田一",
+        "渡航",
+        "川原砾",
+        "衣笠彰梧"
+      ],
+      "answer": 0,
+      "explanation": "《樱花庄的宠物女孩》由鸭志田一创作。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0084",
+      "question": "轻小说《变态王子与不笑猫》的作者是？",
+      "options": [
+        "相乐总",
+        "平坂读",
+        "伏见司",
+        "鸭志田一"
+      ],
+      "answer": 0,
+      "explanation": "《变态王子与不笑猫》由相乐总创作。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0085",
+      "question": "轻小说《空之境界》的作者是？",
+      "options": [
+        "奈须蘑菇",
+        "西尾维新",
+        "虚渊玄",
+        "成田良悟"
+      ],
+      "answer": 0,
+      "explanation": "《空之境界》由 TYPE-MOON 的奈须蘑菇创作。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0086",
+      "question": "视觉小说《AIR》是哪家公司开发的？",
+      "options": [
+        "Key",
+        "Leaf",
+        "TYPE-MOON",
+        "Nitroplus"
+      ],
+      "answer": 0,
+      "explanation": "《AIR》是 Key 社的“催泪三部曲”之一。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0087",
+      "question": "《Kanon》中，喜欢吃鲷鱼烧的女主角是？",
+      "options": [
+        "月宫亚由",
+        "古河渚",
+        "神尾观铃",
+        "远坂凛"
+      ],
+      "answer": 0,
+      "explanation": "月宫亚由非常喜欢鲷鱼烧，口头禅是“呜咕”。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0088",
+      "question": "《AIR》中，与国崎往人在海边相遇的女主角是？",
+      "options": [
+        "神尾观铃",
+        "月宫亚由",
+        "古河渚",
+        "泽渡真琴"
+      ],
+      "answer": 0,
+      "explanation": "神尾观铃是《AIR》的女主角之一，背负着翼人的诅咒。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0089",
+      "question": "《Little Busters!》中，枣恭介组建的队伍主要打什么球？",
+      "options": [
+        "棒球",
+        "足球",
+        "篮球",
+        "网球"
+      ],
+      "answer": 0,
+      "explanation": "枣恭介召集伙伴组成棒球队“Little Busters”。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0090",
+      "question": "Key 社的《星之梦》（planetarian）属于哪类作品？",
+      "options": [
+        "视觉小说",
+        "格斗游戏",
+        "抽卡手游",
+        "广播剧"
+      ],
+      "answer": 0,
+      "explanation": "《星之梦》是 Key 社推出的短篇视觉小说（电子小说）。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0091",
+      "question": "5pb. 科学 ADV 系列中，以秋叶原为舞台、关键词为“新世代疯狂”的作品是？",
+      "options": [
+        "混沌之脑",
+        "命运石之门",
+        "机器人笔记",
+        "混沌之子"
+      ],
+      "answer": 0,
+      "explanation": "《Chaos;Head》（混沌之脑）发生在秋叶原。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0092",
+      "question": "《命运石之门》中，冈部伦太郎的“未来道具研究所”设在什么店的上方？",
+      "options": [
+        "显像管工房",
+        "女仆咖啡厅",
+        "街机游戏厅",
+        "旧书屋"
+      ],
+      "answer": 0,
+      "explanation": "未来道具研究所位于秋叶原的显像管工房二楼。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0093",
+      "question": "《白色相簿2》的剧本作者是谁？",
+      "options": [
+        "丸户史明",
+        "虚渊玄",
+        "奈须蘑菇",
+        "麻枝准"
+      ],
+      "answer": 0,
+      "explanation": "《白色相簿2》由丸户史明执笔。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0094",
+      "question": "下列哪部作品的剧本作者是麻枝准？",
+      "options": [
+        "AIR",
+        "白色相簿2",
+        "命运石之门",
+        "Fate/stay night"
+      ],
+      "answer": 0,
+      "explanation": "麻枝准是 Key 社的招牌剧本作者，代表作《AIR》《CLANNAD》等。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0095",
+      "question": "Nitroplus 制作、虚渊玄执笔的《沙耶之歌》男主角叫什么？",
+      "options": [
+        "匂坂郁纪",
+        "冈部伦太郎",
+        "月宫亚由",
+        "卫宫士郎"
+      ],
+      "answer": 0,
+      "explanation": "匂坂郁纪是《沙耶之歌》的男主角。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0096",
+      "question": "《千恋＊万花》是哪家公司开发的？",
+      "options": [
+        "柚子社",
+        "Key",
+        "八月社",
+        "Leaf"
+      ],
+      "answer": 0,
+      "explanation": "《千恋＊万花》由柚子社（Yuzusoft）开发。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0097",
+      "question": "《夜明前的琉璃色》《秽翼的尤斯蒂娅》是哪家公司开发的？",
+      "options": [
+        "八月社",
+        "柚子社",
+        "Key",
+        "TYPE-MOON"
+      ],
+      "answer": 0,
+      "explanation": "这两部作品都由八月社（August）开发。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0098",
+      "question": "《To Heart》系列由哪家公司开发？",
+      "options": [
+        "Leaf",
+        "Key",
+        "八月社",
+        "5pb."
+      ],
+      "answer": 0,
+      "explanation": "《To Heart》由 Leaf 开发。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0099",
+      "question": "Galgame 中，玩家通过选项影响角色好感、决定结局的系统叫？",
+      "options": [
+        "好感度系统",
+        "抽卡养成系统",
+        "天赋加点系统",
+        "技能升级系统"
+      ],
+      "answer": 0,
+      "explanation": "好感度系统让玩家的选择影响角色关系与最终结局。",
+      "difficulty": 2,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0100",
+      "question": "在 Galgame 圈中，以可爱角色日常互动为主、氛围轻松的作品通常被称为？",
+      "options": [
+        "废萌",
+        "致郁",
+        "拔作",
+        "猎奇"
+      ],
+      "answer": 0,
+      "explanation": "“废萌”指剧情轻松、以可爱角色日常为主的萌系作品。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0101",
+      "question": "日本大型同人志即卖会“Comic Market（Comiket）”主要在哪个城市的国际展示场举办？",
+      "options": [
+        "东京",
+        "大阪",
+        "名古屋",
+        "京都"
+      ],
+      "answer": 0,
+      "explanation": "Comiket 每年在东京国际展示场（Tokyo Big Sight）举办。",
+      "difficulty": 3,
+      "tags": [
+        "同人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0102",
+      "question": "萌属性“天然呆”指的是？",
+      "options": [
+        "呆萌迟钝",
+        "冷漠寡言",
+        "老谋深算",
+        "独来独往"
+      ],
+      "answer": 0,
+      "explanation": "天然呆指反应慢半拍、天真迟钝、无防备的样子。",
+      "difficulty": 2,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0103",
+      "question": "萌属性“腹黑”通常指怎样的角色？",
+      "options": [
+        "表里不一",
+        "沉默寡言",
+        "天然呆萌",
+        "热血冲动"
+      ],
+      "answer": 0,
+      "explanation": "腹黑指表面温和无害、实际心思深沉善于算计的角色。",
+      "difficulty": 2,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0104",
+      "question": "二次元里的“御姐”通常指？",
+      "options": [
+        "成熟强势",
+        "娇小可爱",
+        "中二自大",
+        "冷酷无情"
+      ],
+      "answer": 0,
+      "explanation": "御姐指成熟、强势、有包容力的年长女性角色类型。",
+      "difficulty": 2,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0105",
+      "question": "“伪娘”指的是？",
+      "options": [
+        "像女生的男性",
+        "爱穿男装的女性",
+        "会变身的妖怪",
+        "爱化妆的女生"
+      ],
+      "answer": 0,
+      "explanation": "伪娘指容貌、打扮像女性的男性角色。",
+      "difficulty": 2,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0106",
+      "question": "术语“CP”在二次元语境中一般指？",
+      "options": [
+        "角色配对",
+        "中央处理器",
+        "游戏点数",
+        "同人展位"
+      ],
+      "answer": 0,
+      "explanation": "CP 是 Coupling 的缩写，指角色之间的配对关系。",
+      "difficulty": 1,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0107",
+      "question": "二次元术语“空耳”是指？",
+      "options": [
+        "谐音成母语词",
+        "故意画错画面",
+        "无声的动画",
+        "不戴耳机看"
+      ],
+      "answer": 0,
+      "explanation": "空耳指把外语歌词等按读音谐音成母语中好记的词句。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0108",
+      "question": "二次元“鬼畜”类视频主要指？",
+      "options": [
+        "恶搞剪辑视频",
+        "恐怖游戏作品",
+        "恐怖电影作品",
+        "民间鬼故事"
+      ],
+      "answer": 0,
+      "explanation": "鬼畜视频指把素材反复剪辑循环、节奏化调音的恶搞视频。",
+      "difficulty": 3,
+      "tags": [
+        "梗"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0109",
+      "question": "二次元常说的角色“黑化”指？",
+      "options": [
+        "性情大变",
+        "皮肤变黑",
+        "被涂黑",
+        "切到夜晚"
+      ],
+      "answer": 0,
+      "explanation": "黑化指角色因打击或执念而性格大变、走向黑暗。",
+      "difficulty": 2,
+      "tags": [
+        "梗"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0110",
+      "question": "二次元术语“领便当”通常表示？",
+      "options": [
+        "角色死亡退场",
+        "请客吃饭",
+        "没看完动画",
+        "作品制作失误"
+      ],
+      "answer": 0,
+      "explanation": "“领便当”源于演员演完戏领盒饭走人，戏称角色在剧情中死亡退场。",
+      "difficulty": 2,
+      "tags": [
+        "梗"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0111",
+      "question": "二次元视频创作中的“手书”通常指？",
+      "options": [
+        "自制手绘动画",
+        "官方出版漫画",
+        "纸质手账本",
+        "手机写字记录"
+      ],
+      "answer": 0,
+      "explanation": "手书指创作者用手绘插画或简易动画配合音乐自制的动画片段。",
+      "difficulty": 3,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0112",
+      "question": "弹幕文化里的“233”最初表示什么？",
+      "options": [
+        "大笑",
+        "号码 233",
+        "晚安",
+        "生气"
+      ],
+      "answer": 0,
+      "explanation": "233 源自猫扑论坛第 233 号“大笑”表情，后成为大笑的代称。",
+      "difficulty": 3,
+      "tags": [
+        "梗"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0113",
+      "question": "初音未来所属的 Crypton 企划系列名称是？",
+      "options": [
+        "角色主唱系列",
+        "歌姬计划系列",
+        "虚拟歌手企划",
+        "初音未来计划"
+      ],
+      "answer": 0,
+      "explanation": "初音未来属于 Crypton Future Media 的“角色主唱系列”（Character Vocal Series）。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0114",
+      "question": "初音未来的角色主唱系列官方编号是？",
+      "options": [
+        "CV01",
+        "CV02",
+        "CV03",
+        "CV04"
+      ],
+      "answer": 0,
+      "explanation": "初音未来的编号是 CV01，镜音双子是 CV02，巡音流歌是 CV03。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0115",
+      "question": "镜音铃、镜音连的官方编号是？",
+      "options": [
+        "CV02",
+        "CV01",
+        "CV03",
+        "CV04"
+      ],
+      "answer": 0,
+      "explanation": "镜音铃、镜音连的编号是 CV02。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0116",
+      "question": "巡音流歌的官方编号是？",
+      "options": [
+        "CV03",
+        "CV01",
+        "CV02",
+        "CV04"
+      ],
+      "answer": 0,
+      "explanation": "巡音流歌（Megurine Luka）的编号是 CV03。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0117",
+      "question": "巡音流歌角色形象的代表色是？",
+      "options": [
+        "粉色",
+        "葱绿色",
+        "蓝色",
+        "黄色"
+      ],
+      "answer": 0,
+      "explanation": "巡音流歌的代表色是粉色，初音未来是葱绿色。",
+      "difficulty": 3,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0118",
+      "question": "初音未来的大型官方演唱会“魔法未来”的英文名是？",
+      "options": [
+        "Magical Mirai",
+        "Miku Expo 世界巡演",
+        "Project DIVA 音游",
+        "World Tour 巡演"
+      ],
+      "answer": 0,
+      "explanation": "“魔法未来”的英文名是 Magical Mirai。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0119",
+      "question": "世嘉（SEGA）推出的初音未来音乐节奏游戏系列是？",
+      "options": [
+        "歌姬计划",
+        "太鼓达人",
+        "偶像大师",
+        "节奏天国"
+      ],
+      "answer": 0,
+      "explanation": "《初音未来：歌姬计划》（Project DIVA）是世嘉推出的节奏游戏系列。",
+      "difficulty": 3,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0120",
+      "question": "初音未来名曲《千本樱》的作曲者（P 主）是？",
+      "options": [
+        "黑兔P",
+        "ryo",
+        "DECO*27",
+        "wowaka"
+      ],
+      "answer": 0,
+      "explanation": "《千本樱》由黑兔P（黒うさP）创作。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0121",
+      "question": "《脑浆炸裂女孩》（脳漿炸裂ガール）的作曲者是？",
+      "options": [
+        "れるりり",
+        "黑兔P",
+        "DECO*27",
+        "ハチ"
+      ],
+      "answer": 0,
+      "explanation": "《脑浆炸裂女孩》由れるりり创作。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0122",
+      "question": "初音未来名曲《Tell Your World》的作曲者是？",
+      "options": [
+        "livetune",
+        "ryo（supercell）",
+        "DECO*27",
+        "wowaka"
+      ],
+      "answer": 0,
+      "explanation": "《Tell Your World》由 livetune（kz）创作。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0123",
+      "question": "初音未来早期代表曲《Melt（メルト）》的作者是？",
+      "options": [
+        "ryo",
+        "kz",
+        "wowaka",
+        "黑兔P"
+      ],
+      "answer": 0,
+      "explanation": "《Melt》由 ryo（supercell）创作，是初音未来的经典曲目。",
+      "difficulty": 3,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0124",
+      "question": "初音未来的歌曲《砂之行星》的创作者是？",
+      "options": [
+        "ハチ",
+        "ryo",
+        "kz",
+        "DECO*27"
+      ],
+      "answer": 0,
+      "explanation": "《砂之行星》（砂の惑星）由ハチ（米津玄师）创作。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0125",
+      "question": "初音未来的歌曲《乙女解剖》的创作者是？",
+      "options": [
+        "DECO*27",
+        "ryo",
+        "kz",
+        "livetune"
+      ],
+      "answer": 0,
+      "explanation": "《乙女解剖》由 DECO*27 创作。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0126",
+      "question": "初音未来的歌曲《Rolling Girl》的创作者是？",
+      "options": [
+        "wowaka",
+        "DECO*27",
+        "ryo",
+        "黑兔P"
+      ],
+      "answer": 0,
+      "explanation": "《Rolling Girl》由 wowaka 创作。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0127",
+      "question": "初音未来的高速名曲《初音未来的消失》的创作者是？",
+      "options": [
+        "暴走P",
+        "ryo",
+        "DECO*27",
+        "黑兔P"
+      ],
+      "answer": 0,
+      "explanation": "《初音未来的消失》由 cosMo@暴走P 创作，以超高速演唱闻名。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0128",
+      "question": "中文虚拟歌手演唱的《普通DISCO》原曲作者是？",
+      "options": [
+        "ilem",
+        "乌龟Sui",
+        "PoKeR",
+        "纯白"
+      ],
+      "answer": 0,
+      "explanation": "《普通DISCO》由 ilem 创作，洛天依、言和演唱。",
+      "difficulty": 4,
+      "tags": [
+        "虚拟歌手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0129",
+      "question": "洛天依演唱的《权御天下》的创作者（P 主）是？",
+      "options": [
+        "乌龟Sui",
+        "ilem",
+        "PoKeR",
+        "DELA"
+      ],
+      "answer": 0,
+      "explanation": "《权御天下》由乌龟Sui 创作，是中文 V 家名曲。",
+      "difficulty": 4,
+      "tags": [
+        "虚拟歌手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0130",
+      "question": "洛天依正式出道是在哪一年？",
+      "options": [
+        "2012 年",
+        "2007 年",
+        "2010 年",
+        "2015 年"
+      ],
+      "answer": 0,
+      "explanation": "洛天依于 2012 年出道，是首个中文 VOCALOID 虚拟歌手。",
+      "difficulty": 4,
+      "tags": [
+        "虚拟歌手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0131",
+      "question": "中文虚拟歌手“星尘”使用哪个引擎？",
+      "options": [
+        "VOCALOID4",
+        "UTAU",
+        "VOICEROID",
+        "SynthV"
+      ],
+      "answer": 0,
+      "explanation": "星尘（Stardust）是 VOCALOID4 中文声库。",
+      "difficulty": 4,
+      "tags": [
+        "虚拟歌手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0132",
+      "question": "VOCALOID 圈里的“调教”指的是？",
+      "options": [
+        "调参",
+        "混音",
+        "翻唱",
+        "伴奏"
+      ],
+      "answer": 0,
+      "explanation": "调教指调整声库的音高、颤音、力度等参数，让歌声更自然。",
+      "difficulty": 3,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0133",
+      "question": "初音未来的“葱”梗来自哪里？",
+      "options": [
+        "甩葱歌的 PV",
+        "官方角色武器",
+        "某品牌的广告",
+        "粉丝自制的武器"
+      ],
+      "answer": 0,
+      "explanation": "初音未来在《甩葱歌》PV 中甩动大葱的形象广为流传，大葱成了她的代表梗。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0134",
+      "question": "“初音未来（Hatsune Miku）”这个名字的含义是？",
+      "options": [
+        "第一声未来",
+        "未来的歌声",
+        "绿色的歌姬",
+        "虚拟歌姬"
+      ],
+      "answer": 0,
+      "explanation": "“初音”意为第一声，“未来”意为 Miku，合起来是“第一声的未来”。",
+      "difficulty": 3,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0135",
+      "question": "“Vocaloid”在中文圈通常被译作什么？",
+      "options": [
+        "虚拟歌手",
+        "人工语音",
+        "数码偶像",
+        "电子乐姬"
+      ],
+      "answer": 0,
+      "explanation": "Vocaloid 是 vocal（歌声）+ android（机器人）的合成词，中文常译“虚拟歌手”。",
+      "difficulty": 2,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0136",
+      "question": "手游《世界计划 多彩舞台！feat. 初音未来》（Project SEKAI）由哪家公司发行？",
+      "options": [
+        "SEGA",
+        "Bandai Namco",
+        "Konami",
+        "miHoYo"
+      ],
+      "answer": 0,
+      "explanation": "《Project SEKAI》由 SEGA 与 Colorful Palette 合作推出。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0137",
+      "question": "与 VOCALOID 相比，UTAU 的主要特点是？",
+      "options": [
+        "免费且可自建声库",
+        "只能演唱英文歌",
+        "必须专业录音棚录制",
+        "仅限派生角色使用"
+      ],
+      "answer": 0,
+      "explanation": "UTAU 是免费的歌声合成软件，用户可以自己录音制作声库。",
+      "difficulty": 4,
+      "tags": [
+        "虚拟歌手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0138",
+      "question": "东方 Project 系列最早的作品发行于哪一年？",
+      "options": [
+        "1997 年",
+        "2002 年",
+        "2004 年",
+        "1995 年"
+      ],
+      "answer": 0,
+      "explanation": "东方 Project 第一作《东方灵异传》于 1997 年发布。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0139",
+      "question": "东方 Project 在 Windows 平台的第一作是？",
+      "options": [
+        "东方红魔乡",
+        "东方妖妖梦",
+        "东方永夜抄",
+        "东方风神录"
+      ],
+      "answer": 0,
+      "explanation": "《东方红魔乡》是东方系列 Windows 平台的第一作。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0140",
+      "question": "东方 Project 中，主角博丽灵梦的身份是？",
+      "options": [
+        "人类巫女",
+        "妖怪巫女",
+        "半妖",
+        "天狗"
+      ],
+      "answer": 0,
+      "explanation": "博丽灵梦是幻想乡博丽神社的人类巫女。",
+      "difficulty": 2,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0141",
+      "question": "东方 Project 中，雾雨魔理沙的种族是？",
+      "options": [
+        "人类魔法使",
+        "魔法使种族",
+        "妖怪",
+        "吸血鬼"
+      ],
+      "answer": 0,
+      "explanation": "雾雨魔理沙原本是人类，通过修行成为魔法使。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0142",
+      "question": "东方 Project 中，红魔馆的守门人是谁？",
+      "options": [
+        "红美铃",
+        "十六夜咲夜",
+        "帕秋莉",
+        "小恶魔"
+      ],
+      "answer": 0,
+      "explanation": "红美铃是红魔馆的守门人，妖怪中的武斗派。",
+      "difficulty": 3,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0143",
+      "question": "东方 Project 中，蕾米莉亚的妹妹、红魔乡 Extra 关卡 Boss 是？",
+      "options": [
+        "芙兰朵露",
+        "古明地恋",
+        "八云蓝",
+        "西行寺幽幽子"
+      ],
+      "answer": 0,
+      "explanation": "芙兰朵露·斯卡蕾特是蕾米莉亚的妹妹，拥有破坏一切的能力。",
+      "difficulty": 3,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0144",
+      "question": "东方 Project 中，身为半人半灵的庭师、西行寺幽幽子的随从是？",
+      "options": [
+        "魂魄妖梦",
+        "射命丸文",
+        "铃仙",
+        "十六夜咲夜"
+      ],
+      "answer": 0,
+      "explanation": "魂魄妖梦是半人半灵的庭师，使用双刀楼观剑与白楼剑。",
+      "difficulty": 3,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0145",
+      "question": "东方 Project 中，冥界的亡灵公主是谁？",
+      "options": [
+        "幽幽子",
+        "八云紫",
+        "博丽灵梦",
+        "古明地觉"
+      ],
+      "answer": 0,
+      "explanation": "西行寺幽幽子是冥界白玉楼的亡灵公主，能力与死亡相关。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0146",
+      "question": "东方 Project 中，被称为“紫”、能操纵境界的大妖怪是？",
+      "options": [
+        "八云紫",
+        "八云蓝",
+        "八意永琳",
+        "风见幽香"
+      ],
+      "answer": 0,
+      "explanation": "八云紫是幻想乡境界的妖怪，八云蓝是她的式神。",
+      "difficulty": 3,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0147",
+      "question": "东方 Project 中，永远亭的月之公主是谁？",
+      "options": [
+        "蓬莱山辉夜",
+        "藤原妹红",
+        "铃仙·优昙华院",
+        "因幡帝"
+      ],
+      "answer": 0,
+      "explanation": "蓬莱山辉夜是来自月都的公主，八意永琳辅佐她。",
+      "difficulty": 3,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0148",
+      "question": "东方 Project 中，吃下蓬莱之药而变得不死的人类少女是？",
+      "options": [
+        "藤原妹红",
+        "蓬莱山辉夜",
+        "博丽灵梦",
+        "比那名居天子"
+      ],
+      "answer": 0,
+      "explanation": "藤原妹红因蓬莱之药获得不死之身，与辉夜是宿敌。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0149",
+      "question": "东方 Project 中，永远亭的月兔、能操纵精神错乱波长的是？",
+      "options": [
+        "铃仙",
+        "因幡帝",
+        "八意永琳",
+        "蓬莱山辉夜"
+      ],
+      "answer": 0,
+      "explanation": "铃仙·优昙华院·因幡是永远亭的月兔。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0150",
+      "question": "东方 Project 中，守矢神社的青蛙神是哪位？",
+      "options": [
+        "洩矢诹访子",
+        "八坂神奈子",
+        "东风谷早苗",
+        "建御名方神"
+      ],
+      "answer": 0,
+      "explanation": "洩矢诹访子是守矢神社的土著神，形象与青蛙有关。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0151",
+      "question": "东方 Project 中，守矢神社的巫女是谁？",
+      "options": [
+        "东风谷早苗",
+        "博丽灵梦",
+        "雾雨魔理沙",
+        "魂魄妖梦"
+      ],
+      "answer": 0,
+      "explanation": "东风谷早苗来自外界，是守矢神社的巫女。",
+      "difficulty": 3,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0152",
+      "question": "东方 Project 中，地灵殿的主人、能读心的觉妖怪是？",
+      "options": [
+        "古明地觉",
+        "古明地恋",
+        "火焰猫燐",
+        "灵乌路空"
+      ],
+      "answer": 0,
+      "explanation": "古明地觉拥有读心能力，是地灵殿的主人。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0153",
+      "question": "东方 Project 中，古明地觉的妹妹、闭上了第三只眼的是？",
+      "options": [
+        "古明地恋",
+        "古明地觉",
+        "火焰猫燐",
+        "灵乌路空"
+      ],
+      "answer": 0,
+      "explanation": "古明地恋是古明地觉的妹妹，因闭上第三只眼而无法被感知。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0154",
+      "question": "东方 Project 中，琪露诺的妖精好友是谁？",
+      "options": [
+        "大妖精",
+        "露米娅",
+        "米斯蒂娅",
+        "芙兰朵露"
+      ],
+      "answer": 0,
+      "explanation": "大妖精是琪露诺的好友，同为湖边的妖精。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0155",
+      "question": "东方 Project 的“东方三月精”中，三只光之妖精不包括下列哪位？",
+      "options": [
+        "桑尼·米尔克",
+        "露娜·切露德",
+        "斯塔·萨菲雅",
+        "琪露诺"
+      ],
+      "answer": 3,
+      "explanation": "三月精是桑尼·米尔克、露娜·切露德、斯塔·萨菲雅；琪露诺是冰之妖精。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0156",
+      "question": "东方同人游戏《东方夜雀食堂》的主角是谁？",
+      "options": [
+        "米斯蒂娅",
+        "博丽灵梦",
+        "琪露诺",
+        "十六夜咲夜"
+      ],
+      "answer": 0,
+      "explanation": "《东方夜雀食堂》的主角是夜雀妖怪米斯蒂娅·萝蕾拉。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0157",
+      "question": "同人文化中常说的“三大同人奇迹”不包括下列哪部作品？",
+      "options": [
+        "Fate 系列",
+        "东方 Project",
+        "月姬",
+        "寒蝉鸣泣之时"
+      ],
+      "answer": 0,
+      "explanation": "三大同人奇迹指的是东方 Project、月姬、寒蝉鸣泣之时。",
+      "difficulty": 3,
+      "tags": [
+        "同人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0158",
+      "question": "hololive 的运营公司是？",
+      "options": [
+        "Cover",
+        "Anycolor",
+        "Brave Group",
+        "Hololive"
+      ],
+      "answer": 0,
+      "explanation": "hololive 由日本 Cover 公司运营。",
+      "difficulty": 3,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0159",
+      "question": "彩虹社（にじさんじ）的运营公司是？",
+      "options": [
+        "Anycolor",
+        "Cover",
+        "Brave Group",
+        "Nijisanji"
+      ],
+      "answer": 0,
+      "explanation": "彩虹社由 ANYCOLOR 公司运营。",
+      "difficulty": 3,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0160",
+      "question": "hololive 中以 FPS 射击游戏高手著称的紫发 VTuber 是？",
+      "options": [
+        "凑阿库娅",
+        "桐生可可",
+        "白上吹雪",
+        "百鬼绫目"
+      ],
+      "answer": 0,
+      "explanation": "凑阿库娅以高超的 FPS 技术闻名。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0161",
+      "question": "hololive 四期生中以“龙”形象活跃的 VTuber 是？",
+      "options": [
+        "桐生可可",
+        "凑阿库娅",
+        "星街彗星",
+        "天音彼方"
+      ],
+      "answer": 0,
+      "explanation": "桐生可可（桐生ココ）是 hololive 四期生的龙之 VTuber。",
+      "difficulty": 3,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0162",
+      "question": "hololive 中以“肌肉/大猩猩”梗和画伯属性著称的天使 VTuber 是？",
+      "options": [
+        "天音彼方",
+        "桐生可可",
+        "凑阿库娅",
+        "兔田佩克拉"
+      ],
+      "answer": 0,
+      "explanation": "天音彼方（天音かなた）虽是天使形象，却常被玩“肌肉”和画技梗。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0163",
+      "question": "彩虹社中以向日葵形象、擅长 Minecraft 的 VTuber 是？",
+      "options": [
+        "本间向日葵",
+        "月之美兔",
+        "笹木咲",
+        "莉泽·赫露艾斯塔"
+      ],
+      "answer": 0,
+      "explanation": "本间向日葵（本間ひまわり）是彩虹社的元气体力型 VTuber。",
+      "difficulty": 3,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0164",
+      "question": "彩虹社的组合“ROF-MAO”成员不包括下列哪位？",
+      "options": [
+        "葛叶",
+        "剑持刀也",
+        "不破凑",
+        "加贺美隼人"
+      ],
+      "answer": 0,
+      "explanation": "ROF-MAO 成员为剑持刀也、不破凑、加贺美隼人、甲斐田晴；葛叶不在其中。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0165",
+      "question": "虚拟主播圈里的“歌枠”指的是什么？",
+      "options": [
+        "以唱歌为主",
+        "讲恐怖怪谈",
+        "抽卡直播",
+        "逛街直播"
+      ],
+      "answer": 0,
+      "explanation": "“歌枠”即歌回，是以唱歌为主要内容的直播。",
+      "difficulty": 3,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0166",
+      "question": "VTuber 术语“初配信”指的是？",
+      "options": [
+        "第一次直播",
+        "第一次打赏",
+        "第一次合作",
+        "第一次唱歌"
+      ],
+      "answer": 0,
+      "explanation": "初配信即 VTuber 出道后的第一次直播。",
+      "difficulty": 2,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0167",
+      "question": "虚拟主播粉丝圈里说的“同期”指？",
+      "options": [
+        "同批出道伙伴",
+        "同步直播连线",
+        "同期声效设备",
+        "同一家公司"
+      ],
+      "answer": 0,
+      "explanation": "“同期”指同一批出道、经常联动的 VTuber 伙伴。",
+      "difficulty": 2,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0168",
+      "question": "虚拟主播常说的“3D 回”指的是？",
+      "options": [
+        "模型直播",
+        "3D 电影",
+        "三人联动",
+        "3D 打印"
+      ],
+      "answer": 0,
+      "explanation": "“3D 回”指使用 3D 模型进行的直播，通常能展示全身动作。",
+      "difficulty": 3,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0169",
+      "question": "以“AI 虚拟主播”身份、最初由 AI 驱动的著名 VTuber 是？",
+      "options": [
+        "Neuro-sama",
+        "噶呜·古拉",
+        "鹿乃",
+        "Mori Calliope"
+      ],
+      "answer": 0,
+      "explanation": "Neuro-sama 是由 AI 驱动的虚拟主播。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0170",
+      "question": "中国虚拟主播/歌手“泠鸢yousa”最初主要因何走红？",
+      "options": [
+        "填词翻唱",
+        "原创动画",
+        "游戏解说",
+        "配音演出"
+      ],
+      "answer": 0,
+      "explanation": "泠鸢yousa 早期以填词翻唱作品在网络上走红。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0171",
+      "question": "唱见文化里的“生主”指的是？",
+      "options": [
+        "直播创作者",
+        "专职歌手",
+        "音乐制作人",
+        "应援粉丝"
+      ],
+      "answer": 0,
+      "explanation": "“生主”指在直播平台开直播的投稿者/创作者。",
+      "difficulty": 3,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0172",
+      "question": "下列哪一项不是虚拟主播行业的常用术语？",
+      "options": [
+        "显卡超频",
+        "杂谈",
+        "歌枠",
+        "3D 回"
+      ],
+      "answer": 0,
+      "explanation": "杂谈、歌枠、3D 回都是直播形式；显卡超频属于硬件术语。",
+      "difficulty": 2,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0173",
+      "question": "日本轻小说榜单“这本轻小说真厉害！”由哪家出版社推出？",
+      "options": [
+        "宝岛社",
+        "角川书店",
+        "集英社",
+        "讲谈社"
+      ],
+      "answer": 0,
+      "explanation": "“这本轻小说真厉害！”由宝岛社每年发布。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0174",
+      "question": "角川旗下以轻小说著称的文库是？",
+      "options": [
+        "电击文库",
+        "少年 Jump",
+        "周刊少年 Magazine",
+        "周刊少年 Sunday"
+      ],
+      "answer": 0,
+      "explanation": "电击文库是角川（KADOKAWA）旗下的轻小说文库。",
+      "difficulty": 2,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0175",
+      "question": "富士见书房旗下的轻小说文库是？",
+      "options": [
+        "富士见文库",
+        "电击文库",
+        "角川文库",
+        "MF 文库 J"
+      ],
+      "answer": 0,
+      "explanation": "富士见 Fantasia 文库常简称“富士见文库”。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0176",
+      "question": "Media Factory 旗下的轻小说文库是？",
+      "options": [
+        "MF 文库 J",
+        "电击文库",
+        "Sneaker 文库",
+        "Gagaga 文库"
+      ],
+      "answer": 0,
+      "explanation": "MF 文库 J 是 Media Factory 的轻小说文库。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0177",
+      "question": "小学馆旗下的轻小说文库是？",
+      "options": [
+        "Gagaga 文库",
+        "电击文库",
+        "Sneaker 文库",
+        "MF 文库 J"
+      ],
+      "answer": 0,
+      "explanation": "Gagaga 文库是小学馆的轻小说文库。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0178",
+      "question": "为《魔法禁书目录》绘制插画的画师是？",
+      "options": [
+        "灰村清孝",
+        "abec",
+        "三嶋くろね",
+        "いとうのいぢ"
+      ],
+      "answer": 0,
+      "explanation": "《魔法禁书目录》的插画由灰村清孝（灰村キヨタカ）负责。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0179",
+      "question": "为《刀剑神域》绘制插画的画师是？",
+      "options": [
+        "abec",
+        "灰村清孝",
+        "三嶋くろね",
+        "いとうのいぢ"
+      ],
+      "answer": 0,
+      "explanation": "《刀剑神域》的插画由 abec 负责。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0180",
+      "question": "为《凉宫春日的忧郁》绘制插画的画师是？",
+      "options": [
+        "いとうのいぢ",
+        "abec（SAO）",
+        "灰村清孝",
+        "つなこ"
+      ],
+      "answer": 0,
+      "explanation": "《凉宫春日》系列的插画由いとうのいぢ负责。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0181",
+      "question": "为《灼眼的夏娜》绘制插画的画师是？",
+      "options": [
+        "いとうのいぢ",
+        "abec（SAO）",
+        "灰村清孝",
+        "三嶋くろね"
+      ],
+      "answer": 0,
+      "explanation": "《灼眼的夏娜》的插画同样由いとうのいぢ负责。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0182",
+      "question": "为《约会大作战》绘制插画的画师是？",
+      "options": [
+        "つなこ",
+        "abec",
+        "三嶋くろね",
+        "いとうのいぢ"
+      ],
+      "answer": 0,
+      "explanation": "《约会大作战》的插画由つなこ负责。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0183",
+      "question": "轻小说《约会大作战》的作者是？",
+      "options": [
+        "橘公司",
+        "川原砾",
+        "伏见司",
+        "长月达平"
+      ],
+      "answer": 0,
+      "explanation": "《约会大作战》由橘公司创作。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0184",
+      "question": "《魔法禁书目录》中，上条当麻的“幻想杀手”能消除什么？",
+      "options": [
+        "一切异能",
+        "全部记忆",
+        "时间流动",
+        "痛觉感受"
+      ],
+      "answer": 0,
+      "explanation": "幻想杀手能消除一切异能之力，包括魔法与超能力。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0185",
+      "question": "《灼眼的夏娜》中，夏娜最喜欢的食物是？",
+      "options": [
+        "菠萝包",
+        "团子",
+        "鲷鱼烧",
+        "拉面"
+      ],
+      "answer": 0,
+      "explanation": "夏娜非常喜欢菠萝包（蜜瓜包）。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0186",
+      "question": "轻小说《零之使魔》的作者是？",
+      "options": [
+        "山口升",
+        "高桥弥七郎",
+        "支仓冻砂",
+        "丸户史明"
+      ],
+      "answer": 0,
+      "explanation": "《零之使魔》由山口升创作。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0187",
+      "question": "《某科学的超电磁炮》的原作/编剧是谁？",
+      "options": [
+        "镰池和马",
+        "西尾维新",
+        "成田良悟",
+        "虚渊玄"
+      ],
+      "answer": 0,
+      "explanation": "《某科学的超电磁炮》是镰池和马《魔法禁书目录》的外传。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0188",
+      "question": "轻小说《笨蛋、测验、召唤兽》的作者是？",
+      "options": [
+        "井上坚二",
+        "伏见司",
+        "平坂读",
+        "高桥弥七郎"
+      ],
+      "answer": 0,
+      "explanation": "《笨蛋、测验、召唤兽》由井上坚二创作。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0189",
+      "question": "《我的妹妹哪有这么可爱！》中，男主角的妹妹叫什么？",
+      "options": [
+        "高坂桐乃",
+        "新垣绫濑",
+        "五更琉璃",
+        "田村麻奈实"
+      ],
+      "answer": 0,
+      "explanation": "高坂桐乃是高坂京介的妹妹，表面是模特兼优等生。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0190",
+      "question": "《我的朋友很少》中，“邻人社”成立的目标是？",
+      "options": [
+        "结交朋友",
+        "学习备考",
+        "做游戏",
+        "打比赛"
+      ],
+      "answer": 0,
+      "explanation": "邻人社是羽濑川小鹰等人为了交朋友而成立的社团。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0191",
+      "question": "《龙与虎》中，被称为“掌中老虎”的角色是？",
+      "options": [
+        "逢坂大河",
+        "栉枝实乃梨",
+        "川岛亚美",
+        "高须龙儿"
+      ],
+      "answer": 0,
+      "explanation": "逢坂大河身材娇小、脾气火爆，外号“掌中老虎”。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0192",
+      "question": "《狼与香辛料》中，赫萝最喜欢吃什么？",
+      "options": [
+        "苹果",
+        "蜂蜜",
+        "鲷鱼烧",
+        "桃子"
+      ],
+      "answer": 0,
+      "explanation": "赫萝非常喜欢苹果，经常抱着苹果啃。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0193",
+      "question": "《奇诺之旅》中，奇诺旅行的摩托车叫什么？",
+      "options": [
+        "汉密斯",
+        "阿修罗",
+        "小狼",
+        "雷米"
+      ],
+      "answer": 0,
+      "explanation": "奇诺的旅伴是会说话的摩托车“汉密斯”（Hermes）。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0194",
+      "question": "《文学少女》中，女主角天野远子最喜欢吃的东西是？",
+      "options": [
+        "书页",
+        "苹果派",
+        "抹茶",
+        "团子"
+      ],
+      "answer": 0,
+      "explanation": "天野远子会把书页当成点心吃下去，并品尝故事的味道。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0195",
+      "question": "《无头骑士异闻录》中，在池袋出没的无头骑士是谁？",
+      "options": [
+        "塞尔提",
+        "折原临也",
+        "平和岛静雄",
+        "岸谷新罗"
+      ],
+      "answer": 0,
+      "explanation": "塞尔提·史特路尔森是骑着无头摩托车的无头骑士。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0196",
+      "question": "《加速世界》的男主角叫什么名字？",
+      "options": [
+        "有田春雪",
+        "桐谷和人",
+        "贝尔·克朗尼",
+        "阿良良木历"
+      ],
+      "answer": 0,
+      "explanation": "有田春雪在虚拟世界“加速世界”中化身为 Silver Crow。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0197",
+      "question": "《空之境界》中，拥有“直死之魔眼”的女主角是？",
+      "options": [
+        "两仪式",
+        "苍崎橙子",
+        "浅上藤乃",
+        "黑桐干也"
+      ],
+      "answer": 0,
+      "explanation": "两仪式能看到万物死线，拥有直死之魔眼。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0198",
+      "question": "《命运石之门》的开发商是？",
+      "options": [
+        "5pb.",
+        "Key",
+        "TYPE-MOON",
+        "Nitroplus"
+      ],
+      "answer": 0,
+      "explanation": "《命运石之门》由 5pb.（MAGES.）与 Nitroplus 合作推出。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0199",
+      "question": "5pb. 科学 ADV 系列第三作、以机器人研究部为舞台的是？",
+      "options": [
+        "机器人笔记",
+        "混沌之脑",
+        "混沌之子",
+        "命运石之门"
+      ],
+      "answer": 0,
+      "explanation": "《Robotics;Notes》（机器人笔记）是科学 ADV 系列第三作。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0200",
+      "question": "《混沌之子》（Chaos;Child）属于哪个系列？",
+      "options": [
+        "科学ADV系列",
+        "Key催泪系列",
+        "猫猫社作品集",
+        "柚子社作品集"
+      ],
+      "answer": 0,
+      "explanation": "《混沌之子》是 5pb. 科学 ADV 系列的作品。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0201",
+      "question": "《命运石之门》中，冈部伦太郎的“Reading Steiner”能力是？",
+      "options": [
+        "保留世界线记忆",
+        "读取他人的内心",
+        "瞬间移动的能力",
+        "预知未来的能力"
+      ],
+      "answer": 0,
+      "explanation": "Reading Steiner 让冈部在世界线变动后保留原来的记忆。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0202",
+      "question": "《命运石之门》中，牧濑红莉栖是一名什么研究者？",
+      "options": [
+        "脑科学研究者",
+        "建筑设计师",
+        "临床心理医生",
+        "音乐制作人"
+      ],
+      "answer": 0,
+      "explanation": "牧濑红莉栖是 18 岁的天才脑科学/神经科学研究者。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0203",
+      "question": "《月姬》中，女主角爱尔奎特属于哪种存在？",
+      "options": [
+        "真祖",
+        "人类魔术师",
+        "天使",
+        "普通魔女"
+      ],
+      "answer": 0,
+      "explanation": "爱尔奎特·布伦史塔德是吸血鬼的真祖。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0204",
+      "question": "《月姬》的男主角叫什么名字？",
+      "options": [
+        "远野志贵",
+        "两仪式",
+        "卫宫士郎",
+        "冈部伦太郎"
+      ],
+      "answer": 0,
+      "explanation": "远野志贵是《月姬》的男主角，拥有直死之魔眼。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0205",
+      "question": "《Fate/stay night》中，监督圣杯战争的教会神父是谁？",
+      "options": [
+        "言峰绮礼",
+        "间桐脏砚",
+        "卫宫切嗣",
+        "远坂时臣"
+      ],
+      "answer": 0,
+      "explanation": "言峰绮礼是圣杯战争的监督者，也是远坂凛的师兄。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0206",
+      "question": "《Fate/stay night》中，宝具“无限剑制”属于哪位从者？",
+      "options": [
+        "Archer",
+        "Saber",
+        "Lancer",
+        "Rider"
+      ],
+      "answer": 0,
+      "explanation": "“无限剑制”是 Archer（卫宫）的固有结界。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0207",
+      "question": "《CLANNAD》中，古河渚的梦想是复兴什么社团？",
+      "options": [
+        "演剧部",
+        "轻音部",
+        "漫画社",
+        "园艺部"
+      ],
+      "answer": 0,
+      "explanation": "古河渚因身体原因留级，想重建学校的演剧部。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0208",
+      "question": "《CLANNAD》中，古河渚的父亲经营什么店？",
+      "options": [
+        "面包店",
+        "拉面馆",
+        "旧书店",
+        "鲜花店"
+      ],
+      "answer": 0,
+      "explanation": "古河秋生和古河早苗经营着“古河面包店”。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0209",
+      "question": "Key 社作品《Rewrite》的男主角叫什么？",
+      "options": [
+        "天王寺瑚太朗",
+        "冈崎朋也（CL）",
+        "直枝理树（LB）",
+        "枣恭介（LB）"
+      ],
+      "answer": 0,
+      "explanation": "天王寺瑚太朗是《Rewrite》的男主角。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0210",
+      "question": "Key 社母公司 Visual Arts 位于日本哪座城市？",
+      "options": [
+        "大阪",
+        "东京",
+        "京都",
+        "名古屋"
+      ],
+      "answer": 0,
+      "explanation": "Visual Arts 位于大阪，Key 是其旗下品牌。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0211",
+      "question": "《Angel Beats!》的原作与剧本是谁？",
+      "options": [
+        "麻枝准",
+        "虚渊玄",
+        "丸户史明",
+        "久弥直树"
+      ],
+      "answer": 0,
+      "explanation": "《Angel Beats!》由麻枝准原作并撰写剧本。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0212",
+      "question": "《沙耶之歌》的剧本作者是谁？",
+      "options": [
+        "虚渊玄",
+        "奈须蘑菇",
+        "丸户史明",
+        "麻枝准"
+      ],
+      "answer": 0,
+      "explanation": "《沙耶之歌》由虚渊玄执笔，Nitroplus 制作。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0213",
+      "question": "Galgame 中的“NVL 模式”指的是？",
+      "options": [
+        "NVL 模式",
+        "FPS 模式",
+        "RTS 模式",
+        "MMO 模式"
+      ],
+      "answer": 0,
+      "explanation": "NVL 模式是把文字铺满整个画面、逐段阅读的显示方式。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0214",
+      "question": "Galgame 中的“True End”通常指什么？",
+      "options": [
+        "真正结局",
+        "坏结局",
+        "隐藏 CG",
+        "片尾曲"
+      ],
+      "answer": 0,
+      "explanation": "True End 指揭示真相或圆满收束的真正结局。",
+      "difficulty": 2,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0215",
+      "question": "Galgame 中的“BAD END”通常指什么？",
+      "options": [
+        "坏结局",
+        "隐藏关卡",
+        "真结局",
+        "片头动画"
+      ],
+      "answer": 0,
+      "explanation": "BAD END 指角色关系失败或剧情走向不幸的坏结局。",
+      "difficulty": 1,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0216",
+      "question": "Galgame 圈里说的“攻略”通常指？",
+      "options": [
+        "完成角色路线",
+        "攻打强大敌人",
+        "反复查阅地图",
+        "抄写攻略笔记"
+      ],
+      "answer": 0,
+      "explanation": "“攻略某角色”指通过选项推进，达成该角色的路线与结局。",
+      "difficulty": 2,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0217",
+      "question": "日语“ギャルゲー”中的“ギャル（gal）”意为？",
+      "options": [
+        "女孩（gal）",
+        "游戏（game）",
+        "爱情（love）",
+        "画（picture）"
+      ],
+      "answer": 0,
+      "explanation": "Galgame 源自“ギャルゲー”，gal 指年轻女孩。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0218",
+      "question": "Galgame 类型“泣きゲー（泣系）”指的是？",
+      "options": [
+        "催泪向",
+        "恐怖向",
+        "解谜向",
+        "竞技向"
+      ],
+      "answer": 0,
+      "explanation": "泣系指以感人催泪剧情为核心的作品。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0219",
+      "question": "Galgame 圈中的“拔作”通常指？",
+      "options": [
+        "成人向作品",
+        "抽卡养成手游",
+        "抽象艺术画作",
+        "模拟拔草游戏"
+      ],
+      "answer": 0,
+      "explanation": "“拔作”指以性描写为主要卖点的成人向作品。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0220",
+      "question": "日本游戏公司“叶子社”指的是？",
+      "options": [
+        "Leaf",
+        "Key",
+        "八月社",
+        "5pb."
+      ],
+      "answer": 0,
+      "explanation": "Leaf 是 Aquaplus 旗下品牌，中文圈俗称“叶子社”。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0221",
+      "question": "Galgame 中的“共通线”指的是？",
+      "options": [
+        "角色共用剧情",
+        "游戏主菜单",
+        "网络服务器",
+        "联合开发项目"
+      ],
+      "answer": 0,
+      "explanation": "共通线是不同角色路线共用的剧情段落，之后才分线。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0222",
+      "question": "视觉小说类作品最突出的玩法特点是？",
+      "options": [
+        "看文本选分支推进",
+        "实时动作战斗闯关",
+        "第一人称射击对抗",
+        "多人在线团队竞技"
+      ],
+      "answer": 0,
+      "explanation": "视觉小说以阅读文本、选择分支推动剧情为主。",
+      "difficulty": 2,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0223",
+      "question": "萌属性“天然黑”指的是？",
+      "options": [
+        "天然呆又腹黑",
+        "天生皮肤黑",
+        "性格直率坦诚",
+        "头发天然卷"
+      ],
+      "answer": 0,
+      "explanation": "天然黑指外表天然呆萌、内心却精于算计的角色。",
+      "difficulty": 3,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0224",
+      "question": "萌属性“电波系”通常指？",
+      "options": [
+        "言行怪诞如接电波",
+        "狂热的数码产品控",
+        "热爱广播电台节目",
+        "擅长电气工程维修"
+      ],
+      "answer": 0,
+      "explanation": "电波系指言行怪异、仿佛能接收到电波信号的类型。",
+      "difficulty": 3,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0225",
+      "question": "缠着绷带、戴着眼罩的角色常被认为带有什么萌点？",
+      "options": [
+        "满满中二神秘感",
+        "青春运动活力感",
+        "成熟御姐的气质",
+        "资深吃货的属性"
+      ],
+      "answer": 0,
+      "explanation": "绷带与眼罩是病弱、神秘、中二病等属性的常见符号。",
+      "difficulty": 3,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0226",
+      "question": "萌属性“黑长直”指的是？",
+      "options": [
+        "黑长直发女生",
+        "穿黑色长靴",
+        "黑色直发男生",
+        "笔直的棕榈路"
+      ],
+      "answer": 0,
+      "explanation": "黑长直指黑色长直发的女性角色形象。",
+      "difficulty": 2,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0227",
+      "question": "二次元角色头顶翘起的一小撮头发通常被称作？",
+      "options": [
+        "头顶翘起一撮毛",
+        "衣服上粘的毛球",
+        "小宠物的尾巴",
+        "帽子上的毛饰"
+      ],
+      "answer": 0,
+      "explanation": "头顶翘起的一小撮头发叫“呆毛”，是常见萌点。",
+      "difficulty": 2,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0228",
+      "question": "萌属性“兽耳”最常见的形象是？",
+      "options": [
+        "猫耳等动物耳",
+        "天使般的翅膀",
+        "恶魔般的尾巴",
+        "龙一样的犄角"
+      ],
+      "answer": 0,
+      "explanation": "兽耳指长着猫耳、狐耳等动物耳朵的角色属性。",
+      "difficulty": 1,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0229",
+      "question": "二次元里的“吐槽”相当于日本漫才中的哪种角色？",
+      "options": [
+        "吐槽役",
+        "装傻役",
+        "旁白役",
+        "观众席"
+      ],
+      "answer": 0,
+      "explanation": "吐槽对应漫才中的ツッコミ（吐槽役），装傻则是ボケ。",
+      "difficulty": 4,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0230",
+      "question": "日语“おたく（御宅族）”最初的含义是？",
+      "options": [
+        "狂热痴迷某领域的人",
+        "居家办公的自由职业者",
+        "懒惰不愿出门的人",
+        "专职创作的动漫作者"
+      ],
+      "answer": 0,
+      "explanation": "御宅族最初指对特定领域极度狂热、钻研深入的人。",
+      "difficulty": 3,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0231",
+      "question": "二次元文化里的“痛车”指的是？",
+      "options": [
+        "车身印动漫图案",
+        "破旧故障的车",
+        "专业竞速赛车",
+        "儿童电动玩具车"
+      ],
+      "answer": 0,
+      "explanation": "痛车指车身贴满或印满动漫角色图案的车辆。",
+      "difficulty": 3,
+      "tags": [
+        "梗"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0232",
+      "question": "二次元用语“圣地巡礼”指的是？",
+      "options": [
+        "去取景地打卡",
+        "宗教朝圣旅行",
+        "抢购动漫周边",
+        "参加同人展会"
+      ],
+      "answer": 0,
+      "explanation": "圣地巡礼指粉丝前往动画/作品的现实取景地参观打卡。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0233",
+      "question": "轻小说《全金属狂潮》的作者是谁？",
+      "options": [
+        "田中芳树",
+        "贺东招二",
+        "神坂一",
+        "水野良"
+      ],
+      "answer": 1,
+      "explanation": "《全金属狂潮》由贺东招二创作，四季童子插画，属于富士见Fantasia文库。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0234",
+      "question": "轻小说《十二国记》的作者是谁？",
+      "options": [
+        "田中芳树",
+        "雪乃纱衣（彩云国物语）",
+        "乔林知",
+        "小野不由美"
+      ],
+      "answer": 3,
+      "explanation": "《十二国记》由小野不由美创作，后被改编为动画。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0235",
+      "question": "轻小说《秀逗魔导士》的作者是谁？",
+      "options": [
+        "菊地秀行",
+        "水野良",
+        "神坂一",
+        "贺东招二"
+      ],
+      "answer": 2,
+      "explanation": "《秀逗魔导士》（Slayers）由神坂一创作，主角是莉娜·因巴斯。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0236",
+      "question": "轻小说《罗德斯岛战记》的作者是谁？",
+      "options": [
+        "贺东招二",
+        "田中芳树",
+        "神坂一",
+        "水野良"
+      ],
+      "answer": 3,
+      "explanation": "《罗德斯岛战记》由水野良创作，是日本奇幻小说的代表作之一。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0237",
+      "question": "轻小说《银河英雄传说》的作者是谁？",
+      "options": [
+        "森冈浩之",
+        "小野不由美",
+        "田中芳树",
+        "水野良"
+      ],
+      "answer": 2,
+      "explanation": "《银河英雄传说》由田中芳树创作，以莱因哈特与杨威利的对决闻名。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0238",
+      "question": "轻小说《彩云国物语》的作者是谁？",
+      "options": [
+        "五十岚雄策",
+        "雪乃纱衣",
+        "小野不由美",
+        "乔林知"
+      ],
+      "answer": 1,
+      "explanation": "《彩云国物语》由雪乃纱衣创作，插画由由罗绘理负责。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0239",
+      "question": "轻小说《丹特丽安的书架》的作者是谁？",
+      "options": [
+        "三云岳斗",
+        "志瑞祐",
+        "三屋咲悠",
+        "海冬零儿"
+      ],
+      "answer": 0,
+      "explanation": "《丹特丽安的书架》由三云岳斗创作，主角是修伊与达利安。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0240",
+      "question": "轻小说《机巧少女不会受伤》的作者是谁？",
+      "options": [
+        "志瑞祐",
+        "海冬零儿",
+        "三屋咲悠",
+        "海空陆"
+      ],
+      "answer": 1,
+      "explanation": "《机巧少女不会受伤》由海冬零儿创作，女主角是人偶夜夜。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0241",
+      "question": "轻小说《精灵使的剑舞》的作者是谁？",
+      "options": [
+        "志瑞祐",
+        "三屋咲悠",
+        "海空陆",
+        "海冬零儿"
+      ],
+      "answer": 0,
+      "explanation": "《精灵使的剑舞》由志瑞祐创作，插画为樱半片。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0242",
+      "question": "轻小说《学战都市Asterisk》的作者是谁？",
+      "options": [
+        "志瑞祐",
+        "海空陆",
+        "三屋咲悠",
+        "瑞智士记"
+      ],
+      "answer": 2,
+      "explanation": "《学战都市Asterisk》由三屋咲悠创作，插画为okiura。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0243",
+      "question": "轻小说《落第骑士英雄谭》的作者是谁？",
+      "options": [
+        "三屋咲悠",
+        "ツカサ",
+        "海空陆",
+        "海冬零儿"
+      ],
+      "answer": 2,
+      "explanation": "《落第骑士英雄谭》由海空陆创作，主角是黑铁一辉。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0244",
+      "question": "轻小说《Overlord》的作者是谁？",
+      "options": [
+        "丸山くがね",
+        "カルロ・ゼン",
+        "白石定规",
+        "アネコユサギ"
+      ],
+      "answer": 0,
+      "explanation": "《Overlord》由丸山くがね创作，主角是穿越到游戏世界的飞鼠。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0245",
+      "question": "轻小说《幼女战记》的作者是谁？",
+      "options": [
+        "白米良",
+        "アネコユサギ",
+        "カルロ・ゼン",
+        "丸山くがね"
+      ],
+      "answer": 2,
+      "explanation": "《幼女战记》由カルロ・ゼン创作，主角是转生为少女的精英上班族。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0246",
+      "question": "轻小说《盾之勇者成名录》的作者是谁？",
+      "options": [
+        "白米良（平凡职业）",
+        "丸山くがね",
+        "アネコユサギ",
+        "逢泽大介"
+      ],
+      "answer": 2,
+      "explanation": "《盾之勇者成名录》由アネコユサギ创作，主角是盾之勇者岩谷尚文。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0247",
+      "question": "轻小说《平凡职业造就世界最强》的作者是谁？",
+      "options": [
+        "アネコユサギ",
+        "江口连",
+        "森田季节",
+        "白米良"
+      ],
+      "answer": 3,
+      "explanation": "《平凡职业造就世界最强》由白米良创作，主角是南云始。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0248",
+      "question": "轻小说《想要成为影之实力者》的作者是谁？",
+      "options": [
+        "日向夏",
+        "香月美夜",
+        "白石定规",
+        "逢泽大介"
+      ],
+      "answer": 3,
+      "explanation": "《想要成为影之实力者》由逢泽大介创作，主角是暗影。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0249",
+      "question": "轻小说《魔女之旅》的作者是谁？",
+      "options": [
+        "白石定规",
+        "犬塚惇平",
+        "佐伯さん",
+        "逢泽大介"
+      ],
+      "answer": 0,
+      "explanation": "《魔女之旅》由白石定规创作，主角是旅行魔女伊蕾娜。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0250",
+      "question": "轻小说《书虫的下克上》的作者是谁？",
+      "options": [
+        "日向夏",
+        "香月美夜",
+        "くまなの",
+        "森田季节"
+      ],
+      "answer": 1,
+      "explanation": "《书虫的下克上》由香月美夜创作，主角是转生为体弱少女的梅茵。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0251",
+      "question": "轻小说《药屋少女的呢喃》的插画师是谁？",
+      "options": [
+        "しのとうこ",
+        "かんざきひろ",
+        "はねこと",
+        "三嶋くろね"
+      ],
+      "answer": 0,
+      "explanation": "《药屋少女的呢喃》由日向夏创作，插画由しのとうこ负责。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0252",
+      "question": "轻小说《86-不存在的战区-》的作者是谁？",
+      "options": [
+        "安里アサト",
+        "佐岛勤（魔劣）",
+        "しめさば",
+        "屋久悠树"
+      ],
+      "answer": 0,
+      "explanation": "《86-不存在的战区-》由安里アサト创作，插画为しらび。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0253",
+      "question": "轻小说《魔法科高中的劣等生》的作者是谁？",
+      "options": [
+        "屋久悠树",
+        "安里アサト",
+        "佐岛勤",
+        "纸城境介"
+      ],
+      "answer": 2,
+      "explanation": "《魔法科高中的劣等生》由佐岛勤创作，主角是司波达也。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0254",
+      "question": "轻小说《弱角友崎同学》的作者是谁？",
+      "options": [
+        "三河ごーすと",
+        "しめさば",
+        "屋久悠树",
+        "佐岛勤"
+      ],
+      "answer": 2,
+      "explanation": "《弱角友崎同学》由屋久悠树创作，插画为Fly。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0255",
+      "question": "轻小说《剃须。然后捡到女高中生》的作者是谁？",
+      "options": [
+        "三河ごーすと",
+        "佐伯さん",
+        "裕梦",
+        "しめさば"
+      ],
+      "answer": 3,
+      "explanation": "《剃须。然后捡到女高中生》由しめさば创作，插画为ぶーた。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0256",
+      "question": "轻小说《继母的拖油瓶是我的前女友》的作者是谁？",
+      "options": [
+        "纸城境介",
+        "三河ごーすと",
+        "しめさば",
+        "裕梦"
+      ],
+      "answer": 0,
+      "explanation": "《继母的拖油瓶是我的前女友》由纸城境介创作，插画为たかやKi。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0257",
+      "question": "轻小说《义妹生活》的作者是谁？",
+      "options": [
+        "纸城境介（拖油瓶）",
+        "三河ごーすと",
+        "佐伯さん",
+        "灿灿SUN"
+      ],
+      "answer": 1,
+      "explanation": "《义妹生活》由三河ごーすと创作，插画为Hiten。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0258",
+      "question": "轻小说《关于邻家的天使大人不知不觉把我惯成废人这档子事》的作者是谁？",
+      "options": [
+        "佐伯さん",
+        "裕梦",
+        "雨森たきび",
+        "灿灿SUN"
+      ],
+      "answer": 0,
+      "explanation": "该作由佐伯さん创作，插画为はねこと，是“成为小说家吧”出身的作品。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0259",
+      "question": "轻小说《千岁同学在波子汽水瓶中》的作者是谁？",
+      "options": [
+        "裕梦",
+        "佐伯さん",
+        "屋久悠树",
+        "灿灿SUN"
+      ],
+      "answer": 0,
+      "explanation": "《千岁同学在波子汽水瓶中》由裕梦创作，插画为raemz。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0260",
+      "question": "轻小说《不时轻声地以俄语遮羞的邻座艾莉同学》的作者是谁？",
+      "options": [
+        "裕梦",
+        "佐伯さん",
+        "雨森たきび",
+        "灿灿SUN"
+      ],
+      "answer": 3,
+      "explanation": "该作由灿灿SUN创作，插画为ももこ。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0261",
+      "question": "轻小说《败犬女主太多了！》的作者是谁？",
+      "options": [
+        "雨森たきび",
+        "屋久悠树",
+        "灿灿SUN",
+        "裕梦"
+      ],
+      "answer": 0,
+      "explanation": "《败犬女主太多了！》由雨森たきび创作，插画为いみぎむる。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0262",
+      "question": "轻小说《因为太怕痛就全点防御力了》的作者是谁？",
+      "options": [
+        "江口连",
+        "犬塚惇平",
+        "夕蜜柑",
+        "森田季节"
+      ],
+      "answer": 2,
+      "explanation": "该作由夕蜜柑创作，插画为狐印，属于“成为小说家吧”出身的作品。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0263",
+      "question": "轻小说《异世界食堂》的作者是谁？",
+      "options": [
+        "江口连",
+        "犬塚惇平",
+        "夕蜜柑",
+        "蝉川夏哉"
+      ],
+      "answer": 1,
+      "explanation": "《异世界食堂》由犬塚惇平创作，以异世界顾客光临西餐厅为卖点。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0264",
+      "question": "轻小说《拥有超常技能的异世界流浪美食家》的作者是谁？",
+      "options": [
+        "犬塚惇平",
+        "内藤骑之介",
+        "森田季节",
+        "江口连"
+      ],
+      "answer": 3,
+      "explanation": "该作由江口连创作，主角是获得网络超市技能、以美食冒险的向田。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0265",
+      "question": "轻小说《熊熊勇闯异世界》的作者是谁？",
+      "options": [
+        "森田季节",
+        "くまなの",
+        "内藤骑之介",
+        "马场翁"
+      ],
+      "answer": 1,
+      "explanation": "《熊熊勇闯异世界》由くまなの创作，主角是身穿熊装的美少女优奈。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0266",
+      "question": "轻小说《打了300年的史莱姆，不知不觉就练到了满级》的作者是谁？",
+      "options": [
+        "森田季节",
+        "くまなの",
+        "夕蜜柑",
+        "马场翁"
+      ],
+      "answer": 0,
+      "explanation": "该作由森田季节创作，主角是转生后成为魔女的梓。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0267",
+      "question": "轻小说《我是蜘蛛又怎样？》的作者是谁？",
+      "options": [
+        "内藤骑之介",
+        "くまなの",
+        "森田季节",
+        "马场翁"
+      ],
+      "answer": 3,
+      "explanation": "《我是蜘蛛又怎样？》由马场翁创作，主角转生为迷宫中的蜘蛛。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0268",
+      "question": "轻小说《魔王学院的不适任者》的作者是谁？",
+      "options": [
+        "秋",
+        "二语十",
+        "宇野朴人",
+        "竹町"
+      ],
+      "answer": 0,
+      "explanation": "《魔王学院的不适任者》由秋创作，插画为しずまよしのり。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0269",
+      "question": "轻小说《侦探已经，死了。》的作者是谁？",
+      "options": [
+        "竹町",
+        "秋",
+        "宇野朴人",
+        "二语十"
+      ],
+      "answer": 3,
+      "explanation": "《侦探已经，死了。》由二语十创作，插画为うみぼうず。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0270",
+      "question": "轻小说《间谍教室》的作者是谁？",
+      "options": [
+        "秋",
+        "二语十",
+        "竹町",
+        "宇野朴人"
+      ],
+      "answer": 2,
+      "explanation": "《间谍教室》由竹町创作，插画为トマリ。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0271",
+      "question": "轻小说《七魔剑支配天下》的作者是谁？",
+      "options": [
+        "山形石雄",
+        "竹町",
+        "二语十",
+        "宇野朴人"
+      ],
+      "answer": 3,
+      "explanation": "《七魔剑支配天下》由宇野朴人创作，插画为ミユキルリア。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0272",
+      "question": "轻小说《安达与岛村》的作者是谁？",
+      "options": [
+        "三秋缒",
+        "住野夜",
+        "入间人间",
+        "宫泽伊织"
+      ],
+      "answer": 2,
+      "explanation": "《安达与岛村》由入间人间创作，讲述两名女高中生的日常与恋爱。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0273",
+      "question": "小说《我想吃掉你的胰脏》的作者是谁？",
+      "options": [
+        "三秋缒",
+        "住野夜",
+        "宫泽伊织",
+        "入间人间"
+      ],
+      "answer": 1,
+      "explanation": "《我想吃掉你的胰脏》由住野夜创作，后被改编为动画电影与真人电影。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0274",
+      "question": "小说《三日间的幸福》的作者是谁？",
+      "options": [
+        "入间人间",
+        "三秋缒",
+        "朝浦",
+        "住野夜"
+      ],
+      "answer": 1,
+      "explanation": "《三日间的幸福》由三秋缒创作，讲述出售寿命与时间的青春故事。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0275",
+      "question": "轻小说《里世界郊游》的作者是谁？",
+      "options": [
+        "乔林知",
+        "朝浦",
+        "宫泽伊织",
+        "入间人间"
+      ],
+      "answer": 2,
+      "explanation": "《里世界郊游》由宫泽伊织创作，讲述两名少女在“里世界”的怪谈探索。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0276",
+      "question": "轻小说《便·当》的作者是谁？",
+      "options": [
+        "朝浦",
+        "宫泽伊织",
+        "葵关南",
+        "乔林知"
+      ],
+      "answer": 0,
+      "explanation": "《便·当》由朝浦创作，讲述半价便当争夺战的故事。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0277",
+      "question": "轻小说《学生会的一己之见》的作者是谁？",
+      "options": [
+        "朝浦",
+        "裕时悠示",
+        "乔林知",
+        "葵关南"
+      ],
+      "answer": 3,
+      "explanation": "《学生会的一己之见》由葵关南创作，插画为狗神煌。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0278",
+      "question": "《Summer Pockets》的故事舞台是哪座岛？",
+      "options": [
+        "直岛",
+        "淡路岛",
+        "佐渡岛",
+        "鸟白岛"
+      ],
+      "answer": 3,
+      "explanation": "《Summer Pockets》以濑户内海的虚构岛屿“鸟白岛”为舞台。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0279",
+      "question": "《Summer Pockets》的男主角叫什么？",
+      "options": [
+        "鹰原羽依里",
+        "加藤羽未（Summer Pockets）",
+        "三谷良一",
+        "鸣濑白羽"
+      ],
+      "answer": 0,
+      "explanation": "男主角鹰原羽依里在暑假来到鸟白岛，结识岛上的少女们。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0280",
+      "question": "“绫地宁宁”是哪部作品的女主角？",
+      "options": [
+        "《魔女的夜宴》",
+        "《千恋＊万花》",
+        "《RIDDLE JOKER》",
+        "《星光咖啡馆与死神之蝶》"
+      ],
+      "answer": 0,
+      "explanation": "绫地宁宁是柚子社作品《魔女的夜宴》的女主角之一。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0281",
+      "question": "“三司绫濑”是哪部作品的女主角？",
+      "options": [
+        "《天使☆嚣嚣 RE-BOOT!》",
+        "《RIDDLE JOKER》",
+        "《千恋＊万花》",
+        "《魔女的夜宴》"
+      ],
+      "answer": 1,
+      "explanation": "三司绫濑是柚子社作品《RIDDLE JOKER》的女主角之一。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0282",
+      "question": "“四季夏目”是哪部作品的女主角？",
+      "options": [
+        "《星光咖啡馆与死神之蝶》",
+        "《魔女的夜宴》",
+        "《RIDDLE JOKER》",
+        "《千恋＊万花》"
+      ],
+      "answer": 0,
+      "explanation": "四季夏目是柚子社作品《星光咖啡馆与死神之蝶》的女主角之一。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0283",
+      "question": "《初雪樱》的剧本作者是谁？",
+      "options": [
+        "虚渊玄",
+        "丸户史明",
+        "新岛夕",
+        "麻枝准"
+      ],
+      "answer": 2,
+      "explanation": "《初雪樱》由 SAGA PLANETS 开发，剧本为新岛夕。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0284",
+      "question": "《美好的每一天～不连续存在～》的剧本作者是谁？",
+      "options": [
+        "田中罗密欧",
+        "龙骑士07",
+        "新岛夕（初雪樱剧本）",
+        "すかぢ（SCA-自）"
+      ],
+      "answer": 3,
+      "explanation": "《美好的每一天》由 KeroQ 开发，剧本为すかぢ（SCA-自）。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0285",
+      "question": "《水仙》（narcissu）的剧本作者是谁？",
+      "options": [
+        "片冈とも",
+        "麻枝准",
+        "新岛夕（初雪樱）",
+        "虚渊玄"
+      ],
+      "answer": 0,
+      "explanation": "《水仙》是以绝症病房为题材的短篇视觉小说，剧本为片冈とも。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0286",
+      "question": "《装甲恶鬼村正》的剧本作者是谁？",
+      "options": [
+        "丸户史明",
+        "钢屋ジン",
+        "虚渊玄（沙耶之歌）",
+        "奈良原一铁"
+      ],
+      "answer": 3,
+      "explanation": "《装甲恶鬼村正》由 Nitroplus 制作，剧本为奈良原一铁。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0287",
+      "question": "《鬼哭街》是由哪家公司制作的？",
+      "options": [
+        "戏画",
+        "Nitroplus",
+        "Key",
+        "5pb.（MAGES.）"
+      ],
+      "answer": 1,
+      "explanation": "《鬼哭街》是 Nitroplus 制作的视觉小说，剧本为虚渊玄。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0288",
+      "question": "《魔法使之夜》中，苍崎青子的姐姐是谁？",
+      "options": [
+        "浅上藤乃",
+        "苍崎橙子",
+        "远野秋叶",
+        "久远寺有珠"
+      ],
+      "answer": 1,
+      "explanation": "苍崎青子的姐姐是苍崎橙子，两人同出苍崎家。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0289",
+      "question": "《魔法使之夜》的男主角是谁？",
+      "options": [
+        "黑桐干也",
+        "静希草十郎",
+        "远野志贵（月姬）",
+        "卫宫士郎"
+      ],
+      "answer": 1,
+      "explanation": "《魔法使之夜》从三咲町搬来的少年静希草十郎视角展开。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0290",
+      "question": "《Muv-Luv》系列的男主角是谁？",
+      "options": [
+        "鉴纯夏",
+        "香月夕呼",
+        "白银武",
+        "御剑冥夜"
+      ],
+      "answer": 2,
+      "explanation": "《Muv-Luv》系列的男主角是白银武，从日常校园穿越到战争世界。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0291",
+      "question": "《Muv-Luv》系列中，人类对抗的外星生物被称为？",
+      "options": [
+        "BETA",
+        "天顶星人",
+        "使徒",
+        "虫族"
+      ],
+      "answer": 0,
+      "explanation": "《Muv-Luv Alternative》中，人类与外星生物 BETA 进行存亡之战。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0292",
+      "question": "《你所期望的永远》中，因车祸长期昏迷的女主角是谁？",
+      "options": [
+        "冬马和纱",
+        "凉宫遥",
+        "小木曾雪菜",
+        "古河渚"
+      ],
+      "answer": 1,
+      "explanation": "凉宫遥在故事中因车祸陷入长期昏迷，改变了鸣海孝之等人的人生。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0293",
+      "question": "《传颂之物》的男主角是谁？",
+      "options": [
+        "右近",
+        "哈克奥罗",
+        "奥修特尔",
+        "哈克"
+      ],
+      "answer": 1,
+      "explanation": "《传颂之物》的男主角是戴面具、失去记忆的哈克奥罗。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0294",
+      "question": "《初音岛》（D.C.～Da Capo～）由哪家公司开发？",
+      "options": [
+        "Circus",
+        "sprite",
+        "Navel",
+        "minori"
+      ],
+      "answer": 0,
+      "explanation": "《初音岛》系列由 Circus 开发，是知名的美少女游戏系列。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0295",
+      "question": "《SHUFFLE!》由哪家公司开发？",
+      "options": [
+        "Circus",
+        "Frontwing",
+        "minori",
+        "Navel"
+      ],
+      "answer": 3,
+      "explanation": "《SHUFFLE!》由 Navel 开发，以西隅和神族公主的校园恋爱故事闻名。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0296",
+      "question": "《ef - a fairy tale of the two.》由哪家公司制作？",
+      "options": [
+        "Frontwing",
+        "Navel",
+        "minori",
+        "sprite"
+      ],
+      "answer": 2,
+      "explanation": "《ef》系列由 minori 制作，以精致的分镜和新海诚参与的片头动画闻名。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0297",
+      "question": "《苍之彼方的四重奏》由哪家公司制作？",
+      "options": [
+        "minori",
+        "sprite",
+        "戏画",
+        "Frontwing"
+      ],
+      "answer": 1,
+      "explanation": "《苍之彼方的四重奏》由 sprite 制作，围绕虚构运动“Flying Circus”展开。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0298",
+      "question": "《灰色的果实》由哪家公司制作？",
+      "options": [
+        "戏画",
+        "minori",
+        "sprite（苍彼）",
+        "Frontwing"
+      ],
+      "answer": 3,
+      "explanation": "《灰色的果实》由 Frontwing 制作，是“灰色系列”的第一作。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0299",
+      "question": "《Baldr Sky》由哪家公司制作？",
+      "options": [
+        "Nitroplus",
+        "Frontwing",
+        "5pb.",
+        "戏画（GIGA）"
+      ],
+      "answer": 3,
+      "explanation": "《Baldr Sky》系列由戏画（GIGA）开发，融合机甲动作与文字冒险。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0300",
+      "question": "《兰斯》系列由哪家公司制作？",
+      "options": [
+        "Eushully（战女神）",
+        "Alicesoft",
+        "戏画",
+        "Leaf"
+      ],
+      "answer": 1,
+      "explanation": "《兰斯》系列由 Alicesoft 制作，是长期连载的奇幻成人游戏系列。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0301",
+      "question": "《战女神》系列由哪家公司制作？",
+      "options": [
+        "Eushully",
+        "Nitroplus",
+        "Leaf",
+        "Alicesoft"
+      ],
+      "answer": 0,
+      "explanation": "《战女神》系列由 Eushully 制作，以奇幻世界观与战姬故事著称。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0302",
+      "question": "《薄樱鬼》是哪家公司的乙女游戏？",
+      "options": [
+        "Otomate",
+        "科乐美（心跳回忆）",
+        "光荣特库摩",
+        "Rejet"
+      ],
+      "answer": 0,
+      "explanation": "《薄樱鬼》由 Idea Factory 旗下的 Otomate 推出，以新选组为题材。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0303",
+      "question": "《安琪莉可》由哪家公司推出？",
+      "options": [
+        "科乐美",
+        "光荣（KOEI）",
+        "Otomate",
+        "Broccoli"
+      ],
+      "answer": 1,
+      "explanation": "《安琪莉可》由光荣（KOEI）于 1994 年推出，被视为乙女游戏的开山之作。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0304",
+      "question": "《心跳回忆》由哪家公司推出？",
+      "options": [
+        "科乐美",
+        "南梦宫",
+        "光荣",
+        "世嘉"
+      ],
+      "answer": 0,
+      "explanation": "《心跳回忆》（Tokimeki Memorial）由科乐美于 1994 年推出，是恋爱模拟游戏的经典。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0305",
+      "question": "《同级生》由哪家公司发行？",
+      "options": [
+        "Alicesoft",
+        "戏画",
+        "elf",
+        "Leaf"
+      ],
+      "answer": 2,
+      "explanation": "《同级生》由 elf 于 1992 年发行，被视为恋爱模拟与美少女游戏的重要先驱。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0306",
+      "question": "Galgame 引擎“SiglusEngine”主要归属于哪家公司？",
+      "options": [
+        "Nitroplus（沙耶之歌、鬼哭街等）",
+        "Visual Arts（Key 母公司）",
+        "5pb.",
+        "戏画"
+      ],
+      "answer": 1,
+      "explanation": "SiglusEngine 是 Visual Arts 旗下 Key 等品牌作品常用的游戏引擎。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0307",
+      "question": "《寒蝉鸣泣之时》的剧本作者是谁？",
+      "options": [
+        "虚渊玄",
+        "龙骑士07",
+        "麻枝准",
+        "奈须蘑菇（型月）"
+      ],
+      "answer": 1,
+      "explanation": "《寒蝉鸣泣之时》由同人社团 07th Expansion 的龙骑士07创作。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0308",
+      "question": "《海猫鸣泣之时》的故事主要发生在哪座岛？",
+      "options": [
+        "直岛",
+        "鸟白岛",
+        "初音岛",
+        "六轩岛"
+      ],
+      "answer": 3,
+      "explanation": "《海猫鸣泣之时》的舞台是伊豆群岛附近的虚构岛屿“六轩岛”。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0309",
+      "question": "《月姬》中，远野志贵的妹妹是谁？",
+      "options": [
+        "远野秋叶",
+        "琥珀",
+        "爱尔奎特",
+        "翡翠"
+      ],
+      "answer": 0,
+      "explanation": "远野秋叶是远野志贵的妹妹，也是远野家的继承人。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0310",
+      "question": "《Fate/stay night》中，间桐樱的哥哥是谁？",
+      "options": [
+        "卫宫士郎",
+        "间桐慎二",
+        "言峰绮礼",
+        "远坂凛"
+      ],
+      "answer": 1,
+      "explanation": "间桐樱被过继到间桐家后，成为间桐慎二名义上的妹妹。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0311",
+      "question": "《Ever17》的剧本作者是谁？",
+      "options": [
+        "麻枝准",
+        "丸户史明",
+        "龙骑士07",
+        "打越钢太郎"
+      ],
+      "answer": 3,
+      "explanation": "《Ever17》由 KID 开发，剧本为打越钢太郎，以叙述性诡计闻名。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0312",
+      "question": "《秋之回忆》（Memories Off）系列最初由哪家公司开发？",
+      "options": [
+        "5pb.",
+        "戏画",
+        "Leaf",
+        "KID"
+      ],
+      "answer": 3,
+      "explanation": "《秋之回忆》系列最初由 KID 开发，第一作于 1999 年发售。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0313",
+      "question": "《阳炎Project》（カゲロウプロジェクト）的创作者是谁？",
+      "options": [
+        "カンザキイオリ",
+        "じん（自然の敵P）",
+        "バルーン（シャルル）",
+        "みきとP"
+      ],
+      "answer": 1,
+      "explanation": "《阳炎Project》是由じん（自然の敵P）创作的乐曲与小说企划。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0314",
+      "question": "《恶之娘》《恶之召使》系列的作者是谁？",
+      "options": [
+        "じん",
+        "ゆこぴ（強風オールバック）",
+        "mothy（悪ノP）",
+        "黒うさP"
+      ],
+      "answer": 2,
+      "explanation": "《恶之系列》由 mothy（悪ノP）创作，围绕露西菲尼亚王国的双子展开。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0315",
+      "question": "VOCALOID 名曲《六兆年与一夜物语》的作者是谁？",
+      "options": [
+        "じん",
+        "kemu",
+        "みきとP",
+        "164"
+      ],
+      "answer": 1,
+      "explanation": "《六兆年与一夜物语》由 kemu 创作，由 IA 演唱。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0316",
+      "question": "VOCALOID 名曲《心做し》的作者是谁？",
+      "options": [
+        "バルーン",
+        "kemu",
+        "ナユタン星人",
+        "蝶々P"
+      ],
+      "answer": 3,
+      "explanation": "《心做し》由蝶々P创作，原唱为 GUMI。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0317",
+      "question": "《命に嫌われている。》的作者是谁？",
+      "options": [
+        "ピノキオピー",
+        "ぬゆり",
+        "バルーン（シャルル）",
+        "カンザキイオリ"
+      ],
+      "answer": 3,
+      "explanation": "《命に嫌われている。》由カンザキイオリ创作，原唱为初音未来。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0318",
+      "question": "VOCALOID 名曲《シャルル》的作者是谁？",
+      "options": [
+        "カンザキイオリ",
+        "ぬゆり",
+        "バルーン",
+        "蝶々P"
+      ],
+      "answer": 2,
+      "explanation": "《シャルル》由バルーン创作，由 v flower 演唱。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0319",
+      "question": "VOCALOID 名曲《ロキ》的作者是谁？",
+      "options": [
+        "Kanaria",
+        "ピノキオピー",
+        "バルーン",
+        "みきとP"
+      ],
+      "answer": 3,
+      "explanation": "《ロキ》由みきとP创作，由镜音铃演唱。",
+      "difficulty": 3,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0320",
+      "question": "VOCALOID 名曲《神っぽいな》的作者是谁？",
+      "options": [
+        "ピノキオピー",
+        "バルーン",
+        "カンザキイオリ",
+        "Kanaria"
+      ],
+      "answer": 0,
+      "explanation": "《神っぽいな》由ピノキオピー创作，由初音未来演唱。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0321",
+      "question": "VOCALOID 名曲《KING》的作者是谁？",
+      "options": [
+        "Kanaria",
+        "ピノキオピー（神っぽいな）",
+        "ゆこぴ",
+        "バルーン"
+      ],
+      "answer": 0,
+      "explanation": "《KING》由 Kanaria 创作，由 GUMI 演唱。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0322",
+      "question": "《強風オールバック》的演唱虚拟歌手是谁？",
+      "options": [
+        "重音テト",
+        "GUMI",
+        "初音未来",
+        "歌愛ユキ"
+      ],
+      "answer": 3,
+      "explanation": "《強風オールバック》由ゆこぴ创作，由歌愛ユキ演唱。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0323",
+      "question": "《メズマライザー》由初音未来与哪位虚拟歌手合唱？",
+      "options": [
+        "歌愛ユキ",
+        "巡音流歌",
+        "GUMI",
+        "重音テト"
+      ],
+      "answer": 3,
+      "explanation": "《メズマライザー》由サツキ创作，是初音未来与重音テト的合唱曲。",
+      "difficulty": 3,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0324",
+      "question": "重音テト的官方 AI 声库使用哪个引擎？",
+      "options": [
+        "CeVIO AI",
+        "VOCALOID6（雅马哈）",
+        "UTAU",
+        "Synthesizer V"
+      ],
+      "answer": 3,
+      "explanation": "重音テト最初是 UTAU 恶搞声库，2023 年推出了 Synthesizer V AI 官方声库。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0325",
+      "question": "VOCALOID 名曲《炉心融解》的作曲者是谁？",
+      "options": [
+        "livetune",
+        "cosMo@暴走P（初音未来的消失）",
+        "iroha(sasaki)",
+        "ryo"
+      ],
+      "answer": 2,
+      "explanation": "《炉心融解》由 iroha(sasaki) 作曲，由镜音铃演唱。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0326",
+      "question": "虚拟歌手 GUMI 的声源提供者是谁？",
+      "options": [
+        "中岛爱",
+        "Lia",
+        "藤田咲",
+        "浅川悠"
+      ],
+      "answer": 0,
+      "explanation": "GUMI（Megpoid）由 Internet 推出，声源为声优中岛爱。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0327",
+      "question": "虚拟歌手 IA 的声源提供者是谁？",
+      "options": [
+        "中岛爱",
+        "藤田咲",
+        "Lia",
+        "花谱"
+      ],
+      "answer": 2,
+      "explanation": "IA 由 1st PLACE 推出，声源为歌手 Lia。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0328",
+      "question": "虚拟歌手“可不（KAFU）”的声源来自哪位歌手？",
+      "options": [
+        "花谱",
+        "春猿火",
+        "理芽",
+        "ヰ世界情緒"
+      ],
+      "answer": 0,
+      "explanation": "“音乐的同位体”系列中，可不的声源来自 KAMITSUBAKI STUDIO 的花谱。",
+      "difficulty": 4,
+      "tags": [
+        "虚拟歌手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0329",
+      "question": "推出“音乐的同位体”系列（可不等）的工作室是？",
+      "options": [
+        "AH-Software",
+        "KAMITSUBAKI STUDIO（神椿）",
+        "1st PLACE",
+        "Crypton Future Media（初音未来）"
+      ],
+      "answer": 1,
+      "explanation": "“音乐的同位体”是 KAMITSUBAKI STUDIO（神椿）以旗下歌手声源推出的虚拟歌手企划。",
+      "difficulty": 4,
+      "tags": [
+        "虚拟歌手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0330",
+      "question": "ilem 创作、洛天依与言和合唱的名曲是？",
+      "options": [
+        "九九八十一",
+        "权御天下",
+        "达拉崩吧",
+        "普通DISCO"
+      ],
+      "answer": 2,
+      "explanation": "《达拉崩吧》由 ilem 创作，洛天依与言和合唱，讲述勇者救公主的故事。",
+      "difficulty": 3,
+      "tags": [
+        "虚拟歌手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0331",
+      "question": "《九九八十一》的演唱虚拟歌手是谁？",
+      "options": [
+        "言和",
+        "洛天依",
+        "乐正绫",
+        "星尘"
+      ],
+      "answer": 2,
+      "explanation": "《九九八十一》是乐正绫的代表曲之一，曾在 B 站拜年祭登场。",
+      "difficulty": 4,
+      "tags": [
+        "虚拟歌手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0332",
+      "question": "虚拟歌手乐正绫的声源提供者是谁？",
+      "options": [
+        "王文仪",
+        "刘婧荦（言和）",
+        "祈Inory",
+        "山新"
+      ],
+      "answer": 2,
+      "explanation": "乐正绫是 Vsinger 旗下虚拟歌手，声源为歌手祈Inory。",
+      "difficulty": 4,
+      "tags": [
+        "虚拟歌手"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0333",
+      "question": "《东方红魔乡》于哪一年发售？",
+      "options": [
+        "2000 年",
+        "2002 年",
+        "2004 年",
+        "2006 年"
+      ],
+      "answer": 1,
+      "explanation": "《东方红魔乡》于 2002 年发售，是东方 Project 在 Windows 平台的第一作。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0334",
+      "question": "东方 Project 中，八云蓝的式神、猫妖形态的是谁？",
+      "options": [
+        "橙",
+        "露米娅",
+        "大妖精",
+        "爱丽丝"
+      ],
+      "answer": 0,
+      "explanation": "橙是八云蓝的式神，外表是猫妖少女。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0335",
+      "question": "东方 Project 中，爱丽丝·玛格特罗依德的能力是什么？",
+      "options": [
+        "操纵人偶",
+        "操纵时间",
+        "操纵火焰",
+        "操纵黑暗"
+      ],
+      "answer": 0,
+      "explanation": "爱丽丝是魔法使，擅长操纵人偶，常用人偶作为弹幕与使魔。",
+      "difficulty": 3,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0336",
+      "question": "东方 Project 中，被称为“花之妖怪”的是谁？",
+      "options": [
+        "风见幽香",
+        "键山雏（厄神）",
+        "梅蒂欣",
+        "秋静叶"
+      ],
+      "answer": 0,
+      "explanation": "风见幽香是花之妖怪，住在太阳花田，拥有操纵花的能力。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0337",
+      "question": "东方 Project 中，永远亭里被称为“月之头脑”的是谁？",
+      "options": [
+        "八意永琳",
+        "因幡天为",
+        "蓬莱山辉夜",
+        "铃仙"
+      ],
+      "answer": 0,
+      "explanation": "八意永琳是月之贤者，被称为“月之头脑”，在永远亭担任医师。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0338",
+      "question": "东方 Project 中，伊吹萃香的种族是什么？",
+      "options": [
+        "狐妖",
+        "河童",
+        "鬼",
+        "天狗"
+      ],
+      "answer": 2,
+      "explanation": "伊吹萃香是鬼族，拥有操纵密与疏程度的能力，常拿着伊吹瓢。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0339",
+      "question": "东方 Project 中，河城荷取的种族是什么？",
+      "options": [
+        "天狗",
+        "河童",
+        "月兔",
+        "鬼"
+      ],
+      "answer": 1,
+      "explanation": "河城荷取是河童，擅长机械与发明，住在妖怪之山的水边。",
+      "difficulty": 3,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0340",
+      "question": "东方 Project 中，上白泽慧音的能力与什么有关？",
+      "options": [
+        "风",
+        "历史",
+        "时间",
+        "读心"
+      ],
+      "answer": 1,
+      "explanation": "上白泽慧音是半兽的白泽，拥有吞噬与创造历史的能力。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0341",
+      "question": "hololive 0 期生、以“虚拟偶像”自称的是谁？",
+      "options": [
+        "萝卜子",
+        "时乃空",
+        "星街彗星",
+        "樱巫女"
+      ],
+      "answer": 1,
+      "explanation": "时乃空是 hololive 的 0 期生，以虚拟偶像身份开展歌唱与直播活动。",
+      "difficulty": 3,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0342",
+      "question": "hololive 所属、自称“精英巫女”、粉丝被称为 35P 的是谁？",
+      "options": [
+        "白上吹雪",
+        "宝钟玛琳",
+        "樱巫女",
+        "夏色祭"
+      ],
+      "answer": 2,
+      "explanation": "樱巫女（さくらみこ）自称精英巫女，粉丝昵称为 35P。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0343",
+      "question": "hololive 所属、以“船长”形象活跃的是谁？",
+      "options": [
+        "角卷绵芽",
+        "宝钟玛琳",
+        "大空昴",
+        "白银诺艾尔"
+      ],
+      "answer": 1,
+      "explanation": "宝钟玛琳是 hololive 三期生，以海贼船长形象著称。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0344",
+      "question": "hololive 所属、以羊形象和“めぇ”叫声著称的是谁？",
+      "options": [
+        "狮白牡丹",
+        "桃铃音音",
+        "宝钟玛琳",
+        "角卷绵芽"
+      ],
+      "answer": 3,
+      "explanation": "角卷绵芽是 hololive 四期生，以绵羊形象和“めぇ”的叫声闻名。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0345",
+      "question": "hololive English“-Myth-”中，以凤凰形象活跃的是谁？",
+      "options": [
+        "小鸟游琪亚拉",
+        "一伊那尔栖",
+        "森美声",
+        "噶呜·古拉（鲨鱼）"
+      ],
+      "answer": 0,
+      "explanation": "小鸟游琪亚拉（Takanashi Kiara）是 hololive English -Myth- 的凤凰形象成员。",
+      "difficulty": 3,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0346",
+      "question": "hololive English“-Myth-”中，以祭司和章鱼形象活跃的是谁？",
+      "options": [
+        "森美声",
+        "噶呜·古拉",
+        "一伊那尔栖",
+        "小鸟游琪亚拉"
+      ],
+      "answer": 2,
+      "explanation": "一伊那尔栖（Ninomae Ina'nis）是 hololive English -Myth- 的成员，设定为古神祭司。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0347",
+      "question": "VirtuaReal 是彩虹社与哪家中国平台合作推出的企划？",
+      "options": [
+        "抖音短视频",
+        "哔哩哔哩",
+        "小红书",
+        "快手"
+      ],
+      "answer": 1,
+      "explanation": "VirtuaReal 是彩虹社（にじさんじ）与哔哩哔哩合作推出的虚拟主播企划。",
+      "difficulty": 3,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0348",
+      "question": "萌属性“元气”通常指角色怎样？",
+      "options": [
+        "沉默寡言、面无表情",
+        "体弱多病、弱不禁风",
+        "活泼开朗、精力充沛",
+        "阴郁悲观、消极厌世"
+      ],
+      "answer": 2,
+      "explanation": "“元气”指活泼开朗、充满朝气与精力的属性。",
+      "difficulty": 1,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0349",
+      "question": "二次元用语“幼驯染”指的是什么？",
+      "options": [
+        "青梅竹马",
+        "天降少女",
+        "学姐",
+        "女仆"
+      ],
+      "answer": 0,
+      "explanation": "“幼驯染”是日语“おさななじみ”的音译，指从小一起长大的青梅竹马。",
+      "difficulty": 1,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0350",
+      "question": "二次元用语“天降系”通常指哪类角色？",
+      "options": [
+        "主角的亲生妹妹",
+        "学校里的普通朋友",
+        "故事中途突然出现并进入主角生活的角色",
+        "从小与主角一起长大的角色（青梅幼驯染）"
+      ],
+      "answer": 2,
+      "explanation": "“天降系”指故事中途从主角日常生活之外突然出现的角色，常与“幼驯染”相对。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0351",
+      "question": "Comiket 一般每年举办几次？",
+      "options": [
+        "3 次",
+        "1 次",
+        "2 次",
+        "4 次"
+      ],
+      "answer": 2,
+      "explanation": "Comic Market 通常每年在夏季和冬季各举办一次，简称 Comiket。",
+      "difficulty": 2,
+      "tags": [
+        "同人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0352",
+      "question": "二次元所说的“二设”指的是什么？",
+      "options": [
+        "角色最初的初始设定（一设）",
+        "官方发行的设定集",
+        "动画第二季的设定",
+        "粉丝二次创作中的设定"
+      ],
+      "answer": 3,
+      "explanation": "“二设”指同人二次创作中产生的设定，相对官方“一设”而言。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0353",
+      "question": "轻小说《记录的地平线》的作者是谁？",
+      "options": [
+        "龙之湖太郎",
+        "橙乃ままれ",
+        "山形石雄",
+        "瑞智士记"
+      ],
+      "answer": 1,
+      "explanation": "《记录的地平线》由橙乃ままれ创作，讲述玩家被困在游戏世界后的故事。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0354",
+      "question": "轻小说《问题儿童都来自异世界？》的作者是谁？",
+      "options": [
+        "龙之湖太郎",
+        "ツカサ",
+        "橙乃ままれ",
+        "瑞智士记"
+      ],
+      "answer": 0,
+      "explanation": "《问题儿童都来自异世界？》由龙之湖太郎创作，插画为天之有。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0355",
+      "question": "轻小说《星刻的龙骑士》的作者是谁？",
+      "options": [
+        "柊星巧",
+        "瑞智士记",
+        "ツカサ",
+        "鹰山诚一"
+      ],
+      "answer": 1,
+      "explanation": "《星刻的龙骑士》由瑞智士记创作，插画为〆鲭コハダ。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0356",
+      "question": "轻小说《铳皇无尽的法夫纳》的作者是谁？",
+      "options": [
+        "瑞智士记",
+        "弓弦逸鹤",
+        "淡群赤光",
+        "ツカサ"
+      ],
+      "answer": 3,
+      "explanation": "《铳皇无尽的法夫纳》由ツカサ创作，插画为枭。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0357",
+      "question": "轻小说《百炼霸王与圣约女武神》的作者是谁？",
+      "options": [
+        "山形石雄",
+        "柳实冬贵",
+        "鹰山诚一",
+        "柊星巧"
+      ],
+      "answer": 2,
+      "explanation": "《百炼霸王与圣约女武神》由鹰山诚一创作，插画为ゆきさん。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0358",
+      "question": "轻小说《绝对双刃》的作者是谁？",
+      "options": [
+        "淡群赤光",
+        "柊星巧",
+        "瑞智士记",
+        "弓弦逸鹤"
+      ],
+      "answer": 1,
+      "explanation": "《绝对双刃》由柊星巧创作，插画为浅叶ゆう。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0359",
+      "question": "轻小说《圣剑使的禁咒咏唱》的作者是谁？",
+      "options": [
+        "淡群赤光",
+        "柊星巧",
+        "柳实冬贵",
+        "鹰山诚一"
+      ],
+      "answer": 0,
+      "explanation": "《圣剑使的禁咒咏唱》由淡群赤光创作，插画为refeia。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0360",
+      "question": "轻小说《IS〈无限斯特拉托斯〉》的作者是谁？",
+      "options": [
+        "有川浩",
+        "赤松中学",
+        "山形石雄",
+        "弓弦逸鹤"
+      ],
+      "answer": 3,
+      "explanation": "《IS〈无限斯特拉托斯〉》由弓弦逸鹤创作，插画为okiura。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0361",
+      "question": "轻小说《六花的勇者》的作者是谁？",
+      "options": [
+        "菊地秀行",
+        "弓弦逸鹤",
+        "有川浩",
+        "山形石雄"
+      ],
+      "answer": 3,
+      "explanation": "《六花的勇者》由山形石雄创作，讲述六名自称勇者的人互相猜疑的冒险。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0362",
+      "question": "轻小说《图书馆战争》的作者是谁？",
+      "options": [
+        "赤松中学",
+        "有川浩",
+        "菊地秀行",
+        "山形石雄"
+      ],
+      "answer": 1,
+      "explanation": "《图书馆战争》由有川浩创作，描绘以图书队与审查对抗的近未来。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0363",
+      "question": "轻小说《吸血鬼猎人D》的作者是谁？",
+      "options": [
+        "朝野始",
+        "菊地秀行",
+        "有川浩",
+        "赤松中学"
+      ],
+      "answer": 1,
+      "explanation": "《吸血鬼猎人D》由菊地秀行创作，是天野喜孝插画闻名的传奇科幻作品。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0364",
+      "question": "轻小说《绯弹的亚里亚》的作者是谁？",
+      "options": [
+        "赤松中学",
+        "和原聪司",
+        "朝野始",
+        "裕时悠示"
+      ],
+      "answer": 0,
+      "explanation": "《绯弹的亚里亚》由赤松中学创作，插画为こぶいち。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0365",
+      "question": "轻小说《迷茫管家与懦弱的我》的作者是谁？",
+      "options": [
+        "朝野始",
+        "庵田定夏",
+        "赤松中学",
+        "裕时悠示"
+      ],
+      "answer": 0,
+      "explanation": "《迷茫管家与懦弱的我》由朝野始创作，插画为菊池政治。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0366",
+      "question": "轻小说《我女友与青梅竹马的惨烈修罗场》的作者是谁？",
+      "options": [
+        "裕时悠示",
+        "庵田定夏",
+        "五十岚雄策",
+        "朝野始"
+      ],
+      "answer": 0,
+      "explanation": "该作由裕时悠示创作，插画为Ruroo，属于MF文库J。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0367",
+      "question": "轻小说《恋爱随意链接》的作者是谁？",
+      "options": [
+        "庵田定夏",
+        "和原聪司",
+        "五十岚雄策",
+        "裕时悠示"
+      ],
+      "answer": 0,
+      "explanation": "《恋爱随意链接》由庵田定夏创作，插画为白身鱼。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0368",
+      "question": "轻小说《乃木坂春香的秘密》的作者是谁？",
+      "options": [
+        "和原聪司",
+        "庵田定夏",
+        "赤松中学（绯弹）",
+        "五十岚雄策"
+      ],
+      "answer": 3,
+      "explanation": "《乃木坂春香的秘密》由五十岚雄策创作，插画为しゃあ。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0369",
+      "question": "轻小说《打工吧！魔王大人》的作者是谁？",
+      "options": [
+        "和原聪司",
+        "新木伸",
+        "镜贵也",
+        "五十岚雄策"
+      ],
+      "answer": 0,
+      "explanation": "《打工吧！魔王大人》由和原聪司创作，插画为029。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0370",
+      "question": "轻小说《传说中勇者的传说》的作者是谁？",
+      "options": [
+        "米泽穗信",
+        "镜贵也",
+        "新木伸",
+        "和原聪司"
+      ],
+      "answer": 1,
+      "explanation": "《传说中勇者的传说》由镜贵也创作，插画为とよた琐织。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0371",
+      "question": "轻小说《GJ部》的作者是谁？",
+      "options": [
+        "松野秋鸣",
+        "镜贵也",
+        "新木伸",
+        "米泽穗信"
+      ],
+      "answer": 2,
+      "explanation": "《GJ部》由新木伸创作，插画为あるや，讲述社团的轻松日常。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0372",
+      "question": "小说《冰菓》的原作作者是谁？",
+      "options": [
+        "松野秋鸣",
+        "新木伸",
+        "米泽穗信",
+        "日日日"
+      ],
+      "answer": 2,
+      "explanation": "《冰菓》属于米泽穗信的“古典部系列”小说，后被京都动画改编。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0373",
+      "question": "《Baccano!》（永生之酒）的故事主要发生在哪个国家？",
+      "options": [
+        "英国",
+        "日本",
+        "美国",
+        "法国"
+      ],
+      "answer": 2,
+      "explanation": "《Baccano!》以 1930 年代禁酒令时期的美国为舞台，围绕不死之酒展开。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0374",
+      "question": "《Fate/Zero》与《Fate/stay night》是什么关系？",
+      "options": [
+        "续作游戏",
+        "前传小说",
+        "外传漫画",
+        "同人恶搞"
+      ],
+      "answer": 1,
+      "explanation": "《Fate/Zero》是虚渊玄执笔的前传小说，讲述第四次圣杯战争。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0375",
+      "question": "轻小说《狼与香辛料》的插画师是谁？",
+      "options": [
+        "文仓十",
+        "灰村清孝",
+        "四季童子",
+        "いとうのいぢ"
+      ],
+      "answer": 0,
+      "explanation": "《狼与香辛料》由支仓冻砂创作，插画由文仓十负责。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0376",
+      "question": "电击文库创刊于哪一年？",
+      "options": [
+        "1993 年",
+        "1998 年",
+        "1988 年",
+        "2003 年"
+      ],
+      "answer": 0,
+      "explanation": "电击文库由角川集团于 1993 年创刊，是日本最具代表性的轻小说文库之一。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0377",
+      "question": "电击文库由哪家出版社发行？",
+      "options": [
+        "KADOKAWA（角川）",
+        "集英社",
+        "讲谈社",
+        "小学馆（Gagaga 文库）"
+      ],
+      "answer": 0,
+      "explanation": "电击文库是 KADOKAWA（角川集团）旗下的轻小说品牌。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0378",
+      "question": "《凉宫春日的忧郁》属于哪个轻小说文库？",
+      "options": [
+        "MF文库J",
+        "角川Sneaker文库",
+        "电击文库",
+        "富士见Fantasia文库"
+      ],
+      "answer": 1,
+      "explanation": "《凉宫春日的忧郁》由谷川流创作，属于角川Sneaker文库。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0379",
+      "question": "《文学少女》属于哪个轻小说文库？",
+      "options": [
+        "GA文库",
+        "角川Sneaker文库",
+        "Fami通文库",
+        "电击文库"
+      ],
+      "answer": 2,
+      "explanation": "《文学少女》由野村美月创作，属于 Enterbrain 的 Fami通文库。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0380",
+      "question": "GA文库由哪家出版社推出？",
+      "options": [
+        "小学馆",
+        "SB Creative",
+        "集英社",
+        "Hobby Japan"
+      ],
+      "answer": 1,
+      "explanation": "GA文库是 SB Creative（原 SoftBank Creative）旗下的轻小说文库。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0381",
+      "question": "网络小说网站“成为小说家吧”创立于哪一年？",
+      "options": [
+        "2008 年",
+        "2000 年",
+        "2012 年",
+        "2004 年"
+      ],
+      "answer": 3,
+      "explanation": "“成为小说家吧”（小説家になろう）于 2004 年上线，是众多网文轻小说的发源地。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0382",
+      "question": "HJ文库由哪家出版社推出？",
+      "options": [
+        "小学馆",
+        "KADOKAWA（角川）",
+        "Hobby Japan",
+        "集英社"
+      ],
+      "answer": 2,
+      "explanation": "HJ文库是 Hobby Japan 旗下的轻小说品牌。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0383",
+      "question": "《灰色的果实》的主要舞台是哪所学校？",
+      "options": [
+        "白陵高中",
+        "光坂高校",
+        "音乃木坂学院",
+        "美滨学园"
+      ],
+      "answer": 3,
+      "explanation": "《灰色的果实》的舞台是只有少数学生的私立美滨学园。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0384",
+      "question": "《白色相簿》（初代）中，男主角的女友、偶像歌手是谁？",
+      "options": [
+        "绪方理奈",
+        "冬马和纱",
+        "小木曾雪菜",
+        "森川由绮"
+      ],
+      "answer": 3,
+      "explanation": "森川由绮是《白色相簿》初代中男主角藤井冬弥的女友，也是一名偶像歌手。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0385",
+      "question": "《白色相簿》（初代）由哪家公司发行？",
+      "options": [
+        "Circus",
+        "戏画",
+        "Leaf",
+        "minori"
+      ],
+      "answer": 2,
+      "explanation": "《白色相簿》初代由 Leaf 于 1998 年发行，是恋爱模拟游戏的名作。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0386",
+      "question": "《白色相簿2》中，与男主角同在轻音部、后来成为人气偶像的是谁？",
+      "options": [
+        "柳原朋",
+        "冬马和纱（WA2）",
+        "水泽依绪",
+        "小木曾雪菜"
+      ],
+      "answer": 3,
+      "explanation": "小木曾雪菜与北原春希同在轻音部，后来以歌手身份走红。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0387",
+      "question": "《ISLAND》的故事舞台是哪座岛？",
+      "options": [
+        "初音岛",
+        "六轩岛",
+        "鸟白岛",
+        "浦岛"
+      ],
+      "answer": 3,
+      "explanation": "《ISLAND》以一座名为“浦岛”的孤岛为舞台，讲述与外界隔绝的小岛故事。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0388",
+      "question": "《秋之回忆》（Memories Off）第一作发售于哪一年？",
+      "options": [
+        "2005 年",
+        "1996 年",
+        "1999 年",
+        "2002 年"
+      ],
+      "answer": 2,
+      "explanation": "《秋之回忆》第一作由 KID 于 1999 年发售，是经典的恋爱冒险游戏。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0389",
+      "question": "《Ever17》的主要舞台是海底的什么设施？",
+      "options": [
+        "海洋主题乐园 LeMU",
+        "海底军事基地（全封闭）",
+        "海底考古研究所",
+        "海底城市"
+      ],
+      "answer": 0,
+      "explanation": "《Ever17》讲述七名男女被困在海底主题乐园 LeMU 中的逃生故事。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0390",
+      "question": "《Muv-Luv》系列男主角白银武就读的学校是？",
+      "options": [
+        "光坂高校",
+        "音乃木坂学院",
+        "美滨学园",
+        "白陵高中"
+      ],
+      "answer": 3,
+      "explanation": "在《Muv-Luv Extra》中，白银武就读于私立白陵高中。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0391",
+      "question": "下列哪一部不是《Fate/stay night》的三条路线之一？",
+      "options": [
+        "空之境界",
+        "Fate",
+        "Unlimited Blade Works",
+        "Heaven's Feel"
+      ],
+      "answer": 0,
+      "explanation": "《Fate/stay night》的三条路线为 Fate、Unlimited Blade Works、Heaven's Feel；《空之境界》是另一部作品。",
+      "difficulty": 2,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0392",
+      "question": "《Fate/stay night》中，Assassin 的真名是谁？",
+      "options": [
+        "美狄亚",
+        "赫拉克勒斯（Berserker）",
+        "库·丘林",
+        "佐佐木小次郎"
+      ],
+      "answer": 3,
+      "explanation": "第五次圣杯战争中由 Caster 召唤的 Assassin 是佐佐木小次郎。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0393",
+      "question": "《Fate/stay night》中，Rider 的御主是谁？",
+      "options": [
+        "言峰绮礼",
+        "间桐樱",
+        "远坂凛",
+        "伊莉雅斯菲尔"
+      ],
+      "answer": 1,
+      "explanation": "Rider 美杜莎的御主是间桐樱。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0394",
+      "question": "《Fate/stay night》中，Lancer 最初的御主是谁？",
+      "options": [
+        "远坂凛",
+        "卫宫士郎",
+        "言峰绮礼",
+        "巴泽特"
+      ],
+      "answer": 3,
+      "explanation": "Lancer 库·丘林最初的御主是巴泽特，后被言峰绮礼夺走令咒。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0395",
+      "question": "《Fate/stay night》中，Archer 的御主是谁？",
+      "options": [
+        "巴泽特",
+        "伊莉雅斯菲尔",
+        "远坂凛",
+        "间桐樱"
+      ],
+      "answer": 2,
+      "explanation": "Archer 的御主是远坂凛，两人组成第五次圣杯战争的搭档。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0396",
+      "question": "《Fate/stay night》中，Berserker 的真名是谁？",
+      "options": [
+        "赫拉克勒斯",
+        "库·丘林",
+        "美狄亚",
+        "佐佐木小次郎"
+      ],
+      "answer": 0,
+      "explanation": "Berserker 的真名是希腊神话的大英雄赫拉克勒斯。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0397",
+      "question": "《Fate/stay night》中，Caster 的真名是谁？",
+      "options": [
+        "佐佐木小次郎",
+        "美狄亚",
+        "巴泽特",
+        "赫拉克勒斯"
+      ],
+      "answer": 1,
+      "explanation": "Caster 的真名是希腊神话中的魔女美狄亚。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0398",
+      "question": "《Fate/stay night》中，用刻印虫折磨间桐樱的幕后黑手是谁？",
+      "options": [
+        "言峰绮礼",
+        "间桐慎二",
+        "远坂时臣",
+        "间桐脏砚"
+      ],
+      "answer": 3,
+      "explanation": "间桐脏砚为了延续自身与圣杯战争，将刻印虫植入间桐樱体内。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0399",
+      "question": "《Fate/stay night》中，远坂凛擅长哪类魔术？",
+      "options": [
+        "宝石魔术",
+        "炼金术",
+        "咒术",
+        "固有结界"
+      ],
+      "answer": 0,
+      "explanation": "远坂凛擅长将魔力储存于宝石中的宝石魔术。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0400",
+      "question": "《Fate/stay night》中，伊莉雅斯菲尔的身份是什么？",
+      "options": [
+        "教会监督者",
+        "间桐家养女",
+        "远坂家继承人（魔术师家）",
+        "爱因兹贝伦家的人造人御主"
+      ],
+      "answer": 3,
+      "explanation": "伊莉雅斯菲尔是爱因兹贝伦家族制造的人造人，也是 Berserker 的御主。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0401",
+      "question": "《月姬》中，远野家的女仆姐妹是翡翠和谁？",
+      "options": [
+        "远野秋叶",
+        "希耶尔",
+        "琥珀",
+        "爱尔奎特"
+      ],
+      "answer": 2,
+      "explanation": "远野家有一对双子女仆：姐姐琥珀与妹妹翡翠。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0402",
+      "question": "《Fate/hollow ataraxia》的故事舞台主要在哪座城市？",
+      "options": [
+        "秋叶原",
+        "三咲町",
+        "涩谷",
+        "冬木市"
+      ],
+      "answer": 3,
+      "explanation": "《Fate/hollow ataraxia》是《Fate/stay night》的续作，舞台仍在冬木市。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0403",
+      "question": "《装甲恶鬼村正》的男主角是谁？",
+      "options": [
+        "孔涛罗",
+        "西条拓巳",
+        "冈部伦太郎",
+        "凑斗景明"
+      ],
+      "answer": 3,
+      "explanation": "《装甲恶鬼村正》的男主角是驾驭机甲“村正”的凑斗景明。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0404",
+      "question": "《沙耶之歌》中，男主角术后眼中的普通人类变成了什么样？",
+      "options": [
+        "童话中的精灵",
+        "和常人完全一样",
+        "只有黑白两色",
+        "腐肉与怪物"
+      ],
+      "answer": 3,
+      "explanation": "男主角匂坂郁纪手术后，除了沙耶以外的人类在他眼中都变成了腐肉与怪物。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0405",
+      "question": "《鬼哭街》的男主角是谁？",
+      "options": [
+        "孔涛罗",
+        "凑斗景明",
+        "西条拓巳",
+        "白银武"
+      ],
+      "answer": 0,
+      "explanation": "《鬼哭街》以未来的上海为舞台，男主角是为妹妹复仇的孔涛罗。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0406",
+      "question": "《鬼哭街》的故事舞台设定在未来的哪座城市？",
+      "options": [
+        "台北",
+        "香港",
+        "上海",
+        "东京"
+      ],
+      "answer": 2,
+      "explanation": "《鬼哭街》是赛博朋克武侠风格的视觉小说，舞台设定在未来的上海。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0407",
+      "question": "《混沌之脑》的男主角是谁？",
+      "options": [
+        "冈部伦太郎",
+        "西条拓巳",
+        "静希草十郎",
+        "白银武"
+      ],
+      "answer": 1,
+      "explanation": "《混沌之脑》的男主角是住在集装箱里的西条拓巳。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0408",
+      "question": "《机器人笔记》的故事舞台是哪座岛？",
+      "options": [
+        "种子岛",
+        "六轩岛",
+        "直岛",
+        "鸟白岛"
+      ],
+      "answer": 0,
+      "explanation": "《机器人笔记》以鹿儿岛县的种子岛为舞台，围绕机器人社团展开。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0409",
+      "question": "《混沌之子》的故事舞台在东京哪个街区？",
+      "options": [
+        "池袋",
+        "秋叶原",
+        "涩谷",
+        "新宿"
+      ],
+      "answer": 2,
+      "explanation": "《混沌之子》以 2015 年的涩谷为舞台，讲述“新世代的疯狂” Neue Gene 事件。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0410",
+      "question": "《命运石之门》故事的主要舞台是东京哪个街区？",
+      "options": [
+        "秋叶原",
+        "池袋",
+        "涩谷",
+        "新宿（东京）"
+      ],
+      "answer": 0,
+      "explanation": "《命运石之门》以秋叶原为舞台，未来道具研究所也设在此地。",
+      "difficulty": 3,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0411",
+      "question": "《CLANNAD》中，喜欢海星、常被误认为幽灵的少女是谁？",
+      "options": [
+        "藤林杏",
+        "一之濑琴美",
+        "坂上智代",
+        "伊吹风子"
+      ],
+      "answer": 3,
+      "explanation": "伊吹风子为了给姐姐和其恋人送上祝福，在学校分发海星，因被忽视而几乎像幽灵一样存在。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0412",
+      "question": "《Little Busters!》的男主角是谁？",
+      "options": [
+        "枣恭介",
+        "宫泽谦吾",
+        "井之原真人",
+        "直枝理树"
+      ],
+      "answer": 3,
+      "explanation": "《Little Busters!》的男主角是直枝理树，被枣恭介拉入棒球队伍。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0413",
+      "question": "VOCALOID 名曲《天ノ弱》的作者是谁？",
+      "options": [
+        "じん",
+        "蝶々P",
+        "164",
+        "みきとP"
+      ],
+      "answer": 2,
+      "explanation": "《天ノ弱》由 164 创作，由 GUMI 演唱。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0414",
+      "question": "VOCALOID 名曲《アスノヨゾラ哨戒班》的作者是谁？",
+      "options": [
+        "n-buna",
+        "ぬゆり",
+        "Orangestar",
+        "ナユタン星人（エイリアン）"
+      ],
+      "answer": 2,
+      "explanation": "《アスノヨゾラ哨戒班》由 Orangestar 创作，由 IA 演唱。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0415",
+      "question": "VOCALOID 名曲《夜明けと蛍》的作者是谁？",
+      "options": [
+        "バルーン",
+        "ぬゆり",
+        "Orangestar",
+        "n-buna"
+      ],
+      "answer": 3,
+      "explanation": "《夜明けと蛍》由 n-buna 创作，由初音未来演唱。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0416",
+      "question": "乐队企划“ヨルシカ”的作曲核心成员、也是《だから僕は音楽を辞めた》的作者是谁？",
+      "options": [
+        "Eve",
+        "バルーン",
+        "n-buna",
+        "カンザキイオリ"
+      ],
+      "answer": 2,
+      "explanation": "ヨルシカ由 n-buna 与主唱 suis 组成，《だから僕は音楽を辞めた》是其代表作。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0417",
+      "question": "《ドラマツルギー》的作者是谁？",
+      "options": [
+        "バルーン",
+        "Eve",
+        "ぬゆり",
+        "ナユタン星人"
+      ],
+      "answer": 1,
+      "explanation": "《ドラマツルギー》由唱见 Eve 创作并演唱。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0418",
+      "question": "《ロウワー》的作者是谁？",
+      "options": [
+        "ぬゆり",
+        "みきとP",
+        "バルーン",
+        "Kanaria"
+      ],
+      "answer": 0,
+      "explanation": "《ロウワー》由ぬゆり创作，是 Project SEKAI 的组合 Vivid BAD SQUAD 相关曲目。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0419",
+      "question": "VOCALOID 名曲《エイリアンエイリアン》的作者是谁？",
+      "options": [
+        "バルーン（シャルル）",
+        "ぬゆり",
+        "ナユタン星人",
+        "みきとP"
+      ],
+      "answer": 2,
+      "explanation": "《エイリアンエイリアン》由ナユタン星人创作，由初音未来演唱。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0420",
+      "question": "VOCALOID 名曲《セツナトリップ》的作者是谁？",
+      "options": [
+        "蝶々P",
+        "Last Note.",
+        "みきとP（ロキ、いーある）",
+        "164"
+      ],
+      "answer": 1,
+      "explanation": "《セツナトリップ》由 Last Note. 创作，由 GUMI 演唱。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0421",
+      "question": "VOCALOID 名曲《いーあるふぁんくらぶ》的作者是谁？",
+      "options": [
+        "みきとP",
+        "蝶々P",
+        "Last Note.",
+        "164"
+      ],
+      "answer": 0,
+      "explanation": "《いーあるふぁんくらぶ》由みきとP创作，由 GUMI 与镜音铃演唱。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0422",
+      "question": "VOCALOID 名曲《ハッピーシンセサイザ》的作者是谁？",
+      "options": [
+        "みきとP（ロキ）",
+        "EasyPop",
+        "ika",
+        "ラマーズP"
+      ],
+      "answer": 1,
+      "explanation": "《ハッピーシンセサイザ》由 EasyPop 创作，由巡音流歌与 GUMI 演唱。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0423",
+      "question": "VOCALOID 名曲《ぽっぴっぽー》的作者是谁？",
+      "options": [
+        "ika",
+        "EasyPop",
+        "ラマーズP",
+        "黒うさP"
+      ],
+      "answer": 2,
+      "explanation": "《ぽっぴっぽー》由ラマーズP创作，是初音未来早期的洗脑曲。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0424",
+      "question": "VOCALOID 名曲《みくみくにしてあげる♪》的作者是谁？",
+      "options": [
+        "暴走P",
+        "EasyPop",
+        "ラマーズP",
+        "ika"
+      ],
+      "answer": 3,
+      "explanation": "《みくみくにしてあげる♪》由 ika 创作，是初音未来早期的代表作之一。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0425",
+      "question": "摇滚乐队“ヒトリエ”的主唱、也是《Rolling Girl》的作者是谁？",
+      "options": [
+        "バルーン",
+        "ぬゆり",
+        "wowaka",
+        "n-buna"
+      ],
+      "answer": 2,
+      "explanation": "wowaka 是ヒトリエ的主唱兼吉他手，以《ローリンガール》等 VOCALOID 曲闻名。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0426",
+      "question": "《阳炎Project》中，创立“目隐团”并担任团长的是谁？",
+      "options": [
+        "楯山文乃",
+        "如月伸太郎",
+        "如月桃",
+        "木户蕾"
+      ],
+      "answer": 0,
+      "explanation": "“目隐团”由楯山文乃创立并担任初代团长。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0427",
+      "question": "初音未来的冬季衍生形象“雪未来”（雪ミク）最初于哪一年推出？",
+      "options": [
+        "2014 年",
+        "2010 年",
+        "2008 年",
+        "2012 年"
+      ],
+      "answer": 1,
+      "explanation": "雪未来最初为 2010 年札幌雪祭推出，此后成为每年更换造型的冬季企划。",
+      "difficulty": 4,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0428",
+      "question": "以樱花为原型设计的“樱初音”代表色是什么？",
+      "options": [
+        "蓝色",
+        "红色",
+        "粉色",
+        "葱绿色"
+      ],
+      "answer": 2,
+      "explanation": "樱初音（桜ミク）以樱花为设计主题，整体使用粉色系。",
+      "difficulty": 2,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0429",
+      "question": "虚拟歌手 KAITO 的代表色是什么？",
+      "options": [
+        "蓝色",
+        "黄色",
+        "粉色",
+        "红色"
+      ],
+      "answer": 0,
+      "explanation": "KAITO 是 Crypton 的男性虚拟歌手，代表色为蓝色，常以围巾形象出现。",
+      "difficulty": 3,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0430",
+      "question": "虚拟歌手 MEIKO 的代表色是什么？",
+      "options": [
+        "蓝色",
+        "粉色",
+        "红色",
+        "黄色"
+      ],
+      "answer": 2,
+      "explanation": "MEIKO 是 Crypton 的女性虚拟歌手，代表色为红色。",
+      "difficulty": 3,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0431",
+      "question": "《东方妖妖梦》于哪一年发售？",
+      "options": [
+        "2003 年",
+        "2004 年",
+        "2002 年",
+        "2005 年"
+      ],
+      "answer": 0,
+      "explanation": "《东方妖妖梦 ～ Perfect Cherry Blossom.》于 2003 年发售，是东方 Project 的第七作。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0432",
+      "question": "《东方永夜抄》于哪一年发售？",
+      "options": [
+        "2006 年",
+        "2005 年",
+        "2003 年",
+        "2004 年"
+      ],
+      "answer": 3,
+      "explanation": "《东方永夜抄 ～ Imperishable Night.》于 2004 年发售，以竹林与永远亭为舞台。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0433",
+      "question": "《东方风神录》于哪一年发售？",
+      "options": [
+        "2007 年",
+        "2005 年",
+        "2009 年",
+        "2011 年"
+      ],
+      "answer": 0,
+      "explanation": "《东方风神录 ～ Mountain of Faith.》于 2007 年发售，守矢神社角色首次登场。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0434",
+      "question": "《东方地灵殿》于哪一年发售？",
+      "options": [
+        "2007 年",
+        "2010 年",
+        "2009 年",
+        "2008 年"
+      ],
+      "answer": 3,
+      "explanation": "《东方地灵殿 ～ Subterranean Animism.》于 2008 年发售，舞台为旧地狱与地灵殿。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0435",
+      "question": "东方 Project 中，八云紫的式神、九尾狐是谁？",
+      "options": [
+        "橙",
+        "射命丸文",
+        "魂魄妖梦",
+        "八云蓝"
+      ],
+      "answer": 3,
+      "explanation": "八云蓝是八云紫的式神，种族为九尾狐；橙则是八云蓝的式神。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0436",
+      "question": "东方 Project 中，居住在天界、被称为“天人”的角色是谁？",
+      "options": [
+        "永江衣玖（龙宫）",
+        "八坂神奈子",
+        "键山雏",
+        "比那名居天子"
+      ],
+      "answer": 3,
+      "explanation": "比那名居天子是居住在天界的天人，性格任性，武器为绯想之剑。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0437",
+      "question": "东方 Project 中，作为“厄神”收集厄运的妖怪是谁？",
+      "options": [
+        "犬走椛",
+        "键山雏",
+        "秋穰子",
+        "河城荷取"
+      ],
+      "answer": 1,
+      "explanation": "键山雏是流雏的妖怪，作为厄神收集人类的厄运。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0438",
+      "question": "掌管丰收的秋姐妹中，姐姐是秋静叶，妹妹是谁？",
+      "options": [
+        "秋穰子",
+        "米斯蒂娅",
+        "露米娅",
+        "键山雏"
+      ],
+      "answer": 0,
+      "explanation": "秋静叶与秋穰子是掌管红叶与丰收的姐妹，秋穰子是妹妹。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0439",
+      "question": "东方 Project 中，地灵殿里身为地狱鸦、能操纵核融合的是谁？",
+      "options": [
+        "古明地觉",
+        "古明地恋",
+        "火焰猫燐",
+        "灵乌路空"
+      ],
+      "answer": 3,
+      "explanation": "灵乌路空原本是地狱鸦，被八咫乌寄宿后能操纵核融合。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0440",
+      "question": "东方 Project 中，圣白莲建立的寺庙是？",
+      "options": [
+        "永远亭",
+        "守矢神社",
+        "神灵庙",
+        "命莲寺"
+      ],
+      "answer": 3,
+      "explanation": "圣白莲是命莲寺的住持，命莲寺位于人间之里附近。",
+      "difficulty": 3,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0441",
+      "question": "东方 Project 中，丰聪耳神子的历史原型是谁？",
+      "options": [
+        "空海",
+        "圣武天皇",
+        "圣德太子",
+        "役小角"
+      ],
+      "answer": 2,
+      "explanation": "丰聪耳神子的原型是日本历史人物圣德太子。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0442",
+      "question": "东方 Project 中，以“一寸法师”为原型的角色是谁？",
+      "options": [
+        "少名针妙丸",
+        "因幡天为",
+        "鬼人正邪",
+        "洩矢诹访子"
+      ],
+      "answer": 0,
+      "explanation": "少名针妙丸是小人族公主，原型为日本的“一寸法师”。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0443",
+      "question": "东方 Project 中，对月之都抱有深仇大恨的复仇者是谁？",
+      "options": [
+        "摩多罗隐岐奈",
+        "赫卡提亚",
+        "纯狐",
+        "稀神探女"
+      ],
+      "answer": 2,
+      "explanation": "纯狐是来自月之都附近的复仇者，对月之都抱有深仇。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0444",
+      "question": "东方 Project 中，被称为“秘神”、掌管后户之国的角色是谁？",
+      "options": [
+        "摩多罗隐岐奈",
+        "赫卡提亚（地狱女神）",
+        "埴安神袿姬",
+        "纯狐"
+      ],
+      "answer": 0,
+      "explanation": "摩多罗隐岐奈是“秘神”，统治后户之国，也是幻想乡的贤者之一。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0445",
+      "question": "东方 Project 的官方格斗游戏系列主要由哪个同人社团合作制作？",
+      "options": [
+        "07th Expansion",
+        "黄昏边境",
+        "TYPE-MOON",
+        "上海爱丽丝幻乐团"
+      ],
+      "answer": 1,
+      "explanation": "东方官方格斗游戏多由上海爱丽丝幻乐团与黄昏边境（Tasofro）合作制作。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0446",
+      "question": "hololive 0 期生里，以机器人少女形象著称的是谁？",
+      "options": [
+        "萝卜子（ロボ子さん）",
+        "时乃空（hololive 0期生）",
+        "樱巫女",
+        "星街彗星"
+      ],
+      "answer": 0,
+      "explanation": "萝卜子（ロボ子さん）是 hololive 0 期生，形象为机器人少女。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0447",
+      "question": "hololive 所属、以“祭”和 JK 风格形象活跃的是谁？",
+      "options": [
+        "角卷绵芽",
+        "白上吹雪",
+        "夏色祭",
+        "大空昴"
+      ],
+      "answer": 2,
+      "explanation": "夏色祭（夏色まつり）以活泼的 JK 形象和“祭”的称呼著称。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0448",
+      "question": "hololive 所属、以短发假小子形象和运动神经著称的是谁？",
+      "options": [
+        "大空昴",
+        "尾丸波尔卡",
+        "宝钟玛琳",
+        "桃铃音音"
+      ],
+      "answer": 0,
+      "explanation": "大空昴（大空スバル）以短发假小子形象活跃，运动能力很强。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0449",
+      "question": "hololive 所属、以骑士形象被粉丝称为“团长”的是谁？",
+      "options": [
+        "宝钟玛琳（hololive）",
+        "白银诺艾尔",
+        "狮白牡丹",
+        "姬森璐娜"
+      ],
+      "answer": 1,
+      "explanation": "白银诺艾尔（白銀ノエル）设定为骑士，粉丝常称她为“团长”。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0450",
+      "question": "hololive 所属、以白狮形象和 FPS 游戏技术著称的是谁？",
+      "options": [
+        "拉普拉斯·暗黑",
+        "白银诺艾尔",
+        "沙花叉克萝耶",
+        "狮白牡丹"
+      ],
+      "answer": 3,
+      "explanation": "狮白牡丹（獅白ぼたん）是白狮形象的 VTuber，以高超的 FPS 游戏技术闻名。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0451",
+      "question": "hololive 六期生“holoX”中，自称“总帅”的是谁？",
+      "options": [
+        "沙花叉克萝耶",
+        "博衣小夜璃",
+        "鹰岭露依（holoX）",
+        "拉普拉斯·暗黑"
+      ],
+      "answer": 3,
+      "explanation": "拉普拉斯·暗黑（ラプラス・ダークネス）是秘密结社 holoX 的总帅。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0452",
+      "question": "hololive 六期生“holoX”中，以虎鲸形象活跃的是谁？",
+      "options": [
+        "风真伊吕波",
+        "拉普拉斯·暗黑",
+        "沙花叉克萝耶",
+        "博衣小夜璃"
+      ],
+      "answer": 2,
+      "explanation": "沙花叉克萝耶（沙花叉クロヱ）以虎鲸形象著称，是 holoX 的成员。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0453",
+      "question": "hololive 六期生“holoX”中，以武士风格活跃的是谁？",
+      "options": [
+        "风真伊吕波",
+        "博衣小夜璃",
+        "沙花叉克萝耶",
+        "鹰岭露依"
+      ],
+      "answer": 0,
+      "explanation": "风真伊吕波（風真いろは）以武士/忍者风格的设定活跃。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0454",
+      "question": "hololive English 所属、以 VSinger 身份出道的是谁？",
+      "options": [
+        "Mori Calliope",
+        "IRyS",
+        "Gawr Gura",
+        "Ninomae Ina'nis"
+      ],
+      "answer": 1,
+      "explanation": "IRyS 是 hololive English 的 VSinger，属于“Project: HOPE”企划。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0455",
+      "question": "hololive English“-Council-”中，代表“大自然”的成员是谁？",
+      "options": [
+        "Hakos Baelz",
+        "Ouro Kronii",
+        "Ceres Fauna",
+        "Nanashi Mumei"
+      ],
+      "answer": 2,
+      "explanation": "Ceres Fauna 是 hololive English -Council- 中代表大自然的成员。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0456",
+      "question": "hololive English“-Council-”中，代表“时间”的成员是谁？",
+      "options": [
+        "Ceres Fauna",
+        "Nanashi Mumei",
+        "Hakos Baelz",
+        "Ouro Kronii"
+      ],
+      "answer": 3,
+      "explanation": "Ouro Kronii 是 hololive English -Council- 中代表时间的成员。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0457",
+      "question": "彩虹社所属、与葛叶组成组合“ChroNoiR”的男 VTuber 是谁？",
+      "options": [
+        "不破凑",
+        "加贺美隼人",
+        "叶",
+        "剑持刀也"
+      ],
+      "answer": 2,
+      "explanation": "ChroNoiR 是彩虹社男主播叶与葛叶组成的双人组合。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0458",
+      "question": "彩虹社所属、以皇女形象和“莉泽”之名活跃的是谁？",
+      "options": [
+        "安洁·卡特莉娜（彩虹社）",
+        "笹木咲",
+        "月之美兔",
+        "莉泽·赫露艾斯塔"
+      ],
+      "answer": 3,
+      "explanation": "莉泽·赫露艾斯塔（リゼ・ヘルエスタ）的设定是皇女。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0459",
+      "question": "彩虹社所属、以熊猫形象和“咲”之名活跃的是谁？",
+      "options": [
+        "芙莲·E·露斯塔利欧",
+        "笹木咲",
+        "本间向日葵",
+        "莉泽·赫露艾斯塔"
+      ],
+      "answer": 1,
+      "explanation": "笹木咲（笹木咲）以熊猫主题形象活跃，是彩虹社的成员。",
+      "difficulty": 4,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0460",
+      "question": "VTuber 语境中的“中之人”通常指什么？",
+      "options": [
+        "提供声音与表演的真人",
+        "官方运营公司",
+        "直播间的管理员（房管）",
+        "虚拟形象本身"
+      ],
+      "answer": 0,
+      "explanation": "“中之人”指在虚拟形象背后提供声音、动作与表演的真人。",
+      "difficulty": 2,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0461",
+      "question": "萌属性“大小姐”通常指怎样的角色？",
+      "options": [
+        "出身富裕、举止优雅的千金小姐",
+        "出身贫寒、四处打工的少女",
+        "来自乡村、朴实勤劳的农家女",
+        "出身军营、勇猛好战的战士角色"
+      ],
+      "answer": 0,
+      "explanation": "“大小姐”指出身富裕家庭、举止优雅有教养的千金角色。",
+      "difficulty": 1,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0462",
+      "question": "萌属性“绝对领域”通常指什么？",
+      "options": [
+        "头顶翘起的呆毛",
+        "角色身后浮现出的巨大神圣光环与羽翼",
+        "眼睛里的明亮高光",
+        "短裙与过膝袜之间露出的大腿部分"
+      ],
+      "answer": 3,
+      "explanation": "“绝对领域”指短裙与过膝袜之间露出的大腿部分，是 ACG 文化中的萌点之一。",
+      "difficulty": 2,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0463",
+      "question": "萌属性“异色瞳”通常指什么？",
+      "options": [
+        "左右两只眼睛颜色不同",
+        "双眼都有特殊的华丽花纹",
+        "一只眼睛被眼罩遮住",
+        "瞳孔颜色异常鲜红"
+      ],
+      "answer": 0,
+      "explanation": "“异色瞳”指角色左右眼的瞳孔颜色不同（虹膜异色）。",
+      "difficulty": 2,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0464",
+      "question": "萌属性“虎牙”通常会表现为？",
+      "options": [
+        "张嘴时露出的尖尖小犬齿",
+        "耳垂上佩戴的漂亮银质耳钉",
+        "额头上长出的角",
+        "脸颊两侧的酒窝"
+      ],
+      "answer": 0,
+      "explanation": "“虎牙”指角色张嘴时露出的一颗或一对尖尖的小犬齿。",
+      "difficulty": 1,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0465",
+      "question": "萌属性“机娘”通常指什么？",
+      "options": [
+        "把机械或兵器拟人化为少女的形象",
+        "能操纵巨大机器人的热血天才少年",
+        "身穿机甲的士兵",
+        "纯粹的机器人管家"
+      ],
+      "answer": 0,
+      "explanation": "“机娘”是将机械、兵器或机器人拟人化、少女化的角色类型。",
+      "difficulty": 2,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0466",
+      "question": "萌属性“巫女”的角色通常在日本神社中负责什么？",
+      "options": [
+        "经营拉面店",
+        "侍奉神明与处理神社事务",
+        "驾驶大型机甲",
+        "登台当偶像唱歌跳舞演出"
+      ],
+      "answer": 1,
+      "explanation": "“巫女”是日本神社中侍奉神明、负责祭祀与日常事务的女性。",
+      "difficulty": 1,
+      "tags": [
+        "萌属性"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0467",
+      "question": "二次元视频术语“MAD”通常指什么？",
+      "options": [
+        "用既有素材剪辑改编的影片",
+        "官方制作发行的动画电影长片",
+        "直播录像的完整回放",
+        "纯原创的乐器演奏"
+      ],
+      "answer": 0,
+      "explanation": "MAD 一般指使用动画、游戏等既有素材剪辑配乐制作的二次创作影片。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0468",
+      "question": "术语“AMV”主要指什么？",
+      "options": [
+        "以动画画面配音乐的粉丝剪辑 MV",
+        "一种配音软件",
+        "专门负责制作日本电视动画的动画公司",
+        "一种游戏类型"
+      ],
+      "answer": 0,
+      "explanation": "AMV 是 Anime Music Video 的缩写，指用动画画面配合音乐制作的剪辑影片。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0469",
+      "question": "术语“音MAD”的特点是什么？",
+      "options": [
+        "以声音和音源剪辑合成为核心的恶搞视频",
+        "完全由纯文字组成的搞笑吐槽弹幕视频类",
+        "官方发布的宣传片",
+        "3D 打印的教学视频"
+      ],
+      "answer": 0,
+      "explanation": "音MAD 以音频素材的剪辑、调音与合成作为主要创作手法，常带有恶搞性质。",
+      "difficulty": 3,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0470",
+      "question": "“同人志”通常指什么？",
+      "options": [
+        "官方发行的设定资料集画册",
+        "同好自行创作并出版的书志",
+        "商业娱乐杂志",
+        "学校统一使用的教材"
+      ],
+      "answer": 1,
+      "explanation": "同人志指同好者自主创作、编辑并出版的书刊，常见于漫画、小说等同人创作。",
+      "difficulty": 1,
+      "tags": [
+        "同人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0471",
+      "question": "“ACG”是哪三个英文词的首字母缩写？",
+      "options": [
+        "Animation、Cinema、Gadget",
+        "Animation、Comic、Game",
+        "Art、Comic、Game",
+        "Action、Cinema、Game"
+      ],
+      "answer": 1,
+      "explanation": "ACG 是 Animation（动画）、Comic（漫画）、Game（游戏）的缩写，后来还延伸出 ACGN。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0472",
+      "question": "网络符号“orz”通常用来表示什么？",
+      "options": [
+        "欢呼庆祝",
+        "失意跪倒的样子",
+        "睡觉打呼",
+        "生气时怒骂的样子"
+      ],
+      "answer": 1,
+      "explanation": "“orz”看起来像一个跪倒的人，常用来表示失意、无奈或钦佩。",
+      "difficulty": 2,
+      "tags": [
+        "梗"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0473",
+      "question": "日本轻小说通常以哪种便携开本出版？",
+      "options": [
+        "画册开本",
+        "精装大 16 开",
+        "文库本",
+        "报纸对开"
+      ],
+      "answer": 2,
+      "explanation": "日本轻小说常以“文库本”规格出版，尺寸小巧便于携带，因此也常被称为文库小说。",
+      "difficulty": 2,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0474",
+      "question": "轻小说术语“Web 小说”的常见含义是什么？",
+      "options": [
+        "舞台剧的剧本统称",
+        "只在实体书店销售的传统小说作品",
+        "先在网络连载、后出版成书的作品",
+        "用毛笔手写的小说"
+      ],
+      "answer": 2,
+      "explanation": "Web 小说指先在网络平台连载、积累人气后再出版为文库本的作品。",
+      "difficulty": 2,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0475",
+      "question": "轻小说圈里的“なろう系”指的是什么？",
+      "options": [
+        "以严谨史实为基础创作的正统历史小说题材",
+        "硬核本格推理",
+        "纯文学小说",
+        "以“成为小说家吧”平台网文为代表的类型"
+      ],
+      "answer": 3,
+      "explanation": "“なろう系”指在“成为小说家吧”（小説家になろう）等网络平台连载、后走红的奇幻网文类型。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0476",
+      "question": "“追放系”轻小说的常见展开是什么？",
+      "options": [
+        "全员一起过着普通的校园日常",
+        "主角从不参与战斗",
+        "主角一开始就是国王",
+        "主角被队伍驱逐后重新崛起"
+      ],
+      "answer": 3,
+      "explanation": "“追放系”常见套路是主角被勇者队伍以无用为由驱逐，随后凭借真实实力展开新生活。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0477",
+      "question": "“ざまあ系”作品主要给读者带来什么体验？",
+      "options": [
+        "细思极恐的悬疑感",
+        "青涩酸甜的恋爱感",
+        "坏人被狠狠打脸复仇的爽快感",
+        "温馨治愈又令人放松的日常感"
+      ],
+      "answer": 2,
+      "explanation": "“ざまあ系”（爽文/打脸系）多描写主角对欺压者进行痛快反击，满足读者的爽快感。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0478",
+      "question": "轻小说术语“TS”通常指什么？",
+      "options": [
+        "纯友情",
+        "性别转换（性转）",
+        "体育竞技",
+        "时间旅行类题材故事"
+      ],
+      "answer": 1,
+      "explanation": "TS 是 Transsexual 的缩写，在轻小说圈通常指角色性别转换的设定。",
+      "difficulty": 3,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0479",
+      "question": "轻小说术语“チート能力”通常指什么？",
+      "options": [
+        "反派角色专属的负面技能",
+        "日常料理类的技能",
+        "只能用来解谜的能力",
+        "主角开挂般的作弊能力"
+      ],
+      "answer": 3,
+      "explanation": "“チート能力”指像游戏作弊一样强大、破格的能力，常见于异世界转生类作品。",
+      "difficulty": 2,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0480",
+      "question": "网络小说投稿网站“Kakuyomu”由哪家公司运营？",
+      "options": [
+        "集英社",
+        "SB Creative",
+        "KADOKAWA",
+        "小学馆"
+      ],
+      "answer": 2,
+      "explanation": "“カクヨム（Kakuyomu）”是 KADOKAWA 运营的网络小说投稿与阅读平台。",
+      "difficulty": 4,
+      "tags": [
+        "轻小说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0481",
+      "question": "《9-nine-》系列由哪家公司开发？",
+      "options": [
+        "SAGA PLANETS",
+        "Lump of Sugar",
+        "柚子社",
+        "Palette（ぱれっと）"
+      ],
+      "answer": 3,
+      "explanation": "《9-nine-》系列由 Palette 开发，以学园与异能事件为题材。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0482",
+      "question": "《Tayutama》系列由哪家公司开发？",
+      "options": [
+        "Palette",
+        "Lump of Sugar（方糖社）",
+        "柚子社",
+        "SAGA PLANETS（初雪樱等）"
+      ],
+      "answer": 1,
+      "explanation": "《Tayutama》系列由 Lump of Sugar（方糖社）开发，以“太转依”少女为主题。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0483",
+      "question": "《恋姬无双》由哪家公司发行？",
+      "options": [
+        "BaseSon",
+        "Alicesoft",
+        "Eushully",
+        "戏画"
+      ],
+      "answer": 0,
+      "explanation": "《恋姬无双》由 BaseSon 发行，把三国武将改编成美少女角色。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0484",
+      "question": "《G弦上的魔王》由哪家公司开发？",
+      "options": [
+        "BaseSon",
+        "AKABEiSOFT2",
+        "枕",
+        "KeroQ（美好的每一天）"
+      ],
+      "answer": 1,
+      "explanation": "《G弦上的魔王》由 AKABEiSOFT2 开发，是悬疑与智力对决题材的名作。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0485",
+      "question": "《樱之诗》由哪家公司开发？",
+      "options": [
+        "KeroQ",
+        "Liar-soft",
+        "枕（Makura）",
+        "FAVORITE"
+      ],
+      "answer": 2,
+      "explanation": "《樱之诗》由 Makura（枕）开发，剧本为すかぢ，以艺术与哲学为主题。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0486",
+      "question": "《美好的每一天～不连续存在～》由哪家公司开发？",
+      "options": [
+        "KeroQ（ケロQ）",
+        "Liar-soft（蒸汽朋克）",
+        "枕",
+        "FAVORITE"
+      ],
+      "answer": 0,
+      "explanation": "《美好的每一天》由 KeroQ 开发，是一部叙事结构特殊的视觉小说。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0487",
+      "question": "《海市蜃楼之馆》由哪家公司制作？",
+      "options": [
+        "Novectacle",
+        "Liar-soft",
+        "枕",
+        "07th Expansion"
+      ],
+      "answer": 0,
+      "explanation": "《海市蜃楼之馆》（ファタモルガーナの館）由 Novectacle 制作，是同人视觉小说的名作。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0488",
+      "question": "《你所期望的永远》由哪家公司开发？",
+      "options": [
+        "戏画",
+        "minori",
+        "age",
+        "Leaf"
+      ],
+      "answer": 2,
+      "explanation": "《你所期望的永远》（君が望む永遠）由 age 开发，以复杂三角恋与时间跨度闻名。",
+      "difficulty": 4,
+      "tags": [
+        "Galgame"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0489",
+      "question": "“VOCALOID”这一名称是由哪两个词组合而来的？",
+      "options": [
+        "Voice 与 Android",
+        "Vocal 与 Android",
+        "Voice 与 Melody",
+        "Vocal 与 Idol"
+      ],
+      "answer": 1,
+      "explanation": "VOCALOID 由“Vocal（人声）”与“Android（机器人）”组合而成，指歌声合成技术。",
+      "difficulty": 3,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0490",
+      "question": "VOCALOID 圈中的“P主”通常指什么？",
+      "options": [
+        "负责官方声库的调音师",
+        "配音演员",
+        "乐曲的创作者/制作人",
+        "演唱会的主办方"
+      ],
+      "answer": 2,
+      "explanation": "“P主”来自 Producer，指创作并发布 VOCALOID 等虚拟歌手曲目的制作人。",
+      "difficulty": 2,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0491",
+      "question": "投稿文化中的“歌ってみた”指的是什么？",
+      "options": [
+        "原创编曲",
+        "翻唱投稿",
+        "乐器演奏",
+        "舞蹈投稿"
+      ],
+      "answer": 1,
+      "explanation": "“歌ってみた”意为“试着唱了一下”，是 niconico 等平台上常见的翻唱投稿分类。",
+      "difficulty": 2,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0492",
+      "question": "VOCALOID 在日语网络圈常被简称为什么？",
+      "options": [
+        "特撮",
+        "ボイスドラマ",
+        "アニソン",
+        "ボカロ"
+      ],
+      "answer": 3,
+      "explanation": "VOCALOID 在日语圈常被简称为“ボカロ（Vocaloid）”。",
+      "difficulty": 2,
+      "tags": [
+        "VOCALOID"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0493",
+      "question": "东方 Project 中，角色之间进行弹幕对决所遵循的规则叫什么？",
+      "options": [
+        "符卡规则",
+        "圣杯战争规则",
+        "魔法少女契约",
+        "决斗都市规则"
+      ],
+      "answer": 0,
+      "explanation": "“符卡规则”是东方 Project 中人类与妖怪、妖怪之间以弹幕进行决斗的规则。",
+      "difficulty": 3,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0494",
+      "question": "东方 Project 官方作品的同人社团名称是什么？",
+      "options": [
+        "黄昏边境",
+        "上海人形研究所社团",
+        "上海爱丽丝幻乐团",
+        "神恋公司"
+      ],
+      "answer": 2,
+      "explanation": "东方 Project 由 ZUN 主导的同人社团“上海爱丽丝幻乐团”制作并发行。",
+      "difficulty": 3,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0495",
+      "question": "东方 Project 的官方格斗游戏主要由哪个社团合作制作？",
+      "options": [
+        "TYPE-MOON",
+        "07th Expansion",
+        "上海爱丽丝幻乐团",
+        "黄昏边境"
+      ],
+      "answer": 3,
+      "explanation": "黄昏边境（Tasofro）与上海爱丽丝幻乐团合作制作了东方官方格斗游戏系列。",
+      "difficulty": 4,
+      "tags": [
+        "东方Project"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0496",
+      "question": "虚拟主播直播语境中的“SC”通常指什么？",
+      "options": [
+        "频道订阅总数",
+        "直播画面的清晰度与帧率等详细设置",
+        "Super Chat 付费留言",
+        "歌曲翻唱活动"
+      ],
+      "answer": 2,
+      "explanation": "SC 是 Super Chat 的缩写，指 YouTube 等平台的付费醒目留言，收入会分给主播。",
+      "difficulty": 3,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0497",
+      "question": "虚拟主播直播剪辑中的“切片”通常指什么？",
+      "options": [
+        "粉丝群的名称",
+        "虚拟形象的 3D 模型",
+        "从直播录像中截取出的精彩片段",
+        "主播在直播时使用的专业麦克风"
+      ],
+      "answer": 2,
+      "explanation": "“切片”指把直播录像中的精彩或搞笑片段剪辑出来单独传播的视频。",
+      "difficulty": 2,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0498",
+      "question": "虚拟主播宣布“毕业”通常意味着什么？",
+      "options": [
+        "更换直播设备",
+        "发布新的原创歌曲或翻唱作品",
+        "完成现实中的学业",
+        "结束作为该虚拟主播的活动"
+      ],
+      "answer": 3,
+      "explanation": "“毕业”在 VTuber 圈指主播结束作为该虚拟形象的活动，停止直播与相关企划。",
+      "difficulty": 2,
+      "tags": [
+        "VTuber"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0499",
+      "question": "二次元文化中的“萌战”通常指什么？",
+      "options": [
+        "角色之间互相格斗的街机游戏作品",
+        "萌属性资料的设定集",
+        "围绕人气角色展开的投票对决活动",
+        "动画电影的票房榜单"
+      ],
+      "answer": 2,
+      "explanation": "“萌战”指以动画、游戏等人气角色为对象进行投票淘汰赛的活动，如“动画最萌大赛”。",
+      "difficulty": 2,
+      "tags": [
+        "梗"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "acg_0500",
+      "question": "“百合”在二次元语境中通常指什么？",
+      "options": [
+        "兄妹之间的亲情",
+        "人类与幽灵的恋情",
+        "男性角色之间坚定不移的友情羁绊",
+        "女性角色之间的恋爱或亲密关系"
+      ],
+      "answer": 3,
+      "explanation": "“百合”指 ACG 作品中女性角色之间的恋爱或亲密情感关系，与“BL”相对。",
+      "difficulty": 2,
+      "tags": [
+        "梗"
+      ],
+      "src": "self"
+    }
+  ]
+}

@@ -1,0 +1,8535 @@
+{
+  "id": "games",
+  "name": "游戏",
+  "description": "单机/主机/PC/独立游戏、二游（角色与设定）、游戏史、厂商平台、电竞、术语机制（500 题）",
+  "source": "自编为主；参考 ACG-SimpleQA (MIT) 游戏类；二游厂商与时间以官方公开信息为准",
+  "version": 3,
+  "questions": [
+    {
+      "id": "games_0001",
+      "question": "《塞尔达传说：旷野之息》中，林克常使用的传说之剑叫什么？",
+      "options": [
+        "大师之剑",
+        "王者之剑",
+        "天空之剑",
+        "光之弓"
+      ],
+      "answer": 0,
+      "explanation": "大师之剑（Master Sword）是塞尔达系列的标志性武器。",
+      "difficulty": 2,
+      "tags": [
+        "塞尔达传说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0002",
+      "question": "《超级马力欧》系列中，经常被库巴绑架的公主是谁？",
+      "options": [
+        "碧琪公主",
+        "塞尔达公主",
+        "黛西公主",
+        "罗莎塔"
+      ],
+      "answer": 0,
+      "explanation": "碧琪公主（Princess Peach）是蘑菇王国的公主。",
+      "difficulty": 1,
+      "tags": [
+        "超级马力欧"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0003",
+      "question": "《艾尔登法环》中，玩家扮演的角色被称作什么？",
+      "options": [
+        "褪色者",
+        "灰烬",
+        "猎人",
+        "漂泊者"
+      ],
+      "answer": 0,
+      "explanation": "《艾尔登法环》中玩家是失去赐福的“褪色者”。",
+      "difficulty": 2,
+      "tags": [
+        "艾尔登法环"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0004",
+      "question": "《艾尔登法环》由哪家公司开发？",
+      "options": [
+        "FromSoftware",
+        "卡普空",
+        "任天堂",
+        "索尼"
+      ],
+      "answer": 0,
+      "explanation": "《艾尔登法环》由 FromSoftware 开发，万代南梦宫发行。",
+      "difficulty": 3,
+      "tags": [
+        "艾尔登法环",
+        "厂商"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0005",
+      "question": "《巫师3：狂猎》的主角是谁？",
+      "options": [
+        "杰洛特",
+        "希里",
+        "叶奈法",
+        "特莉丝"
+      ],
+      "answer": 0,
+      "explanation": "杰洛特是猎魔人，系列主角。",
+      "difficulty": 1,
+      "tags": [
+        "巫师3"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0006",
+      "question": "《侠盗猎车手5》（GTA5）的三位可玩主角不包括下列哪一位？",
+      "options": [
+        "麦克",
+        "富兰克林",
+        "崔佛",
+        "尼科"
+      ],
+      "answer": 3,
+      "explanation": "尼科是《GTA4》的主角，不属于 GTA5 的三主角。",
+      "difficulty": 3,
+      "tags": [
+        "GTA"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0007",
+      "question": "《赛博朋克2077》由哪家公司开发？",
+      "options": [
+        "CD Projekt Red",
+        "Bethesda",
+        "BioWare",
+        "Rockstar"
+      ],
+      "answer": 0,
+      "explanation": "《赛博朋克2077》由波兰公司 CD Projekt Red 开发。",
+      "difficulty": 2,
+      "tags": [
+        "赛博朋克2077"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0008",
+      "question": "《最终幻想7》中，克劳德使用的标志性大剑叫什么？",
+      "options": [
+        "破坏剑",
+        "枪刃",
+        "正宗",
+        "斩铁"
+      ],
+      "answer": 0,
+      "explanation": "克劳德的武器是破坏剑（Buster Sword）。",
+      "difficulty": 3,
+      "tags": [
+        "最终幻想"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0009",
+      "question": "《宝可梦》初代（红/绿）的初始宝可梦不包括下列哪一只？",
+      "options": [
+        "妙蛙种子",
+        "小火龙",
+        "杰尼龟",
+        "皮卡丘"
+      ],
+      "answer": 3,
+      "explanation": "初代御三家是妙蛙种子、小火龙、杰尼龟；皮卡丘是后来《皮卡丘版》的初始伙伴。",
+      "difficulty": 2,
+      "tags": [
+        "宝可梦"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0010",
+      "question": "《超级马力欧64》最初在哪个平台发售？",
+      "options": [
+        "Nintendo 64",
+        "GameCube",
+        "Wii",
+        "SNES"
+      ],
+      "answer": 0,
+      "explanation": "《超级马力欧64》是 Nintendo 64 平台的代表作。",
+      "difficulty": 3,
+      "tags": [
+        "超级马力欧"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0011",
+      "question": "《女神异闻录5》由哪家公司开发？",
+      "options": [
+        "ATLUS",
+        "史克威尔艾尼克斯",
+        "卡普空",
+        "科乐美"
+      ],
+      "answer": 0,
+      "explanation": "《女神异闻录5》由 ATLUS 开发。",
+      "difficulty": 2,
+      "tags": [
+        "女神异闻录"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0012",
+      "question": "《只狼：影逝二度》中，主角被称作什么？",
+      "options": [
+        "狼",
+        "灰烬",
+        "猎人",
+        "忍者龙"
+      ],
+      "answer": 0,
+      "explanation": "主角是独臂忍者“狼”。",
+      "difficulty": 3,
+      "tags": [
+        "只狼"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0013",
+      "question": "《生化危机》系列中，贯穿多部作品的制药公司叫什么？",
+      "options": [
+        "保护伞公司",
+        "荒坂",
+        "神罗",
+        "莱茵生命"
+      ],
+      "answer": 0,
+      "explanation": "保护伞公司（Umbrella）是《生化危机》系列的标志性反派企业。",
+      "difficulty": 2,
+      "tags": [
+        "生化危机"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0014",
+      "question": "《原神》由哪家公司开发？",
+      "options": [
+        "米哈游",
+        "鹰角网络",
+        "库洛游戏",
+        "叠纸"
+      ],
+      "answer": 0,
+      "explanation": "《原神》由米哈游（miHoYo）开发。",
+      "difficulty": 1,
+      "tags": [
+        "原神",
+        "厂商"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0015",
+      "question": "《原神》公测上线是在哪一天？",
+      "options": [
+        "2019 年 9 月 28 日",
+        "2020 年 9 月 28 日",
+        "2020 年 3 月 19 日",
+        "2021 年 9 月 28 日"
+      ],
+      "answer": 1,
+      "explanation": "《原神》于 2020 年 9 月 28 日公测上线。",
+      "difficulty": 3,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0016",
+      "question": "《崩坏：星穹铁道》正式上线是在哪一天？",
+      "options": [
+        "2023 年 4 月 26 日",
+        "2022 年 4 月 26 日",
+        "2023 年 9 月 28 日",
+        "2020 年 4 月 26 日"
+      ],
+      "answer": 0,
+      "explanation": "《崩坏：星穹铁道》于 2023 年 4 月 26 日上线。",
+      "difficulty": 3,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0017",
+      "question": "《明日方舟》由哪家公司开发？",
+      "options": [
+        "鹰角网络",
+        "米哈游",
+        "散爆网络",
+        "库洛游戏"
+      ],
+      "answer": 0,
+      "explanation": "《明日方舟》由鹰角网络（Hypergryph）开发。",
+      "difficulty": 2,
+      "tags": [
+        "明日方舟",
+        "厂商"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0018",
+      "question": "《明日方舟》国服公测上线是在哪一天？",
+      "options": [
+        "2019 年 5 月 1 日",
+        "2018 年 5 月 1 日",
+        "2019 年 9 月 1 日",
+        "2020 年 5 月 1 日"
+      ],
+      "answer": 0,
+      "explanation": "《明日方舟》于 2019 年 5 月 1 日公测。",
+      "difficulty": 3,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0019",
+      "question": "《Fate/Grand Order》（FGO）国服由哪家公司代理运营？",
+      "options": [
+        "哔哩哔哩",
+        "腾讯",
+        "网易",
+        "米哈游"
+      ],
+      "answer": 0,
+      "explanation": "FGO 国服由哔哩哔哩代理运营。",
+      "difficulty": 2,
+      "tags": [
+        "FGO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0020",
+      "question": "《绝区零》由哪家公司开发？",
+      "options": [
+        "米哈游",
+        "鹰角网络",
+        "库洛游戏",
+        "完美世界"
+      ],
+      "answer": 0,
+      "explanation": "《绝区零》由米哈游开发。",
+      "difficulty": 1,
+      "tags": [
+        "绝区零",
+        "厂商"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0021",
+      "question": "《鸣潮》由哪家公司开发？",
+      "options": [
+        "库洛游戏",
+        "米哈游",
+        "鹰角网络",
+        "心动网络"
+      ],
+      "answer": 0,
+      "explanation": "《鸣潮》由库洛游戏（Kuro Games）开发。",
+      "difficulty": 2,
+      "tags": [
+        "鸣潮",
+        "厂商"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0022",
+      "question": "二次元抽卡游戏中的“保底”机制指什么？",
+      "options": [
+        "抽到一定次数后必出高稀有度角色",
+        "每天登录奖励",
+        "角色等级上限",
+        "首充双倍"
+      ],
+      "answer": 0,
+      "explanation": "保底指抽卡达到指定次数时必定获得高稀有度角色的机制。",
+      "difficulty": 2,
+      "tags": [
+        "二游",
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0023",
+      "question": "二次元手游里说的“复刻”通常指什么？",
+      "options": [
+        "往期角色/活动再次开放",
+        "游戏重新开服",
+        "存档回退",
+        "角色被删除后重建"
+      ],
+      "answer": 0,
+      "explanation": "复刻指把往期的限定活动或角色卡池再次开放给玩家抽取/参与。",
+      "difficulty": 2,
+      "tags": [
+        "二游",
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0024",
+      "question": "《原神》中的“树脂”主要用于做什么？",
+      "options": [
+        "领取秘境和首领奖励的体力",
+        "购买角色皮肤",
+        "升级武器等级",
+        "解锁地图区域"
+      ],
+      "answer": 0,
+      "explanation": "树脂是《原神》的体力资源，用于领取秘境、首领等奖励。",
+      "difficulty": 2,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0025",
+      "question": "《崩坏：星穹铁道》中的“星琼”主要用于什么？",
+      "options": [
+        "角色与光锥的跃迁（抽卡）",
+        "购买体力",
+        "升级遗器",
+        "兑换信用点"
+      ],
+      "answer": 0,
+      "explanation": "星琼是《星穹铁道》的抽卡货币，用于“跃迁”。",
+      "difficulty": 2,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0026",
+      "question": "《我的世界》最初是由谁创造出来的？",
+      "options": [
+        "Notch",
+        "Gabe Newell",
+        "宫本茂",
+        "Toby Fox"
+      ],
+      "answer": 0,
+      "explanation": "《我的世界》由马库斯·佩尔松（Notch）最初开发。",
+      "difficulty": 3,
+      "tags": [
+        "我的世界",
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0027",
+      "question": "经典游戏《俄罗斯方块》最早起源于哪个国家？",
+      "options": [
+        "苏联",
+        "美国",
+        "日本",
+        "英国"
+      ],
+      "answer": 0,
+      "explanation": "《俄罗斯方块》由苏联程序员阿列克谢·帕基特诺夫于 1984 年创作。",
+      "difficulty": 2,
+      "tags": [
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0028",
+      "question": "《吃豆人》（Pac-Man）最初由哪家公司推出？",
+      "options": [
+        "南梦宫",
+        "任天堂",
+        "世嘉",
+        "雅达利"
+      ],
+      "answer": 0,
+      "explanation": "《吃豆人》由日本南梦宫（Namco）于 1980 年推出。",
+      "difficulty": 3,
+      "tags": [
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0029",
+      "question": "《超级马力欧兄弟》初代发售于哪一年？",
+      "options": [
+        "1985 年",
+        "1983 年",
+        "1990 年",
+        "1996 年"
+      ],
+      "answer": 0,
+      "explanation": "《超级马力欧兄弟》于 1985 年在 FC（红白机）发售。",
+      "difficulty": 3,
+      "tags": [
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0030",
+      "question": "《Pong》（乒乓）这款早期街机游戏由哪家公司推出？",
+      "options": [
+        "雅达利（Atari）",
+        "南梦宫",
+        "任天堂",
+        "世嘉"
+      ],
+      "answer": 0,
+      "explanation": "《Pong》由雅达利在 1972 年推出，是电子游戏史上的里程碑。",
+      "difficulty": 3,
+      "tags": [
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0031",
+      "question": "《空洞骑士》由哪个团队开发？",
+      "options": [
+        "Team Cherry",
+        "Supergiant Games",
+        "ConcernedApe",
+        "Toby Fox"
+      ],
+      "answer": 0,
+      "explanation": "《空洞骑士》由澳大利亚的三人团队 Team Cherry 开发。",
+      "difficulty": 4,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0032",
+      "question": "《传说之下》（Undertale）的作者是谁？",
+      "options": [
+        "Toby Fox",
+        "Notch",
+        "宫崎英高",
+        "小岛秀夫"
+      ],
+      "answer": 0,
+      "explanation": "《Undertale》由 Toby Fox 独立开发。",
+      "difficulty": 3,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0033",
+      "question": "被称为“马力欧之父”的游戏制作人是谁？",
+      "options": [
+        "宫本茂",
+        "坂口博信",
+        "小岛秀夫",
+        "三上真司"
+      ],
+      "answer": 0,
+      "explanation": "宫本茂是任天堂的灵魂人物，创造了马力欧、塞尔达等系列。",
+      "difficulty": 2,
+      "tags": [
+        "制作人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0034",
+      "question": "《最终幻想》系列初代的制作人是谁？",
+      "options": [
+        "坂口博信",
+        "宫本茂",
+        "堀井雄二",
+        "植松伸夫"
+      ],
+      "answer": 0,
+      "explanation": "坂口博信创作了《最终幻想》初代，被称为“最终幻想之父”。",
+      "difficulty": 4,
+      "tags": [
+        "制作人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0035",
+      "question": "PC 游戏平台 Steam 由哪家公司运营？",
+      "options": [
+        "Valve",
+        "Epic Games",
+        "EA",
+        "育碧"
+      ],
+      "answer": 0,
+      "explanation": "Steam 由 Valve 运营。",
+      "difficulty": 1,
+      "tags": [
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0036",
+      "question": "PlayStation 游戏机的母公司是哪家？",
+      "options": [
+        "索尼",
+        "任天堂",
+        "微软",
+        "世嘉"
+      ],
+      "answer": 0,
+      "explanation": "PlayStation 是索尼（Sony）旗下的游戏品牌。",
+      "difficulty": 1,
+      "tags": [
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0037",
+      "question": "2018 年《英雄联盟》全球总决赛（S8）的冠军是哪支战队？",
+      "options": [
+        "Invictus Gaming（iG）",
+        "Fnatic",
+        "SKT T1",
+        "G2 Esports"
+      ],
+      "answer": 0,
+      "explanation": "LPL 的 iG 在 2018 年 S8 决赛击败 Fnatic 夺冠。",
+      "difficulty": 3,
+      "tags": [
+        "电竞"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0038",
+      "question": "《英雄联盟》著名选手 Faker 长期效力的战队是哪支？",
+      "options": [
+        "T1",
+        "Gen.G",
+        "EDG",
+        "G2"
+      ],
+      "answer": 0,
+      "explanation": "Faker 长期效力于 T1（原 SKT T1）。",
+      "difficulty": 2,
+      "tags": [
+        "电竞"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0039",
+      "question": "游戏类型缩写“FPS”指的是什么？",
+      "options": [
+        "第一人称射击游戏",
+        "快速节奏策略游戏",
+        "免费游玩游戏",
+        "角色扮演游戏"
+      ],
+      "answer": 0,
+      "explanation": "FPS 是 First-Person Shooter 的缩写，即第一人称射击游戏。",
+      "difficulty": 1,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0040",
+      "question": "游戏类型“Roguelike”的核心特点是什么？",
+      "options": [
+        "随机生成的关卡与角色永久死亡",
+        "线性剧情与固定结局",
+        "多人在线对战",
+        "模拟经营与建造"
+      ],
+      "answer": 0,
+      "explanation": "Roguelike 的经典特征是随机生成地牢、永久死亡与高重复可玩性。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0041",
+      "question": "《原神》中，被深渊教团腐化的风魔龙本名是什么？",
+      "options": [
+        "特瓦林",
+        "杜林",
+        "若陀龙王",
+        "那维莱特"
+      ],
+      "answer": 0,
+      "explanation": "蒙德的四风守护之一东风之龙特瓦林被深渊腐化，成为风魔龙。",
+      "difficulty": 2,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0042",
+      "question": "《原神》中的“岩王帝君”是谁？",
+      "options": [
+        "钟离",
+        "温迪",
+        "魈",
+        "雷电将军"
+      ],
+      "answer": 0,
+      "explanation": "岩王帝君即岩神摩拉克斯，在璃月以“钟离”的身份活动。",
+      "difficulty": 2,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0043",
+      "question": "《原神》中，雷电将军的本名是什么？",
+      "options": [
+        "雷电芽衣",
+        "雷电影",
+        "雷电真",
+        "雷泽"
+      ],
+      "answer": 1,
+      "explanation": "雷电将军是雷电影制造的傀儡，影的本名是雷电影。",
+      "difficulty": 3,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0044",
+      "question": "《原神》中，须弥的草神是谁？",
+      "options": [
+        "纳西妲",
+        "妮露",
+        "提纳里",
+        "柯莱"
+      ],
+      "answer": 0,
+      "explanation": "小吉祥草王纳西妲是须弥的草神。",
+      "difficulty": 1,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0045",
+      "question": "《崩坏：星穹铁道》中，临时列车长是谁？",
+      "options": [
+        "三月七",
+        "帕姆",
+        "丹恒",
+        "瓦尔特"
+      ],
+      "answer": 1,
+      "explanation": "帕姆是星穹列车的列车长。",
+      "difficulty": 1,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0046",
+      "question": "《明日方舟》中，玩家（博士）所属的组织是？",
+      "options": [
+        "莱茵生命",
+        "罗德岛",
+        "企鹅物流",
+        "龙门近卫局"
+      ],
+      "answer": 1,
+      "explanation": "罗德岛是《明日方舟》中主角所在的制药公司兼武装组织。",
+      "difficulty": 1,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0047",
+      "question": "《Fate/Grand Order》中，主角的盾兵从者是谁？",
+      "options": [
+        "阿尔托莉雅",
+        "玛修·基列莱特",
+        "贞德",
+        "斯卡哈"
+      ],
+      "answer": 1,
+      "explanation": "玛修·基列莱特是主角的从者，职阶为 Shielder（盾兵）。",
+      "difficulty": 2,
+      "tags": [
+        "FGO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0048",
+      "question": "《绝区零》中，主角兄妹经营的店铺是什么？",
+      "options": [
+        "音像店",
+        "拉面馆",
+        "武器店",
+        "咖啡厅"
+      ],
+      "answer": 0,
+      "explanation": "主角兄妹经营着录像带音像店“Random Play”。",
+      "difficulty": 3,
+      "tags": [
+        "绝区零"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0049",
+      "question": "《原神》中，风神巴巴托斯在蒙德使用的化名是？",
+      "options": [
+        "温迪",
+        "钟离",
+        "枫原万叶",
+        "魈"
+      ],
+      "answer": 0,
+      "explanation": "巴巴托斯以吟游诗人“温迪”的身份活动在蒙德。",
+      "difficulty": 2,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0050",
+      "question": "《原神》中，水神芙宁娜所在的国度是？",
+      "options": [
+        "枫丹",
+        "须弥",
+        "纳塔",
+        "至冬"
+      ],
+      "answer": 0,
+      "explanation": "芙宁娜是枫丹的水神，枫丹以审判与歌剧闻名。",
+      "difficulty": 2,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0051",
+      "question": "《原神》里，与旅行者一同踏上旅途的向导是谁？",
+      "options": [
+        "派蒙",
+        "荧",
+        "空",
+        "温迪"
+      ],
+      "answer": 0,
+      "explanation": "派蒙是旅行者的向导兼伙伴，自称“最好的伙伴”。",
+      "difficulty": 1,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0052",
+      "question": "《原神》中，火元素与水元素相遇会触发哪种反应？",
+      "options": [
+        "蒸发",
+        "融化",
+        "超载",
+        "感电"
+      ],
+      "answer": 0,
+      "explanation": "火+水触发蒸发；火+冰触发融化。",
+      "difficulty": 3,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0053",
+      "question": "《原神》中，蒙德的炼金术士、被可莉称作哥哥的是谁？",
+      "options": [
+        "阿贝多",
+        "迪卢克",
+        "凯亚",
+        "雷泽"
+      ],
+      "answer": 0,
+      "explanation": "阿贝多是西风骑士团首席炼金术士，可莉常叫他“阿贝多哥哥”。",
+      "difficulty": 3,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0054",
+      "question": "《原神》中，璃月“往生堂”的堂主是谁？",
+      "options": [
+        "胡桃",
+        "香菱",
+        "钟离",
+        "行秋"
+      ],
+      "answer": 0,
+      "explanation": "胡桃是往生堂第七十七代堂主。",
+      "difficulty": 2,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0055",
+      "question": "《原神》中，神里绫华的哥哥、社奉行家主是？",
+      "options": [
+        "神里绫人",
+        "枫原万叶",
+        "托马",
+        "荒泷一斗"
+      ],
+      "answer": 0,
+      "explanation": "神里绫人是稻妻社奉行神里家家主，绫华的哥哥。",
+      "difficulty": 3,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0056",
+      "question": "《原神》中，愚人众执行官“公子”的名字是？",
+      "options": [
+        "达达利亚",
+        "阿贝多",
+        "迪卢克",
+        "神里绫人"
+      ],
+      "answer": 0,
+      "explanation": "达达利亚代号“公子”，是愚人众执行官第十一席。",
+      "difficulty": 3,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0057",
+      "question": "《原神》中，璃月七星的“天权星”是谁？",
+      "options": [
+        "凝光",
+        "刻晴",
+        "甘雨",
+        "烟绯"
+      ],
+      "answer": 0,
+      "explanation": "凝光是天权星、群玉阁的主人；刻晴是玉衡星。",
+      "difficulty": 4,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0058",
+      "question": "《原神》中，迪卢克在蒙德经营什么店铺？",
+      "options": [
+        "天使的馈赠",
+        "望舒客栈",
+        "万民堂餐馆",
+        "北国银行"
+      ],
+      "answer": 0,
+      "explanation": "迪卢克是蒙德酒馆“天使的馈赠”的老板。",
+      "difficulty": 4,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0059",
+      "question": "《原神》中，纳塔地区的火神是谁？",
+      "options": [
+        "玛薇卡",
+        "芙宁娜",
+        "纳西妲",
+        "雷电将军"
+      ],
+      "answer": 0,
+      "explanation": "玛薇卡是纳塔的火神。",
+      "difficulty": 4,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0060",
+      "question": "《原神》中，稻妻的“眼狩令”收缴的东西是？",
+      "options": [
+        "神之眼",
+        "摩拉",
+        "神之心",
+        "食材"
+      ],
+      "answer": 0,
+      "explanation": "眼狩令收缴拥有者获得的神之眼。",
+      "difficulty": 3,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0061",
+      "question": "《崩坏：星穹铁道》中，玩家扮演的角色被称为？",
+      "options": [
+        "开拓者",
+        "旅行者",
+        "博士",
+        "漂泊者"
+      ],
+      "answer": 0,
+      "explanation": "玩家在星穹铁道中扮演“开拓者”。",
+      "difficulty": 2,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0062",
+      "question": "《崩坏：星穹铁道》中，星穹列车的领航员是谁？",
+      "options": [
+        "姬子",
+        "三月七",
+        "丹恒",
+        "瓦尔特"
+      ],
+      "answer": 0,
+      "explanation": "姬子是星穹列车的领航员。",
+      "difficulty": 3,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0063",
+      "question": "《崩坏：星穹铁道》中，曾担任仙舟罗浮“剑首”的是谁？",
+      "options": [
+        "镜流",
+        "景元",
+        "彦卿",
+        "刃"
+      ],
+      "answer": 0,
+      "explanation": "镜流是前代剑首，景元是神策将军。",
+      "difficulty": 4,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0064",
+      "question": "《崩坏：星穹铁道》中，卡芙卡、银狼、刃所属的组织是？",
+      "options": [
+        "星核猎手",
+        "黑塔空间站",
+        "星际和平公司",
+        "仙舟联盟"
+      ],
+      "answer": 0,
+      "explanation": "卡芙卡等人是星核猎手成员。",
+      "difficulty": 3,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0065",
+      "question": "《崩坏：星穹铁道》中，乘坐星穹列车的人们被称为？",
+      "options": [
+        "无名客",
+        "星核猎手",
+        "愚人众",
+        "银鬃铁卫"
+      ],
+      "answer": 0,
+      "explanation": "无目的地开拓星海的列车乘客被称为“无名客”。",
+      "difficulty": 4,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0066",
+      "question": "《崩坏：星穹铁道》中，贝洛伯格下层区“地火”的首领是？",
+      "options": [
+        "希儿",
+        "布洛妮娅",
+        "娜塔莎",
+        "虎克"
+      ],
+      "answer": 0,
+      "explanation": "希儿是贝洛伯格下层区“地火”的首领。",
+      "difficulty": 4,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0067",
+      "question": "《崩坏：星穹铁道》中，三月七战斗时使用的武器是？",
+      "options": [
+        "弓",
+        "大剑",
+        "长枪",
+        "书本"
+      ],
+      "answer": 0,
+      "explanation": "三月七使用弓箭作战，属性为冰。",
+      "difficulty": 3,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0068",
+      "question": "《崩坏：星穹铁道》中，砂金所属的机构是？",
+      "options": [
+        "星际和平公司",
+        "黑塔空间站",
+        "星核猎手组织",
+        "仙舟联盟"
+      ],
+      "answer": 0,
+      "explanation": "砂金是星际和平公司战略投资部的主管。",
+      "difficulty": 4,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0069",
+      "question": "《明日方舟》中，罗德岛的公开领袖是谁？",
+      "options": [
+        "阿米娅",
+        "凯尔希",
+        "博士",
+        "陈"
+      ],
+      "answer": 0,
+      "explanation": "阿米娅是罗德岛的公开领袖。",
+      "difficulty": 3,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0070",
+      "question": "《明日方舟》中，与阿米娅一同管理罗德岛的医疗干员、被玩家称为“凯太后”的是？",
+      "options": [
+        "凯尔希",
+        "华法琳",
+        "夜莺",
+        "白面鸮"
+      ],
+      "answer": 0,
+      "explanation": "凯尔希是罗德岛的核心领导者之一。",
+      "difficulty": 2,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0071",
+      "question": "《明日方舟》中，陈在龙门近卫局的身份是？",
+      "options": [
+        "特别督察组组长",
+        "罗德岛精英干员",
+        "整合运动首领",
+        "企鹅物流老板"
+      ],
+      "answer": 0,
+      "explanation": "陈是龙门近卫局特别督察组组长。",
+      "difficulty": 3,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0072",
+      "question": "《明日方舟》中，与罗德岛对立的感染者组织是？",
+      "options": [
+        "整合运动",
+        "黑钢国际",
+        "莱茵生命",
+        "企鹅物流"
+      ],
+      "answer": 0,
+      "explanation": "整合运动是由感染者和对现状不满者组成的武装组织。",
+      "difficulty": 2,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0073",
+      "question": "《明日方舟》中，泰拉大陆上导致感染者诞生的矿物叫？",
+      "options": [
+        "源石",
+        "崩坏能",
+        "大结晶",
+        "以太"
+      ],
+      "answer": 0,
+      "explanation": "源石既是能源，也会导致矿石病。",
+      "difficulty": 2,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0074",
+      "question": "《明日方舟》中，能天使所属的物流公司是？",
+      "options": [
+        "企鹅物流",
+        "莱茵生命",
+        "黑钢国际",
+        "龙门近卫局"
+      ],
+      "answer": 0,
+      "explanation": "能天使是企鹅物流的快递员。",
+      "difficulty": 3,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0075",
+      "question": "《绝区零》中，故事发生的城市叫？",
+      "options": [
+        "新艾利都",
+        "蒙德城",
+        "今州城",
+        "雅利洛-VI"
+      ],
+      "answer": 0,
+      "explanation": "《绝区零》的舞台是新艾利都。",
+      "difficulty": 3,
+      "tags": [
+        "绝区零"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0076",
+      "question": "《绝区零》中，以下哪位不是“狡兔屋”成员？",
+      "options": [
+        "妮可",
+        "安比",
+        "比利",
+        "艾莲"
+      ],
+      "answer": 3,
+      "explanation": "狡兔屋由妮可、安比、比利、猫又组成；艾莲属于维多利亚家政。",
+      "difficulty": 4,
+      "tags": [
+        "绝区零"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0077",
+      "question": "《绝区零》中，主角兄妹的邦布助手叫什么？",
+      "options": [
+        "伊埃斯",
+        "帕姆",
+        "派蒙",
+        "阿米娅"
+      ],
+      "answer": 0,
+      "explanation": "邦布“伊埃斯”（Eous）是主角兄妹的助手。",
+      "difficulty": 4,
+      "tags": [
+        "绝区零"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0078",
+      "question": "《绝区零》中，安比战斗时使用的属性是？",
+      "options": [
+        "电",
+        "火",
+        "冰",
+        "物理"
+      ],
+      "answer": 0,
+      "explanation": "安比是电属性的强攻手，使用单手剑。",
+      "difficulty": 3,
+      "tags": [
+        "绝区零"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0079",
+      "question": "《鸣潮》中，玩家扮演的主角被称为？",
+      "options": [
+        "漂泊者",
+        "旅行者",
+        "开拓者",
+        "博士"
+      ],
+      "answer": 0,
+      "explanation": "《鸣潮》主角是失去记忆的“漂泊者”。",
+      "difficulty": 2,
+      "tags": [
+        "鸣潮"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0080",
+      "question": "《鸣潮》中，陪伴主角的小生物叫什么？",
+      "options": [
+        "阿布",
+        "派蒙",
+        "帕姆",
+        "伊埃斯"
+      ],
+      "answer": 0,
+      "explanation": "阿布是伴随漂泊者的小生物。",
+      "difficulty": 4,
+      "tags": [
+        "鸣潮"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0081",
+      "question": "《鸣潮》中，今汐的身份是？",
+      "options": [
+        "今州令尹",
+        "黑海岸首领",
+        "残星会首领",
+        "研究所所长"
+      ],
+      "answer": 0,
+      "explanation": "今汐是瑝珑今州的令尹。",
+      "difficulty": 4,
+      "tags": [
+        "鸣潮"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0082",
+      "question": "《鸣潮》中，吸收怪物能力后获得的东西叫？",
+      "options": [
+        "声骸",
+        "神之眼",
+        "义体",
+        "源石"
+      ],
+      "answer": 0,
+      "explanation": "击败残象后吸收其能力得到“声骸”。",
+      "difficulty": 3,
+      "tags": [
+        "鸣潮"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0083",
+      "question": "《Fate/Grand Order》中，玩家所在的机构叫什么？",
+      "options": [
+        "迦勒底",
+        "罗德岛",
+        "休伯利安",
+        "血盟骑士团"
+      ],
+      "answer": 0,
+      "explanation": "迦勒底（Chaldea）是观测并守护人理的机构。",
+      "difficulty": 3,
+      "tags": [
+        "FGO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0084",
+      "question": "《FGO》中，御主用来命令从者绝对服从的三划咒印叫？",
+      "options": [
+        "令咒",
+        "圣痕",
+        "契约印",
+        "魔法回路"
+      ],
+      "answer": 0,
+      "explanation": "令咒是御主对从者的绝对命令权，共三划。",
+      "difficulty": 3,
+      "tags": [
+        "FGO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0085",
+      "question": "《FGO》中，迦勒底位于哪里？",
+      "options": [
+        "南极",
+        "月球",
+        "冬木市",
+        "伦敦"
+      ],
+      "answer": 0,
+      "explanation": "迦勒底基地位于南极。",
+      "difficulty": 3,
+      "tags": [
+        "FGO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0086",
+      "question": "《崩坏3》中，琪亚娜等女武神就读的学园是？",
+      "options": [
+        "圣芙蕾雅学园",
+        "阿什福德学园",
+        "伊甸学园",
+        "学园都市"
+      ],
+      "answer": 0,
+      "explanation": "琪亚娜等人就读于圣芙蕾雅学园。",
+      "difficulty": 3,
+      "tags": [
+        "崩坏3"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0087",
+      "question": "《崩坏3》中，主角琪亚娜的姓氏是？",
+      "options": [
+        "卡斯兰娜",
+        "雷电",
+        "扎伊切克",
+        "阿波卡利斯"
+      ],
+      "answer": 0,
+      "explanation": "琪亚娜·卡斯兰娜是卡斯兰娜家族的成员。",
+      "difficulty": 3,
+      "tags": [
+        "崩坏3"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0088",
+      "question": "《碧蓝航线》中，代表企业号的“舰娘”叫什么名字？",
+      "options": [
+        "企业",
+        "贝尔法斯特",
+        "拉菲",
+        "独角兽"
+      ],
+      "answer": 0,
+      "explanation": "“企业”（Enterprise）是白鹰阵营的代表航母。",
+      "difficulty": 2,
+      "tags": [
+        "碧蓝航线"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0089",
+      "question": "《原神》中，旅行者的双子兄妹分别叫空和谁？",
+      "options": [
+        "荧",
+        "娜维娅",
+        "刻晴",
+        "派蒙"
+      ],
+      "answer": 0,
+      "explanation": "《原神》旅行者双子为哥哥空与妹妹荧，开局被天理维系者分开。",
+      "difficulty": 2,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0090",
+      "question": "《原神》中，担任璃月七星秘书的半仙之兽是谁？",
+      "options": [
+        "刻晴",
+        "申鹤",
+        "凝光",
+        "甘雨"
+      ],
+      "answer": 3,
+      "explanation": "甘雨是麒麟与人类混血的半仙兽，担任璃月七星的秘书。",
+      "difficulty": 3,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0091",
+      "question": "《原神》中，守护璃月的护法夜叉、被称作“降魔大圣”的是谁？",
+      "options": [
+        "钟离",
+        "魈",
+        "温迪",
+        "流浪者"
+      ],
+      "answer": 1,
+      "explanation": "魈是璃月的护法夜叉，被称为“降魔大圣”，独自镇守层岩巨渊。",
+      "difficulty": 3,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0092",
+      "question": "《原神》中，来自稻妻的浪人武士、擅长风元素的是谁？",
+      "options": [
+        "枫原万叶",
+        "托马",
+        "荒泷一斗",
+        "神里绫人"
+      ],
+      "answer": 0,
+      "explanation": "枫原万叶是来自稻妻的浪人武士，因眼狩令出逃并协助旅行者。",
+      "difficulty": 3,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0093",
+      "question": "《原神》中，香菱的伙伴、能喷火的生物叫什么？",
+      "options": [
+        "兔兔伯爵",
+        "派蒙",
+        "锅巴",
+        "阿圆"
+      ],
+      "answer": 2,
+      "explanation": "锅巴是香菱的伙伴，原型为灶神马克修斯。",
+      "difficulty": 2,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0094",
+      "question": "《原神》中，璃月不卜庐的采药姑娘、小僵尸是谁？",
+      "options": [
+        "七七",
+        "白术",
+        "烟绯",
+        "瑶瑶"
+      ],
+      "answer": 0,
+      "explanation": "七七是不卜庐的采药姑娘，因仙缘变成小僵尸。",
+      "difficulty": 2,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0095",
+      "question": "《原神》中，枫丹的最高审判官、水龙王是谁？",
+      "options": [
+        "芙宁娜",
+        "莱欧斯利",
+        "那维莱特",
+        "克洛琳德"
+      ],
+      "answer": 2,
+      "explanation": "那维莱特是枫丹最高审判官，真身为水龙王。",
+      "difficulty": 3,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0096",
+      "question": "《原神》中，愚人众执行官“仆人”是谁？",
+      "options": [
+        "罗莎琳",
+        "阿蕾奇诺",
+        "桑多涅",
+        "哥伦比娅"
+      ],
+      "answer": 1,
+      "explanation": "阿蕾奇诺是愚人众执行官第四席“仆人”，掌管壁炉之家。",
+      "difficulty": 4,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0097",
+      "question": "《崩坏：星穹铁道》中，曾是逆熵盟主、如今在星穹列车上的男性角色是谁？",
+      "options": [
+        "瓦尔特·杨",
+        "罗刹（星穹铁道）",
+        "砂金",
+        "丹恒"
+      ],
+      "answer": 0,
+      "explanation": "瓦尔特·杨来自《崩坏3》的逆熵，在星穹列车上继续守望。",
+      "difficulty": 3,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0098",
+      "question": "《崩坏：星穹铁道》中，星穹列车的护卫、寡言青年是谁？",
+      "options": [
+        "刃",
+        "丹恒",
+        "彦卿",
+        "景元"
+      ],
+      "answer": 1,
+      "explanation": "丹恒是星穹列车的护卫，隐藏着与持明龙尊有关的过去。",
+      "difficulty": 2,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0099",
+      "question": "《崩坏：星穹铁道》中，黑塔空间站的主人、天才俱乐部会员是谁？",
+      "options": [
+        "银狼",
+        "阮·梅",
+        "黑塔",
+        "艾丝妲"
+      ],
+      "answer": 2,
+      "explanation": "黑塔是天才俱乐部第83号会员，黑塔空间站以其名字命名。",
+      "difficulty": 3,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0100",
+      "question": "《崩坏：星穹铁道》中，天才俱乐部中研究生命科学、气质温婉的会员是谁？",
+      "options": [
+        "艾丝妲",
+        "黑塔",
+        "翡翠",
+        "阮·梅"
+      ],
+      "answer": 3,
+      "explanation": "阮·梅是天才俱乐部会员，擅长生命科学，曾是模拟宇宙的共同开发者。",
+      "difficulty": 4,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0101",
+      "question": "《崩坏：星穹铁道》中，仙舟罗浮的云骑将军、神君之主是谁？",
+      "options": [
+        "刃",
+        "彦卿",
+        "景元",
+        "符玄"
+      ],
+      "answer": 2,
+      "explanation": "景元是仙舟罗浮的云骑将军，能召唤神君作战。",
+      "difficulty": 3,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0102",
+      "question": "《崩坏：星穹铁道》中，仙舟罗浮太卜司之首是谁？",
+      "options": [
+        "青雀",
+        "符玄",
+        "白露",
+        "桂乃芬"
+      ],
+      "answer": 1,
+      "explanation": "符玄是太卜司之首，擅长占卜与穷观阵。",
+      "difficulty": 3,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0103",
+      "question": "《崩坏：星穹铁道》中，星核猎手里使用言灵、自称能看见命运的女性是谁？",
+      "options": [
+        "知更鸟",
+        "布洛妮娅",
+        "卡芙卡",
+        "银狼"
+      ],
+      "answer": 2,
+      "explanation": "卡芙卡是星核猎手成员，拥有言灵能力，是开拓者早期经历的关键人物。",
+      "difficulty": 3,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0104",
+      "question": "《崩坏：星穹铁道》中，驾驶机甲“萨姆”的少女是谁？",
+      "options": [
+        "黄泉",
+        "流萤",
+        "花火",
+        "知更鸟"
+      ],
+      "answer": 1,
+      "explanation": "流萤是格拉默铁骑的幸存者，可操控机甲萨姆。",
+      "difficulty": 3,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0105",
+      "question": "《明日方舟》中，罗德岛的战术指挥官、玩家扮演的角色是谁？",
+      "options": [
+        "陈",
+        "阿米娅",
+        "博士",
+        "凯尔希"
+      ],
+      "answer": 2,
+      "explanation": "玩家在《明日方舟》中扮演罗德岛的指挥官“博士”。",
+      "difficulty": 1,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0106",
+      "question": "《明日方舟》中，感染者所患的绝症叫什么？",
+      "options": [
+        "结晶病",
+        "黑死病",
+        "源石病",
+        "矿石病"
+      ],
+      "answer": 3,
+      "explanation": "泰拉大陆上的感染者罹患矿石病，体表会长出源石结晶。",
+      "difficulty": 2,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0107",
+      "question": "《明日方舟》中，来自深海猎人阵营的白发干员是谁？",
+      "options": [
+        "安洁莉娜",
+        "斯卡蒂",
+        "幽灵鲨",
+        "歌蕾蒂娅"
+      ],
+      "answer": 1,
+      "explanation": "斯卡蒂是深海猎人，使用巨剑，与深海中的威胁作战。",
+      "difficulty": 3,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0108",
+      "question": "《明日方舟》中，企鹅物流里来自叙拉古、与拉普兰德有旧交的干员是谁？",
+      "options": [
+        "德克萨斯",
+        "空",
+        "能天使",
+        "拉普兰德"
+      ],
+      "answer": 0,
+      "explanation": "德克萨斯是企鹅物流成员，出身叙拉古，与拉普兰德曾有渊源。",
+      "difficulty": 3,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0109",
+      "question": "《明日方舟》中，来自叙拉古、使用双剑的狂气干员是谁？",
+      "options": [
+        "星熊",
+        "德克萨斯",
+        "拉普兰德",
+        "陈"
+      ],
+      "answer": 2,
+      "explanation": "拉普兰德是来自叙拉古的干员，以双剑与狂放性格著称。",
+      "difficulty": 3,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0110",
+      "question": "《明日方舟》中，喀兰贸易的总裁、谢拉格的实际掌权者是谁？",
+      "options": [
+        "崖心",
+        "银灰",
+        "角峰",
+        "初雪"
+      ],
+      "answer": 1,
+      "explanation": "银灰是喀兰贸易总裁，谢拉格的三大家族之一谢拉格家族的领袖。",
+      "difficulty": 3,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0111",
+      "question": "《明日方舟》中，炎国“岁”的碎片之一、擅长锻造的干员是谁？",
+      "options": [
+        "夕",
+        "重岳",
+        "年",
+        "令"
+      ],
+      "answer": 2,
+      "explanation": "年是岁片之一，擅长锻造，性格豪爽，喜欢拍电影。",
+      "difficulty": 4,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0112",
+      "question": "《明日方舟》中，整合运动曾经的领袖是谁？",
+      "options": [
+        "霜星",
+        "爱国者",
+        "塔露拉",
+        "W"
+      ],
+      "answer": 2,
+      "explanation": "塔露拉是整合运动的核心领袖，陈的童年好友。",
+      "difficulty": 3,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0113",
+      "question": "《明日方舟》中，整合运动的干部、被称为“雪怪”的领袖是谁？",
+      "options": [
+        "霜星",
+        "梅菲斯特",
+        "浮士德",
+        "塔露拉"
+      ],
+      "answer": 0,
+      "explanation": "霜星是整合运动干部，领导雪怪小队，与博士有一场雪原对决。",
+      "difficulty": 4,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0114",
+      "question": "《明日方舟》中，莱茵生命前防卫科主任、以盾牌作战的干员是谁？",
+      "options": [
+        "塞雷娅",
+        "伊芙利特",
+        "缪尔赛思",
+        "赫默"
+      ],
+      "answer": 0,
+      "explanation": "塞雷娅曾任莱茵生命防卫科主任，擅长使用盾牌与钙质化作战。",
+      "difficulty": 3,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0115",
+      "question": "《绝区零》中，主角是一对兄妹，哥哥叫哲，妹妹叫什么？",
+      "options": [
+        "妮可",
+        "安比",
+        "雅典娜",
+        "铃"
+      ],
+      "answer": 3,
+      "explanation": "《绝区零》的主角是绳匠兄妹哲与铃，经营录像带店“Random Play”。",
+      "difficulty": 2,
+      "tags": [
+        "绝区零"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0116",
+      "question": "《绝区零》中，狡兔屋的老板是谁？",
+      "options": [
+        "安比·德玛拉",
+        "朱鸢",
+        "猫又",
+        "妮可·德玛拉"
+      ],
+      "answer": 3,
+      "explanation": "妮可·德玛拉是狡兔屋的老板，精明又爱钱。",
+      "difficulty": 2,
+      "tags": [
+        "绝区零"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0117",
+      "question": "《绝区零》中，狡兔屋中以双枪战斗、热爱特摄的机器人是谁？",
+      "options": [
+        "安东",
+        "本",
+        "比利·奇德",
+        "冯·莱卡恩"
+      ],
+      "answer": 2,
+      "explanation": "比利·奇德是狡兔屋的机器人成员，使用双枪，言行像特摄英雄。",
+      "difficulty": 3,
+      "tags": [
+        "绝区零"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0118",
+      "question": "《绝区零》中，维多利亚家政的狼人执事是谁？",
+      "options": [
+        "丽娜（绝区零）",
+        "苍角",
+        "冯·莱卡恩",
+        "艾莲·乔"
+      ],
+      "answer": 2,
+      "explanation": "冯·莱卡恩是维多利亚家政的狼人执事，冷静优雅。",
+      "difficulty": 3,
+      "tags": [
+        "绝区零"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0119",
+      "question": "《绝区零》中，对空洞特别行动部第六课的课长、使用太刀的少女是谁？",
+      "options": [
+        "简（绝区零）",
+        "露西",
+        "朱鸢",
+        "星见雅"
+      ],
+      "answer": 3,
+      "explanation": "星见雅是治安局对空洞特别行动部第六课课长，拥有极强战力。",
+      "difficulty": 3,
+      "tags": [
+        "绝区零"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0120",
+      "question": "《绝区零》中，协助战斗的小型智能机械生物统称为什么？",
+      "options": [
+        "以骸",
+        "机械人偶",
+        "侵蚀体",
+        "邦布"
+      ],
+      "answer": 3,
+      "explanation": "邦布是《绝区零》中常见的小型智能机械，很多可协助探索与战斗。",
+      "difficulty": 2,
+      "tags": [
+        "绝区零"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0121",
+      "question": "《鸣潮》中，今州军的将军是谁？",
+      "options": [
+        "渊武",
+        "相里要",
+        "忌炎",
+        "凌阳"
+      ],
+      "answer": 2,
+      "explanation": "忌炎是今州军的将军，使用长枪作战。",
+      "difficulty": 3,
+      "tags": [
+        "鸣潮"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0122",
+      "question": "《鸣潮》中，与羊玩偶为伴、性格天真的小女孩是谁？",
+      "options": [
+        "白芷",
+        "安可",
+        "维里奈",
+        "秧秧"
+      ],
+      "answer": 1,
+      "explanation": "安可是今州的小女孩，身边总带着会说话的羊玩偶。",
+      "difficulty": 3,
+      "tags": [
+        "鸣潮"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0123",
+      "question": "《鸣潮》中，擅长植物与治疗的学者干员是谁？",
+      "options": [
+        "散华（鸣潮）",
+        "维里奈",
+        "折枝",
+        "白芷"
+      ],
+      "answer": 1,
+      "explanation": "维里奈是植物学家，能使用植物与治疗相关的能力。",
+      "difficulty": 3,
+      "tags": [
+        "鸣潮"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0124",
+      "question": "《鸣潮》中，主角醒来后最先相遇的少女是谁？",
+      "options": [
+        "秧秧",
+        "白芷",
+        "炽霞",
+        "今汐"
+      ],
+      "answer": 0,
+      "explanation": "秧秧是主角在鸣潮故事开始时遇到的第一位少女。",
+      "difficulty": 2,
+      "tags": [
+        "鸣潮"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0125",
+      "question": "《鸣潮》中，已成为今州令尹、掌握岁时之力的是谁？",
+      "options": [
+        "散华",
+        "今汐",
+        "长离",
+        "白芷"
+      ],
+      "answer": 1,
+      "explanation": "今汐是今州令尹，拥有与岁时相关的能力。",
+      "difficulty": 3,
+      "tags": [
+        "鸣潮"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0126",
+      "question": "《鸣潮》中，以画师身份活跃在今州的少女是谁？",
+      "options": [
+        "安可",
+        "折枝",
+        "炽霞",
+        "秧秧"
+      ],
+      "answer": 1,
+      "explanation": "折枝是今州的一位画师，性格安静内向。",
+      "difficulty": 3,
+      "tags": [
+        "鸣潮"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0127",
+      "question": "《Fate/Grand Order》中，玩家扮演的主角御主的默认名字之一是？",
+      "options": [
+        "卫宫士郎",
+        "藤丸立香",
+        "结城理",
+        "岸波白野"
+      ],
+      "answer": 1,
+      "explanation": "FGO 的主角御主为藤丸立香，可选择男性或女性形象。",
+      "difficulty": 3,
+      "tags": [
+        "FGO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0128",
+      "question": "《Fate/Grand Order》中，以 Ruler 职阶登场的法国圣女是谁？",
+      "options": [
+        "阿尔托莉雅",
+        "贞德",
+        "尼禄",
+        "玛尔达"
+      ],
+      "answer": 1,
+      "explanation": "贞德以 Ruler 职阶登场，是迦勒底的重要战力之一。",
+      "difficulty": 3,
+      "tags": [
+        "FGO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0129",
+      "question": "《Fate/Grand Order》第一部最终章的幕后黑手、被称为“人王”的是谁？",
+      "options": [
+        "所罗门",
+        "盖提亚",
+        "安哥拉曼纽",
+        "吉尔伽美什"
+      ],
+      "answer": 1,
+      "explanation": "盖提亚是 FGO 第一部的主要敌人，由所罗门王的遗体/术式诞生。",
+      "difficulty": 4,
+      "tags": [
+        "FGO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0130",
+      "question": "《Fate/Grand Order》中，迦勒底医疗部门负责人、自称“罗马尼”的医生是谁？",
+      "options": [
+        "罗马尼·阿其曼",
+        "达芬奇",
+        "夏洛克·福尔摩斯",
+        "所罗门"
+      ],
+      "answer": 0,
+      "explanation": "罗马尼·阿其曼（罗曼医生）负责迦勒底医疗部门，真实身份为所罗门。",
+      "difficulty": 4,
+      "tags": [
+        "FGO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0131",
+      "question": "《Fate/Grand Order》全称中的“Grand Order”常被译为什么？",
+      "options": [
+        "绝对魔兽战线",
+        "冠位指定",
+        "圣杯战争",
+        "人理烧却"
+      ],
+      "answer": 1,
+      "explanation": "Grand Order 被译作“冠位指定”，是 FGO 世界观中的核心概念之一。",
+      "difficulty": 3,
+      "tags": [
+        "FGO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0132",
+      "question": "《Fate/Grand Order》中，从者的职阶 Saber 通常指什么？",
+      "options": [
+        "枪兵",
+        "骑兵",
+        "魔术师",
+        "剑士"
+      ],
+      "answer": 3,
+      "explanation": "Saber 是剑士职阶，以剑为主要武器的从者。",
+      "difficulty": 2,
+      "tags": [
+        "FGO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0133",
+      "question": "《Fate/Grand Order》中，用于召唤从者的主要付费货币叫什么？",
+      "options": [
+        "青辉石",
+        "星琼",
+        "源石",
+        "圣晶石"
+      ],
+      "answer": 3,
+      "explanation": "圣晶石是 FGO 中用于抽取从者的主要货币。",
+      "difficulty": 2,
+      "tags": [
+        "FGO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0134",
+      "question": "《Fate/Grand Order》中，使用“圣杯”对从者进行转临时主要提升了什么？",
+      "options": [
+        "从者等级上限提升",
+        "宝具伤害倍率提升",
+        "职阶克制效果提升",
+        "羁绊等级上限提升"
+      ],
+      "answer": 0,
+      "explanation": "圣杯转临可以提升从者的等级上限，是重要的养成方式。",
+      "difficulty": 3,
+      "tags": [
+        "FGO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0135",
+      "question": "《崩坏3》中，琪亚娜的挚友、使用太刀的女武神是谁？",
+      "options": [
+        "布洛妮娅",
+        "德丽莎",
+        "雷电芽衣",
+        "符华"
+      ],
+      "answer": 2,
+      "explanation": "雷电芽衣是琪亚娜的挚友，担任圣芙蕾雅学园的女武神。",
+      "difficulty": 2,
+      "tags": [
+        "崩坏3"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0136",
+      "question": "《崩坏3》中，驾驶机甲、被称为“乌拉尔银狼”的女武神是谁？",
+      "options": [
+        "琪亚娜·卡斯兰娜",
+        "德丽莎·阿波卡利斯",
+        "希儿·芙乐艾",
+        "布洛妮娅·扎伊切克"
+      ],
+      "answer": 3,
+      "explanation": "布洛妮娅·扎伊切克来自俄罗斯，被称为乌拉尔银狼，擅长重装作战。",
+      "difficulty": 3,
+      "tags": [
+        "崩坏3"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0137",
+      "question": "《崩坏3》中，圣芙蕾雅学园的学园长、外表像萝莉的是谁？",
+      "options": [
+        "雷电芽衣",
+        "符华（崩坏3等等）",
+        "德丽莎·阿波卡利斯",
+        "琪亚娜·卡斯兰娜"
+      ],
+      "answer": 2,
+      "explanation": "德丽莎·阿波卡利斯是圣芙蕾雅学园的学园长，外表幼小。",
+      "difficulty": 3,
+      "tags": [
+        "崩坏3"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0138",
+      "question": "《崩坏3》中，周期性毁灭人类文明的灾害叫什么？",
+      "options": [
+        "崩坏",
+        "帕弥什",
+        "律者",
+        "源石"
+      ],
+      "answer": 0,
+      "explanation": "崩坏是《崩坏3》中周期性发生的文明灾难，会催生律者。",
+      "difficulty": 2,
+      "tags": [
+        "崩坏3"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0139",
+      "question": "《碧蓝航线》中，重樱阵营的九尾狐航母舰娘是谁？",
+      "options": [
+        "赤城",
+        "瑞鹤",
+        "翔鹤",
+        "加贺"
+      ],
+      "answer": 0,
+      "explanation": "赤城是重樱阵营的航空母舰，拥有九尾狐的外形特征。",
+      "difficulty": 3,
+      "tags": [
+        "碧蓝航线"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0140",
+      "question": "《碧蓝航线》中，与赤城关系密切、同样是重樱航母的舰娘是谁？",
+      "options": [
+        "加贺",
+        "赤城",
+        "瑞鹤",
+        "翔鹤"
+      ],
+      "answer": 0,
+      "explanation": "加贺与赤城同为重樱的航空母舰，经常一起登场。",
+      "difficulty": 3,
+      "tags": [
+        "碧蓝航线"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0141",
+      "question": "《碧蓝航线》中，白鹰阵营、带着兔耳的驱逐舰舰娘是谁？",
+      "options": [
+        "绫波",
+        "拉菲",
+        "标枪",
+        "Z23"
+      ],
+      "answer": 1,
+      "explanation": "拉菲是白鹰阵营的艾伦·M·萨姆纳级驱逐舰，初始舰娘之一。",
+      "difficulty": 3,
+      "tags": [
+        "碧蓝航线"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0142",
+      "question": "《碧蓝航线》中，皇家阵营的轻型航母、常带着独角兽舰装的舰娘是谁？",
+      "options": [
+        "胜利（碧蓝航线）",
+        "可畏",
+        "独角兽",
+        "光辉"
+      ],
+      "answer": 2,
+      "explanation": "独角兽是皇家阵营的航空母舰，舰装造型与名字都带有独角兽元素。",
+      "difficulty": 3,
+      "tags": [
+        "碧蓝航线"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0143",
+      "question": "《碧蓝航线》中，舰娘“高雄”属于哪个阵营？",
+      "options": [
+        "铁血",
+        "白鹰",
+        "重樱",
+        "皇家"
+      ],
+      "answer": 2,
+      "explanation": "高雄是重樱阵营的重巡洋舰，原型为旧日本海军高雄级重巡。",
+      "difficulty": 4,
+      "tags": [
+        "碧蓝航线"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0144",
+      "question": "《蔚蓝档案》中，玩家扮演的老师所属的联邦搜查社团叫什么？",
+      "options": [
+        "风纪委员会",
+        "便利屋68",
+        "游戏开发部",
+        "夏莱"
+      ],
+      "answer": 3,
+      "explanation": "夏莱是联邦搜查社团，老师在这里处理基沃托斯的各种委托。",
+      "difficulty": 2,
+      "tags": [
+        "蔚蓝档案"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0145",
+      "question": "《蔚蓝档案》中，阿拜多斯对策委员会里擅长骑行、性格冷静的少女是谁？",
+      "options": [
+        "黑见芹香",
+        "砂狼白子",
+        "十六夜野宫",
+        "小鸟游星野"
+      ],
+      "answer": 1,
+      "explanation": "砂狼白子是阿拜多斯对策委员会成员，以冷静的行动力和骑行形象著称。",
+      "difficulty": 3,
+      "tags": [
+        "蔚蓝档案"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0146",
+      "question": "《蔚蓝档案》中，阿拜多斯对策委员会的会长、喜欢睡觉的少女是谁？",
+      "options": [
+        "十六夜野宫",
+        "奥空绫音",
+        "砂狼白子",
+        "小鸟游星野"
+      ],
+      "answer": 3,
+      "explanation": "小鸟游星野是阿拜多斯对策委员会会长，外表懒散但实力强大。",
+      "difficulty": 3,
+      "tags": [
+        "蔚蓝档案"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0147",
+      "question": "《蔚蓝档案》中，千年科学学园“研讨会”的会计、精打细算的少女是谁？",
+      "options": [
+        "空崎日奈",
+        "天童爱丽丝",
+        "早濑优香",
+        "花冈柚子"
+      ],
+      "answer": 2,
+      "explanation": "早濑优香是千年科学学园研讨会的会计，负责管账与统筹。",
+      "difficulty": 3,
+      "tags": [
+        "蔚蓝档案"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0148",
+      "question": "《蔚蓝档案》中，便利屋68的社长、憧憬成为大恶党的少女是谁？",
+      "options": [
+        "浅黄睦月",
+        "鬼方佳代子",
+        "陆八魔阿露",
+        "伊草遥香"
+      ],
+      "answer": 2,
+      "explanation": "陆八魔阿露是便利屋68的社长，常常摆出大恶党的架子。",
+      "difficulty": 3,
+      "tags": [
+        "蔚蓝档案"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0149",
+      "question": "《战双帕弥什》中，灰鸦小队的队长是谁？",
+      "options": [
+        "丽芙",
+        "露西亚",
+        "里（战双帕弥什）",
+        "七实"
+      ],
+      "answer": 1,
+      "explanation": "露西亚是灰鸦小队的队长，使用太刀作战。",
+      "difficulty": 3,
+      "tags": [
+        "战双帕弥什"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0150",
+      "question": "《战双帕弥什》中，灰鸦小队里负责治疗、性格温柔的构造体是谁？",
+      "options": [
+        "里",
+        "比安卡",
+        "露西亚",
+        "丽芙"
+      ],
+      "answer": 3,
+      "explanation": "丽芙是灰鸦小队的辅助型构造体，负责治疗与支援。",
+      "difficulty": 3,
+      "tags": [
+        "战双帕弥什"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0151",
+      "question": "《战双帕弥什》中，灰鸦小队里冷静、擅长远程狙击的男性构造体是谁？",
+      "options": [
+        "库洛姆",
+        "万事",
+        "里",
+        "渡边"
+      ],
+      "answer": 2,
+      "explanation": "里是灰鸦小队的进攻型构造体，擅长枪械与精准攻击。",
+      "difficulty": 3,
+      "tags": [
+        "战双帕弥什"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0152",
+      "question": "《战双帕弥什》中，令构造体产生异变的感染病毒叫什么？",
+      "options": [
+        "崩坏",
+        "源石",
+        "帕弥什",
+        "魔阴身"
+      ],
+      "answer": 2,
+      "explanation": "帕弥什病毒是《战双帕弥什》中导致机械与构造体异变的核心灾害。",
+      "difficulty": 2,
+      "tags": [
+        "战双帕弥什"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0153",
+      "question": "《重返未来：1999》中，玩家扮演的“司辰”是谁？",
+      "options": [
+        "星锑",
+        "十四行诗",
+        "维尔汀",
+        "苏芙比"
+      ],
+      "answer": 2,
+      "explanation": "维尔汀是《重返未来：1999》的主角，能够穿越暴雨。",
+      "difficulty": 2,
+      "tags": [
+        "重返未来1999"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0154",
+      "question": "《重返未来：1999》中，维尔汀的助手、隶属于基金会的少女是谁？",
+      "options": [
+        "十四行诗",
+        "星锑",
+        "苏芙比",
+        "玛蒂尔达"
+      ],
+      "answer": 0,
+      "explanation": "十四行诗（Sonetto）是维尔汀的助手，忠实执行基金会的任务。",
+      "difficulty": 3,
+      "tags": [
+        "重返未来1999"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0155",
+      "question": "《重返未来：1999》中，让时代倒退、被称为“倒流”的异常现象叫什么？",
+      "options": [
+        "空洞",
+        "暴雨",
+        "灾蚀",
+        "黑潮"
+      ],
+      "answer": 1,
+      "explanation": "暴雨是《重返未来：1999》的核心设定，会让时间与时代倒退。",
+      "difficulty": 3,
+      "tags": [
+        "重返未来1999"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0156",
+      "question": "《少女前线》中，玩家所指挥的、以枪械为原型的少女们统称为什么？",
+      "options": [
+        "舰娘（少女前线）",
+        "构造体",
+        "干员",
+        "战术人形"
+      ],
+      "answer": 3,
+      "explanation": "《少女前线》中的战术人形是以各式枪械为原型的智能人形。",
+      "difficulty": 2,
+      "tags": [
+        "少女前线"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0157",
+      "question": "《少女前线》中，AR 小队的队长、主角战术人形是谁？",
+      "options": [
+        "M4A1",
+        "M4 SOPMOD II",
+        "AR-15",
+        "M16A1"
+      ],
+      "answer": 0,
+      "explanation": "M4A1 是 AR 小队的队长，也是《少女前线》的核心角色之一。",
+      "difficulty": 3,
+      "tags": [
+        "少女前线"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0158",
+      "question": "《少女前线》中，玩家所属的私人军事承包商叫什么？",
+      "options": [
+        "罗德岛",
+        "空中花园",
+        "铁血工造",
+        "格里芬"
+      ],
+      "answer": 3,
+      "explanation": "格里芬（G&K）是玩家在《少女前线》中效力的私人军事承包商。",
+      "difficulty": 3,
+      "tags": [
+        "少女前线"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0159",
+      "question": "《塞尔达传说》系列中，常穿绿衣的勇者主角是谁？",
+      "options": [
+        "英帕",
+        "林克",
+        "塞尔达",
+        "盖侬"
+      ],
+      "answer": 1,
+      "explanation": "林克是《塞尔达传说》系列的勇者主角，经常与公主塞尔达并肩作战。",
+      "difficulty": 1,
+      "tags": [
+        "塞尔达传说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0160",
+      "question": "《塞尔达传说：时之笛》中，林克用来穿梭时间的乐器是？",
+      "options": [
+        "风之杖",
+        "时之笛",
+        "陶笛",
+        "天空竖琴"
+      ],
+      "answer": 1,
+      "explanation": "《时之笛》中，林克使用时之笛吹奏旋律，在少年与成年之间穿梭。",
+      "difficulty": 3,
+      "tags": [
+        "塞尔达传说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0161",
+      "question": "《塞尔达传说》系列中，海拉鲁王国的公主是谁？",
+      "options": [
+        "英帕（塞尔达传说）",
+        "林克",
+        "玛琳",
+        "塞尔达"
+      ],
+      "answer": 3,
+      "explanation": "塞尔达是海拉鲁王国的公主，系列多部作品的关键人物。",
+      "difficulty": 1,
+      "tags": [
+        "塞尔达传说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0162",
+      "question": "《超级马力欧》系列中，马力欧的双胞胎弟弟是谁？",
+      "options": [
+        "酷霸王",
+        "奇诺比奥",
+        "路易吉",
+        "瓦力欧"
+      ],
+      "answer": 2,
+      "explanation": "路易吉是马力欧的弟弟，常与马力欧一起冒险。",
+      "difficulty": 1,
+      "tags": [
+        "超级马力欧"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0163",
+      "question": "《超级马力欧》系列中，蘑菇王国的居民、顶着蘑菇头的小家伙叫什么？",
+      "options": [
+        "酷霸王",
+        "凯皮（超级马力欧）",
+        "耀西",
+        "奇诺比奥"
+      ],
+      "answer": 3,
+      "explanation": "奇诺比奥（Toad）是蘑菇王国的居民，常协助碧琪公主与马力欧。",
+      "difficulty": 2,
+      "tags": [
+        "超级马力欧"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0164",
+      "question": "《宝可梦》系列中，皮卡丘使用雷之石后会进化成什么？",
+      "options": [
+        "皮丘",
+        "雷丘",
+        "雷伊布",
+        "电击兽"
+      ],
+      "answer": 1,
+      "explanation": "皮卡丘使用雷之石后会进化为雷丘。",
+      "difficulty": 2,
+      "tags": [
+        "宝可梦"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0165",
+      "question": "《宝可梦》关都地区的最初伙伴中，除了妙蛙种子、小火龙，水属性的是谁？",
+      "options": [
+        "皮卡丘",
+        "蚊香蝌蚪",
+        "杰尼龟",
+        "可达鸭"
+      ],
+      "answer": 2,
+      "explanation": "关都地区的三只初始宝可梦为妙蛙种子、小火龙与杰尼龟。",
+      "difficulty": 1,
+      "tags": [
+        "宝可梦"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0166",
+      "question": "《宝可梦》第二世代中，与凤王对应的海之神宝可梦是谁？",
+      "options": [
+        "急冻鸟",
+        "洛奇亚",
+        "盖欧卡",
+        "雷公"
+      ],
+      "answer": 1,
+      "explanation": "洛奇亚是第二世代的传说宝可梦，被视为海之神，与凤王相对。",
+      "difficulty": 3,
+      "tags": [
+        "宝可梦"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0167",
+      "question": "《最终幻想》系列的标志性吉祥物、像大鸟一样的生物叫什么？",
+      "options": [
+        "莫古力",
+        "仙人掌",
+        "陆行鸟",
+        "席德"
+      ],
+      "answer": 2,
+      "explanation": "陆行鸟是《最终幻想》系列最具代表性的吉祥物之一，常作为坐骑。",
+      "difficulty": 2,
+      "tags": [
+        "最终幻想"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0168",
+      "question": "《最终幻想》系列中，头上有绒球、形似小精灵的种族叫什么？",
+      "options": [
+        "陆行鸟",
+        "仙人掌",
+        "莫古力",
+        "冬贝利"
+      ],
+      "answer": 2,
+      "explanation": "莫古力（Moogle）是《最终幻想》系列中头戴绒球的小型种族。",
+      "difficulty": 3,
+      "tags": [
+        "最终幻想"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0169",
+      "question": "《最终幻想7》中，在米德加热闹街区卖花的古代种少女是谁？",
+      "options": [
+        "尤菲·如月（最终幻想）",
+        "艾瑞丝·盖恩斯巴勒",
+        "蒂法·洛克哈特",
+        "扎克斯·菲尔"
+      ],
+      "answer": 1,
+      "explanation": "艾瑞丝·盖恩斯巴勒是《最终幻想7》的女主角之一，在古代种身份与卖花女的生活间挣扎。",
+      "difficulty": 3,
+      "tags": [
+        "最终幻想"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0170",
+      "question": "《女神异闻录5》中，主角一行组成的怪盗组织叫什么？",
+      "options": [
+        "心之怪盗团",
+        "七姊妹学园",
+        "特别课外活动部",
+        "自警团"
+      ],
+      "answer": 0,
+      "explanation": "《女神异闻录5》的主角们以“心之怪盗团”的名义潜入殿堂盗取秘宝。",
+      "difficulty": 2,
+      "tags": [
+        "女神异闻录"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0171",
+      "question": "《女神异闻录》系列中，角色内心的另一个自我被称为？",
+      "options": [
+        "人格面具",
+        "替身能力",
+        "守护灵体",
+        "使魔契约"
+      ],
+      "answer": 0,
+      "explanation": "Persona（人格面具）是《女神异闻录》系列中角色觉醒并使用的能力。",
+      "difficulty": 2,
+      "tags": [
+        "女神异闻录"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0172",
+      "question": "《怪物猎人》系列中，陪伴猎人的猫型随从叫什么？",
+      "options": [
+        "艾露猫",
+        "奇面族",
+        "牙猎犬",
+        "兽缠族"
+      ],
+      "answer": 0,
+      "explanation": "艾露猫是《怪物猎人》系列中猎人的猫型随从，协助采集、战斗与做饭。",
+      "difficulty": 2,
+      "tags": [
+        "怪物猎人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0173",
+      "question": "《怪物猎人》系列中，猎人等级“HR”的英文全称是什么？",
+      "options": [
+        "Hunter Rank",
+        "Hunt Rate 狩猎率",
+        "High Rank 上位",
+        "Hero Rank 英雄等级"
+      ],
+      "answer": 0,
+      "explanation": "HR 是 Hunter Rank（猎人等级）的缩写，代表猎人的成长进度。",
+      "difficulty": 3,
+      "tags": [
+        "怪物猎人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0174",
+      "question": "《生化危机》系列中，S.T.A.R.S. 的女队员、与克里斯并肩作战的是谁？",
+      "options": [
+        "瑞贝卡·钱伯斯",
+        "阿达·王",
+        "克莱尔·雷德菲尔德",
+        "吉尔·瓦伦丁"
+      ],
+      "answer": 3,
+      "explanation": "吉尔·瓦伦丁是 S.T.A.R.S. 阿尔法小队的成员，系列经典女主角之一。",
+      "difficulty": 3,
+      "tags": [
+        "生化危机"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0175",
+      "question": "《生化危机4》的男主角是谁？",
+      "options": [
+        "杰克·穆勒",
+        "伊森·温特斯",
+        "克里斯·雷德菲尔德",
+        "里昂·S·肯尼迪"
+      ],
+      "answer": 3,
+      "explanation": "里昂·S·肯尼迪是《生化危机4》的主角，前往欧洲营救总统女儿阿什莉。",
+      "difficulty": 2,
+      "tags": [
+        "生化危机"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0176",
+      "question": "《鬼泣》系列中，主角但丁的双胞胎哥哥是谁？",
+      "options": [
+        "维吉尔",
+        "斯巴达",
+        "尼禄",
+        "阿卡姆"
+      ],
+      "answer": 0,
+      "explanation": "维吉尔是但丁的双胞胎哥哥，执着于力量，常用阎魔刀。",
+      "difficulty": 3,
+      "tags": [
+        "鬼泣"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0177",
+      "question": "《勇者斗恶龙》系列的吉祥物、蓝色水滴状怪物叫什么？",
+      "options": [
+        "金属王",
+        "波波",
+        "莫古力",
+        "史莱姆"
+      ],
+      "answer": 3,
+      "explanation": "史莱姆是《勇者斗恶龙》系列最具代表性的怪物，也是系列吉祥物。",
+      "difficulty": 1,
+      "tags": [
+        "勇者斗恶龙"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0178",
+      "question": "《勇者斗恶龙》系列的经典作曲家是谁？",
+      "options": [
+        "近藤浩治",
+        "椙山浩一",
+        "光田康典",
+        "植松伸夫"
+      ],
+      "answer": 1,
+      "explanation": "椙山浩一为《勇者斗恶龙》系列创作了大量经典配乐，直到去世前仍负责系列音乐。",
+      "difficulty": 3,
+      "tags": [
+        "勇者斗恶龙"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0179",
+      "question": "《黑神话：悟空》由哪家公司开发？",
+      "options": [
+        "游戏科学",
+        "网易",
+        "米哈游",
+        "完美世界"
+      ],
+      "answer": 0,
+      "explanation": "《黑神话：悟空》由游戏科学（Game Science）开发，是一款国产动作角色扮演游戏。",
+      "difficulty": 2,
+      "tags": [
+        "黑神话悟空"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0180",
+      "question": "《黑神话：悟空》中，玩家扮演的角色被称作什么？",
+      "options": [
+        "斗战胜佛",
+        "六耳猕猴",
+        "天命人",
+        "孙悟空"
+      ],
+      "answer": 2,
+      "explanation": "玩家在《黑神话：悟空》中扮演“天命人”，踏上寻找大圣六根的旅途。",
+      "difficulty": 2,
+      "tags": [
+        "黑神话悟空"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0181",
+      "question": "《黑神话：悟空》的故事取材自哪部中国古典小说？",
+      "options": [
+        "西游记",
+        "封神演义",
+        "聊斋志异",
+        "山海经"
+      ],
+      "answer": 0,
+      "explanation": "《黑神话：悟空》以《西游记》为蓝本进行改编创作。",
+      "difficulty": 1,
+      "tags": [
+        "黑神话悟空"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0182",
+      "question": "《仙剑奇侠传》初代的男主角是谁？",
+      "options": [
+        "云天河",
+        "景天",
+        "南宫煌",
+        "李逍遥"
+      ],
+      "answer": 3,
+      "explanation": "李逍遥是《仙剑奇侠传》初代的主角，从一个客栈小伙计成长为侠客。",
+      "difficulty": 2,
+      "tags": [
+        "仙剑奇侠传"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0183",
+      "question": "《仙剑奇侠传》初代的女主角、女娲后人是？",
+      "options": [
+        "林月如",
+        "赵灵儿",
+        "阿奴",
+        "龙葵"
+      ],
+      "answer": 1,
+      "explanation": "赵灵儿是女娲后人，也是《仙剑奇侠传》初代的女主角。",
+      "difficulty": 2,
+      "tags": [
+        "仙剑奇侠传"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0184",
+      "question": "《艾尔登法环》中，被称为“永恒女王”的存在是谁？",
+      "options": [
+        "菈妮",
+        "拉达冈",
+        "米凯拉",
+        "玛莉卡"
+      ],
+      "answer": 3,
+      "explanation": "玛莉卡是《艾尔登法环》中的永恒女王，黄金律法的核心人物。",
+      "difficulty": 3,
+      "tags": [
+        "艾尔登法环"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0185",
+      "question": "《艾尔登法环》中，玩家可召唤的灵体伙伴统称什么？",
+      "options": [
+        "护符",
+        "圣杯瓶",
+        "卢恩",
+        "骨灰"
+      ],
+      "answer": 3,
+      "explanation": "玩家可以消耗专注值召唤骨灰中的灵体协助战斗。",
+      "difficulty": 3,
+      "tags": [
+        "艾尔登法环"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0186",
+      "question": "《只狼：影逝二度》中，与狼签订契约的御子是谁？",
+      "options": [
+        "永真",
+        "义父",
+        "九郎",
+        "弦一郎"
+      ],
+      "answer": 2,
+      "explanation": "九郎是苇名国的御子，拥有龙胤之力，是狼守护的对象。",
+      "difficulty": 3,
+      "tags": [
+        "只狼"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0187",
+      "question": "《黑暗之魂》系列中，以“赞美太阳”闻名的太阳骑士是谁？",
+      "options": [
+        "亚尔特留斯",
+        "索拉尔",
+        "基亚兰",
+        "翁斯坦"
+      ],
+      "answer": 1,
+      "explanation": "索拉尔（Solaire of Astora）是《黑暗之魂》中的太阳骑士，口头禅是“赞美太阳”。",
+      "difficulty": 4,
+      "tags": [
+        "黑暗之魂"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0188",
+      "question": "《巫师3》中，杰洛特的养女、拥有长者之血的是谁？",
+      "options": [
+        "夏妮",
+        "希里",
+        "特莉丝",
+        "叶奈法"
+      ],
+      "answer": 1,
+      "explanation": "希里雅（Ciri）是杰洛特的养女，拥有长者之血与穿越时空的能力。",
+      "difficulty": 2,
+      "tags": [
+        "巫师3"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0189",
+      "question": "《GTA：圣安地列斯》的男主角是谁？",
+      "options": [
+        "尼科·贝利克",
+        "麦克·迪圣塔",
+        "卡尔·约翰逊",
+        "汤米·维赛迪"
+      ],
+      "answer": 2,
+      "explanation": "卡尔·约翰逊（CJ）是《GTA：圣安地列斯》的主角，回到洛圣都后卷入帮派与家族纷争。",
+      "difficulty": 3,
+      "tags": [
+        "GTA"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0190",
+      "question": "《GTA5》的故事舞台主要位于哪个虚构州？",
+      "options": [
+        "罪恶城（GTA）",
+        "自由城",
+        "新汉诺威",
+        "圣安地列斯"
+      ],
+      "answer": 3,
+      "explanation": "《GTA5》的洛圣都位于虚构的圣安地列斯州，也包含布莱恩县等地区。",
+      "difficulty": 3,
+      "tags": [
+        "GTA"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0191",
+      "question": "《最后生还者》中，护送少女艾莉穿越美国的男主角是谁？",
+      "options": [
+        "乔尔",
+        "大卫",
+        "汤米",
+        "比尔"
+      ],
+      "answer": 0,
+      "explanation": "乔尔受命护送艾莉，两人在旅途中建立了类似父女的羁绊。",
+      "difficulty": 2,
+      "tags": [
+        "最后生还者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0192",
+      "question": "《星之卡比》系列中，粉色圆形的主角叫什么？",
+      "options": [
+        "帝帝帝大王",
+        "瓦豆鲁迪",
+        "卡比",
+        "梅塔 knight"
+      ],
+      "answer": 2,
+      "explanation": "卡比是《星之卡比》系列的主角，外形是粉色的圆球，拥有吸入与复制能力。",
+      "difficulty": 1,
+      "tags": [
+        "星之卡比"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0193",
+      "question": "《银河战士》系列中，身穿能量装甲的女主角是谁？",
+      "options": [
+        "塞尔达（银河战士）",
+        "碧琪公主",
+        "露琪娜",
+        "萨姆斯·阿兰"
+      ],
+      "answer": 3,
+      "explanation": "萨姆斯·阿兰是《银河战士》系列的主角，身穿能量装甲执行任务。",
+      "difficulty": 2,
+      "tags": [
+        "银河战士"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0194",
+      "question": "《火焰纹章：风花雪月》中，故事主要舞台所在的士官学校是？",
+      "options": [
+        "加尔古·玛库大修道院",
+        "托尔兹士官学院",
+        "米德加尔学园（火焰纹章）",
+        "阿卡迪亚学园"
+      ],
+      "answer": 0,
+      "explanation": "《风花雪月》的舞台是加尔古·玛库大修道院，主角在此担任教师。",
+      "difficulty": 3,
+      "tags": [
+        "火焰纹章"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0195",
+      "question": "《异度神剑》初代的男主角是谁？",
+      "options": [
+        "修尔克",
+        "诺亚",
+        "莱克斯",
+        "马修"
+      ],
+      "answer": 0,
+      "explanation": "修尔克是《异度神剑》初代的主角，使用能够预见未来的蒙纳多。",
+      "difficulty": 3,
+      "tags": [
+        "异度神剑"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0196",
+      "question": "《斯普拉遁》系列中，玩家主要用来涂地和攻击的液体是什么？",
+      "options": [
+        "果汁",
+        "泥浆",
+        "油漆",
+        "墨水"
+      ],
+      "answer": 3,
+      "explanation": "《斯普拉遁》中，玩家使用墨汁枪等武器喷射墨水，占地多的一方获胜。",
+      "difficulty": 2,
+      "tags": [
+        "斯普拉遁"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0197",
+      "question": "《集合啦！动物森友会》中，玩家的房屋贷款由谁提供？",
+      "options": [
+        "粒狸",
+        "狸克",
+        "豆狸",
+        "西施惠"
+      ],
+      "answer": 1,
+      "explanation": "狸克（Tom Nook）是《动物森友会》系列中的狸猫商人，为玩家提供房屋贷款。",
+      "difficulty": 2,
+      "tags": [
+        "动物森友会"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0198",
+      "question": "《星之卡比》中，卡比吸入敌人后获得对方能力的机制叫什么？",
+      "options": [
+        "觉醒能力",
+        "复制能力",
+        "合体能力",
+        "吞噬进化"
+      ],
+      "answer": 1,
+      "explanation": "卡比可以吸入敌人并复制其能力，这一机制被称为复制能力。",
+      "difficulty": 2,
+      "tags": [
+        "星之卡比"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0199",
+      "question": "《皮克敏》系列中，跟着欧力马队长行动的植物小人叫什么？",
+      "options": [
+        "小精灵",
+        "皮克敏",
+        "卡比",
+        "奇诺比奥"
+      ],
+      "answer": 1,
+      "explanation": "皮克敏是《皮克敏》系列中生活在星球表面的微小植物生物，听从队长指挥。",
+      "difficulty": 2,
+      "tags": [
+        "皮克敏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0200",
+      "question": "《星际火狐》系列中，驾驶战机的主角狐狸叫什么？",
+      "options": [
+        "名侦探皮卡丘",
+        "索尼克（星际火狐）",
+        "火狐·麦克劳德",
+        "塔尔斯"
+      ],
+      "answer": 2,
+      "explanation": "火狐·麦克劳德（Fox McCloud）是《星际火狐》系列的主角，担任火狐小队的队长。",
+      "difficulty": 3,
+      "tags": [
+        "星际火狐"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0201",
+      "question": "任天堂《森喜刚》系列中，系红领带的大猩猩主角叫什么？",
+      "options": [
+        "森喜刚",
+        "库鲁鲁王",
+        "瓦力欧",
+        "迪迪刚"
+      ],
+      "answer": 0,
+      "explanation": "森喜刚（Donkey Kong，大金刚）是任天堂经典角色，以红领带与大猩猩形象闻名。",
+      "difficulty": 2,
+      "tags": [
+        "森喜刚"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0202",
+      "question": "《街头霸王》系列中，以升龙拳闻名的格斗家主角是谁？",
+      "options": [
+        "肯",
+        "古烈",
+        "春丽",
+        "隆"
+      ],
+      "answer": 3,
+      "explanation": "隆（Ryu）是《街头霸王》系列的主角，以波动拳与升龙拳著称。",
+      "difficulty": 2,
+      "tags": [
+        "街头霸王"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0203",
+      "question": "《街头霸王》系列中，隆的同门宿敌、使用“瞬狱杀”的是谁？",
+      "options": [
+        "肯",
+        "维加",
+        "豪鬼",
+        "沙加特"
+      ],
+      "answer": 2,
+      "explanation": "豪鬼是隆的同门师兄弟与宿敌，以“瞬狱杀”等招式闻名。",
+      "difficulty": 3,
+      "tags": [
+        "街头霸王"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0204",
+      "question": "《洛克人》系列中，制造洛克人的科学家、威利博士的宿敌是谁？",
+      "options": [
+        "莱特博士",
+        "西格玛",
+        "威利博士",
+        "柯萨克博士"
+      ],
+      "answer": 0,
+      "explanation": "莱特博士是洛克人的制造者，与威利博士是宿敌。",
+      "difficulty": 3,
+      "tags": [
+        "洛克人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0205",
+      "question": "《逆转裁判》系列中，辩护律师主角是谁？",
+      "options": [
+        "御剑怜侍",
+        "王泥喜法介",
+        "矢张政志",
+        "成步堂龙一"
+      ],
+      "answer": 3,
+      "explanation": "成步堂龙一是《逆转裁判》系列初代主角，常常在法庭上喊出“异议！”。",
+      "difficulty": 2,
+      "tags": [
+        "逆转裁判"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0206",
+      "question": "《逆转裁判》中，成步堂龙一的助手、灵媒少女是谁？",
+      "options": [
+        "绫里真宵",
+        "绫里千寻",
+        "绫里春美",
+        "宝月茜"
+      ],
+      "answer": 0,
+      "explanation": "绫里真宵是绫里家的灵媒少女，也是成步堂的重要助手。",
+      "difficulty": 3,
+      "tags": [
+        "逆转裁判"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0207",
+      "question": "《鬼泣》系列中，但丁标志性的双枪叫什么名字？",
+      "options": [
+        "叛逆与阎魔",
+        "石榴石与红宝石",
+        "黑檀木与白象牙",
+        "月神与光速"
+      ],
+      "answer": 2,
+      "explanation": "黑檀木与白象牙（Ebony & Ivory）是但丁常用的双枪。",
+      "difficulty": 4,
+      "tags": [
+        "鬼泣"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0208",
+      "question": "《怪物猎人：世界》中，调查团在新大陆的主要据点叫什么？",
+      "options": [
+        "炎火村",
+        "星辰",
+        "月辰",
+        "神火村"
+      ],
+      "answer": 1,
+      "explanation": "《怪物猎人：世界》的据点是“星辰”，冰原扩展则是“月辰”。",
+      "difficulty": 4,
+      "tags": [
+        "怪物猎人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0209",
+      "question": "《怪物猎人》系列中，被称为系列看板怪物、外号“火龙”的飞龙是什么？",
+      "options": [
+        "轰龙",
+        "迅龙",
+        "雌火龙",
+        "雄火龙"
+      ],
+      "answer": 3,
+      "explanation": "雄火龙（Rathalos）是《怪物猎人》系列的看板怪物之一。",
+      "difficulty": 2,
+      "tags": [
+        "怪物猎人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0210",
+      "question": "世嘉（Sega）的吉祥物、蓝色刺猬叫什么？",
+      "options": [
+        "蛋头博士",
+        "索尼克",
+        "纳克鲁斯",
+        "塔尔斯"
+      ],
+      "answer": 1,
+      "explanation": "索尼克（Sonic）是世嘉的吉祥物，以高速奔跑的蓝色刺猬形象著称。",
+      "difficulty": 1,
+      "tags": [
+        "索尼克"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0211",
+      "question": "《索尼克》系列中，索尼克的双尾狐狸搭档是谁？",
+      "options": [
+        "塔尔斯",
+        "纳克鲁斯",
+        "艾咪",
+        "夏特"
+      ],
+      "answer": 0,
+      "explanation": "塔尔斯（Tails）是索尼克的双尾狐狸搭档，能飞行并协助发明。",
+      "difficulty": 3,
+      "tags": [
+        "索尼克"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0212",
+      "question": "《如龙》系列中，被称为“堂岛之龙”的主角是谁？",
+      "options": [
+        "桐生一马",
+        "春日一番",
+        "真岛吾朗",
+        "锦山彰"
+      ],
+      "answer": 0,
+      "explanation": "桐生一马是《如龙》系列长期的主角，被称为“堂岛之龙”。",
+      "difficulty": 2,
+      "tags": [
+        "如龙"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0213",
+      "question": "《女神异闻录5》中，主角作为怪盗活动时的代号是什么？",
+      "options": [
+        "Panther",
+        "Joker",
+        "Fox",
+        "Skull"
+      ],
+      "answer": 1,
+      "explanation": "《女神异闻录5》的主角怪盗代号为 Joker。",
+      "difficulty": 3,
+      "tags": [
+        "女神异闻录"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0214",
+      "question": "《女神异闻录5》中，扭曲的潜意识世界被称为什么？",
+      "options": [
+        "常世",
+        "塔尔塔罗斯",
+        "殿堂",
+        "影时间"
+      ],
+      "answer": 2,
+      "explanation": "《女神异闻录5》中，人们扭曲的认知会形成“殿堂”，怪盗团潜入其中盗取秘宝。",
+      "difficulty": 3,
+      "tags": [
+        "女神异闻录"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0215",
+      "question": "《王国之心》系列的主角是谁？",
+      "options": [
+        "索拉",
+        "利库",
+        "艾克塞拉",
+        "洛克萨斯"
+      ],
+      "answer": 0,
+      "explanation": "索拉（Sora）是《王国之心》系列的主角，使用钥匙刃战斗。",
+      "difficulty": 2,
+      "tags": [
+        "王国之心"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0216",
+      "question": "《王国之心》系列中，索拉使用的标志性武器是什么？",
+      "options": [
+        "钥匙刃",
+        "破坏剑",
+        "圣剑",
+        "大师之剑"
+      ],
+      "answer": 0,
+      "explanation": "钥匙刃（Keyblade）是《王国之心》系列中索拉的主要武器。",
+      "difficulty": 2,
+      "tags": [
+        "王国之心"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0217",
+      "question": "《尼尔：机械纪元》中，代号为“寄叶二号 B 型”的主角是谁？",
+      "options": [
+        "2B",
+        "9S",
+        "司令官",
+        "A2"
+      ],
+      "answer": 0,
+      "explanation": "2B 是《尼尔：机械纪元》的主要角色，全称为寄叶二号 B 型。",
+      "difficulty": 2,
+      "tags": [
+        "尼尔"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0218",
+      "question": "《尼尔：机械纪元》中，与 2B 搭档的少年寄叶机体是谁？",
+      "options": [
+        "9S",
+        "6O",
+        "A2",
+        "21O"
+      ],
+      "answer": 0,
+      "explanation": "9S 是与 2B 搭档的寄叶 Scanner 型号机体，擅长黑客入侵。",
+      "difficulty": 3,
+      "tags": [
+        "尼尔"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0219",
+      "question": "《最终幻想7》中，蒂法在米德加经营的酒吧叫什么？",
+      "options": [
+        "第七天堂",
+        "天使的馈赠",
+        "第七区酒馆",
+        "米德加酒吧"
+      ],
+      "answer": 0,
+      "explanation": "蒂法在米德加七号街经营酒吧“第七天堂”，也是雪崩组织的据点。",
+      "difficulty": 3,
+      "tags": [
+        "最终幻想"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0220",
+      "question": "《战神》系列中，被称为“斯巴达之魂”的主角是谁？",
+      "options": [
+        "巴德尔",
+        "奎托斯",
+        "阿特柔斯",
+        "密米尔"
+      ],
+      "answer": 1,
+      "explanation": "奎托斯（Kratos）是《战神》系列的主角，被称为斯巴达之魂。",
+      "difficulty": 2,
+      "tags": [
+        "战神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0221",
+      "question": "《战神》（2018）中，奎托斯的儿子是谁？",
+      "options": [
+        "巴德尔",
+        "阿特柔斯",
+        "弗雷（战神）",
+        "提尔"
+      ],
+      "answer": 1,
+      "explanation": "阿特柔斯是奎托斯的儿子，在旅程中逐渐成长。",
+      "difficulty": 2,
+      "tags": [
+        "战神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0222",
+      "question": "《神秘海域》系列中，寻宝猎人男主角是谁？",
+      "options": [
+        "艾迪·拉贾",
+        "内森·德雷克",
+        "山姆·德雷克",
+        "苏利文"
+      ],
+      "answer": 1,
+      "explanation": "内森·德雷克是《神秘海域》系列的主角，以寻宝冒险闻名。",
+      "difficulty": 2,
+      "tags": [
+        "神秘海域"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0223",
+      "question": "《最后生还者 第二部》中，与艾莉对立的另一位可操作主角是谁？",
+      "options": [
+        "诺拉",
+        "黛娜",
+        "蒂娜",
+        "艾比"
+      ],
+      "answer": 3,
+      "explanation": "艾比是《最后生还者 第二部》的另一位主角，与艾莉的复仇线交织。",
+      "difficulty": 3,
+      "tags": [
+        "最后生还者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0224",
+      "question": "《漫威蜘蛛侠：迈尔斯·莫拉莱斯》中，接过蜘蛛侠身份的少年是谁？",
+      "options": [
+        "本·帕克（漫威蜘蛛侠）",
+        "彼得·帕克",
+        "迈尔斯·莫拉莱斯",
+        "哈里·奥斯本"
+      ],
+      "answer": 2,
+      "explanation": "迈尔斯·莫拉莱斯是彼得·帕克的好友，后来也获得了蜘蛛能力。",
+      "difficulty": 2,
+      "tags": [
+        "漫威蜘蛛侠"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0225",
+      "question": "《地平线》系列中，生活在机械兽世界、擅长弓箭的女主角是谁？",
+      "options": [
+        "蒂娜（地平线）",
+        "埃洛伊",
+        "艾莉",
+        "劳拉"
+      ],
+      "answer": 1,
+      "explanation": "埃洛伊（Aloy）是《地平线》系列的女主角，用弓箭与机械兽战斗。",
+      "difficulty": 2,
+      "tags": [
+        "地平线"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0226",
+      "question": "《对马岛之魂》的男主角是谁？",
+      "options": [
+        "石川",
+        "赫通汗",
+        "境井仁",
+        "志村"
+      ],
+      "answer": 2,
+      "explanation": "境井仁是《对马岛之魂》的主角，在对马岛抵抗蒙古军。",
+      "difficulty": 2,
+      "tags": [
+        "对马岛之魂"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0227",
+      "question": "《瑞奇与叮当》系列中，主角瑞奇的机器人搭档是谁？",
+      "options": [
+        "克拉克",
+        "叮当",
+        "尼可",
+        "小机器人"
+      ],
+      "answer": 1,
+      "explanation": "叮当是瑞奇的机器人搭档，常背在瑞奇背上协助战斗与解谜。",
+      "difficulty": 2,
+      "tags": [
+        "瑞奇与叮当"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0228",
+      "question": "索尼旗下《GT赛车》（Gran Turismo）系列由哪家工作室开发？",
+      "options": [
+        "Guerrilla Games（GT赛车）",
+        "Criterion Games",
+        "Turn 10 Studios",
+        "Polyphony Digital"
+      ],
+      "answer": 3,
+      "explanation": "《GT赛车》系列由索尼旗下的 Polyphony Digital 开发。",
+      "difficulty": 3,
+      "tags": [
+        "GT赛车"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0229",
+      "question": "《光环》系列中，身穿绿色盔甲的超级战士是谁？",
+      "options": [
+        "神风烈士",
+        "士官长",
+        "米兰达舰长",
+        "约翰逊中士"
+      ],
+      "answer": 1,
+      "explanation": "士官长（Master Chief）是《光环》系列的核心角色，身穿雷神锤盔甲。",
+      "difficulty": 2,
+      "tags": [
+        "光环"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0230",
+      "question": "《光环》系列中，士官长的 AI 同伴是谁？",
+      "options": [
+        "科塔娜",
+        "343 罪恶火花",
+        "阿崔奥克斯",
+        "艾丽莎"
+      ],
+      "answer": 0,
+      "explanation": "科塔娜（Cortana）是士官长的重要 AI 同伴，贯穿系列多部作品。",
+      "difficulty": 2,
+      "tags": [
+        "光环"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0231",
+      "question": "《战争机器》系列中，主角是谁？",
+      "options": [
+        "多姆（战争机器）",
+        "贝尔德",
+        "科尔",
+        "马库斯·菲尼克斯"
+      ],
+      "answer": 3,
+      "explanation": "马库斯·菲尼克斯是《战争机器》系列的主角，维安政府联盟的士兵。",
+      "difficulty": 2,
+      "tags": [
+        "战争机器"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0232",
+      "question": "《极限竞速》（Forza Motorsport）系列由哪家工作室开发？",
+      "options": [
+        "Criterion Games",
+        "Polyphony Digital",
+        "Playground Games",
+        "Turn 10 Studios"
+      ],
+      "answer": 3,
+      "explanation": "《极限竞速》正传由 Turn 10 Studios 开发，开放世界外传《地平线》由 Playground Games 开发。",
+      "difficulty": 3,
+      "tags": [
+        "极限竞速"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0233",
+      "question": "《上古卷轴5：天际》中，拥有龙裔之血的玩家角色被称作什么？",
+      "options": [
+        "龙裔",
+        "刀锋战士",
+        "抓根宝",
+        "灰胡子"
+      ],
+      "answer": 0,
+      "explanation": "《上古卷轴5》中，玩家扮演的囚犯被揭示为“龙裔”（Dragonborn）。",
+      "difficulty": 2,
+      "tags": [
+        "上古卷轴"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0234",
+      "question": "《辐射》系列中，玩家常从哪类地下设施中走到地表？",
+      "options": [
+        "地铁站",
+        "避难所",
+        "实验室",
+        "矿井"
+      ],
+      "answer": 1,
+      "explanation": "《辐射》系列中，避难所（Vault）是核战前建造的封闭地下设施，玩家常从避难所出发。",
+      "difficulty": 2,
+      "tags": [
+        "辐射"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0235",
+      "question": "《毁灭战士》系列中，以狂暴火力消灭恶魔的主角被称为？",
+      "options": [
+        "士官长（毁灭战士）",
+        "毁灭战士",
+        "奎托斯",
+        "阿诺德"
+      ],
+      "answer": 1,
+      "explanation": "毁灭战士（Doom Slayer）是《毁灭战士》系列的主角，以对抗地狱恶魔闻名。",
+      "difficulty": 2,
+      "tags": [
+        "毁灭战士"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0236",
+      "question": "《英雄联盟》召唤师峡谷中，双方兵线主要分为几条路？",
+      "options": [
+        "4 条",
+        "5 条",
+        "2 条",
+        "3 条"
+      ],
+      "answer": 3,
+      "explanation": "召唤师峡谷有三条主要兵线：上路、中路、下路，另有野区。",
+      "difficulty": 1,
+      "tags": [
+        "英雄联盟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0237",
+      "question": "《英雄联盟》中，称号为“德玛西亚之力”的英雄是谁？",
+      "options": [
+        "嘉文四世",
+        "拉克丝",
+        "赵信",
+        "盖伦"
+      ],
+      "answer": 3,
+      "explanation": "盖伦是德玛西亚的战士，称号为“德玛西亚之力”。",
+      "difficulty": 2,
+      "tags": [
+        "英雄联盟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0238",
+      "question": "《英雄联盟》中，称号为“暗裔剑魔”的英雄是谁？",
+      "options": [
+        "亚托克斯",
+        "亚索（英雄联盟）",
+        "永恩",
+        "锐雯"
+      ],
+      "answer": 0,
+      "explanation": "亚托克斯是暗裔剑魔，使用巨剑作战。",
+      "difficulty": 3,
+      "tags": [
+        "英雄联盟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0239",
+      "question": "《DOTA2》中，双方最终要摧毁的基地核心建筑叫什么？",
+      "options": [
+        "水晶枢纽",
+        "遗迹",
+        "王座",
+        "核心"
+      ],
+      "answer": 1,
+      "explanation": "《DOTA2》中，天辉与夜魇的基地核心建筑称为“遗迹”（Ancient）。",
+      "difficulty": 3,
+      "tags": [
+        "DOTA2"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0240",
+      "question": "《反恐精英》系列中，反恐精英一方的英文缩写是什么？",
+      "options": [
+        "CS",
+        "SWAT",
+        "CT",
+        "T"
+      ],
+      "answer": 2,
+      "explanation": "反恐精英一方常缩写为 CT（Counter-Terrorist），恐怖分子一方缩写为 T。",
+      "difficulty": 2,
+      "tags": [
+        "反恐精英"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0241",
+      "question": "《守望先锋》中，挥舞火箭重锤的重装英雄是谁？",
+      "options": [
+        "莱因哈特",
+        "温斯顿",
+        "查莉娅",
+        "D.Va"
+      ],
+      "answer": 0,
+      "explanation": "莱因哈特是《守望先锋》的重装英雄，使用火箭重锤与屏障力场。",
+      "difficulty": 2,
+      "tags": [
+        "守望先锋"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0242",
+      "question": "《魔兽世界》中，部落阵营的主城是哪里？",
+      "options": [
+        "达纳苏斯",
+        "暴风城",
+        "铁炉堡",
+        "奥格瑞玛"
+      ],
+      "answer": 3,
+      "explanation": "奥格瑞玛是《魔兽世界》中部落阵营的主城，位于杜隆塔尔。",
+      "difficulty": 2,
+      "tags": [
+        "魔兽世界"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0243",
+      "question": "《魔兽世界》中，巫妖王阿尔萨斯使用的符文剑叫什么？",
+      "options": [
+        "霜之哀伤",
+        "雷霆之怒",
+        "灰烬使者",
+        "萨弗拉斯"
+      ],
+      "answer": 0,
+      "explanation": "霜之哀伤（Frostmourne）是巫妖王阿尔萨斯的武器。",
+      "difficulty": 2,
+      "tags": [
+        "魔兽世界"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0244",
+      "question": "《星际争霸》系列中，人类阵营的英文名称是什么？",
+      "options": [
+        "Xel'Naga",
+        "Terran",
+        "Zerg",
+        "Protoss"
+      ],
+      "answer": 1,
+      "explanation": "《星际争霸》三大种族为人族 Terran、虫族 Zerg、神族 Protoss。",
+      "difficulty": 2,
+      "tags": [
+        "星际争霸"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0245",
+      "question": "《炉石传说》中，英雄技能通常消耗多少点法力水晶？",
+      "options": [
+        "5 点",
+        "2 点",
+        "3 点",
+        "1 点"
+      ],
+      "answer": 1,
+      "explanation": "《炉石传说》中，英雄技能通常消耗 2 点法力水晶，每回合可使用一次。",
+      "difficulty": 2,
+      "tags": [
+        "炉石传说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0246",
+      "question": "国产单机游戏《古剑奇谭》系列由哪家公司开发？",
+      "options": [
+        "软星科技",
+        "大宇资讯",
+        "上海烛龙",
+        "河洛工作室"
+      ],
+      "answer": 2,
+      "explanation": "《古剑奇谭》系列由上海烛龙开发，初代由工长君担任监制。",
+      "difficulty": 3,
+      "tags": [
+        "古剑奇谭"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0247",
+      "question": "国产游戏《轩辕剑》系列由哪家公司开发？",
+      "options": [
+        "河洛工作室",
+        "上海烛龙",
+        "软星科技",
+        "大宇资讯"
+      ],
+      "answer": 3,
+      "explanation": "《轩辕剑》系列由大宇资讯开发，与《仙剑奇侠传》同属大宇旗下经典系列。",
+      "difficulty": 3,
+      "tags": [
+        "轩辕剑"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0248",
+      "question": "国产武侠游戏《太吾绘卷》由哪个工作室开发？",
+      "options": [
+        "螺舟工作室",
+        "鬼谷工作室",
+        "烂泥游戏",
+        "柚子猫工作室"
+      ],
+      "answer": 0,
+      "explanation": "《太吾绘卷》由螺舟工作室（ConchShip Games）开发，以高自由度武侠世界为特色。",
+      "difficulty": 3,
+      "tags": [
+        "太吾绘卷"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0249",
+      "question": "科幻建造游戏《戴森球计划》由哪个团队开发？",
+      "options": [
+        "TipsWorks",
+        "螺舟工作室",
+        "柚子猫工作室",
+        "鬼谷工作室"
+      ],
+      "answer": 2,
+      "explanation": "《戴森球计划》由柚子猫工作室（Youthcat Studio）开发。",
+      "difficulty": 3,
+      "tags": [
+        "戴森球计划"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0250",
+      "question": "修仙游戏《鬼谷八荒》由哪个团队开发？",
+      "options": [
+        "TipsWorks",
+        "鬼谷工作室",
+        "螺舟工作室",
+        "柚子猫工作室"
+      ],
+      "answer": 1,
+      "explanation": "《鬼谷八荒》由鬼谷工作室开发，以修仙世界与随机事件为特色。",
+      "difficulty": 3,
+      "tags": [
+        "鬼谷八荒"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0251",
+      "question": "国产动作游戏《帕斯卡契约》由哪个团队开发？",
+      "options": [
+        "游戏科学（帕斯卡契约）",
+        "TipsWorks",
+        "柚子猫工作室",
+        "上海烛龙"
+      ],
+      "answer": 1,
+      "explanation": "《帕斯卡契约》由 TipsWorks 开发，是一款移动端硬核动作角色扮演游戏。",
+      "difficulty": 3,
+      "tags": [
+        "帕斯卡契约"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0252",
+      "question": "《古剑奇谭三》的男主角是谁？",
+      "options": [
+        "百里屠苏",
+        "风晴雪",
+        "乐无异",
+        "北洛"
+      ],
+      "answer": 3,
+      "explanation": "北洛是《古剑奇谭三》的男主角，前往人界与各界势力周旋。",
+      "difficulty": 3,
+      "tags": [
+        "古剑奇谭"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0253",
+      "question": "《刺客信条》系列中，玩家通过哪台机器读取祖先的记忆？",
+      "options": [
+        "Animus",
+        "时间机器",
+        "Virtual Boy",
+        "神经连接装置"
+      ],
+      "answer": 0,
+      "explanation": "Animus 是《刺客信条》系列中用于读取使用者祖先记忆的机器。",
+      "difficulty": 2,
+      "tags": [
+        "刺客信条"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0254",
+      "question": "《古墓丽影》系列的女主角是哪位探险家？",
+      "options": [
+        "艾莲娜·费舍尔",
+        "劳拉·克劳馥",
+        "蒂法·洛克哈特",
+        "艾达·王"
+      ],
+      "answer": 1,
+      "explanation": "劳拉·克劳馥是《古墓丽影》系列的女主角，以探险与解谜闻名。",
+      "difficulty": 2,
+      "tags": [
+        "古墓丽影"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0255",
+      "question": "《赛博朋克2077》中，由基努·里维斯饰演的摇滚歌手是谁？",
+      "options": [
+        "杰克·威尔斯",
+        "德克斯特·德肖恩",
+        "罗格",
+        "强尼·银手"
+      ],
+      "answer": 3,
+      "explanation": "强尼·银手是《赛博朋克2077》中由基努·里维斯饰演的角色。",
+      "difficulty": 2,
+      "tags": [
+        "赛博朋克2077"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0256",
+      "question": "《死亡搁浅》中，以送快递连接美国的男主角是谁？",
+      "options": [
+        "希格斯",
+        "硬汉（死亡搁浅等等）",
+        "山姆·波特·布里吉斯",
+        "克里夫"
+      ],
+      "answer": 2,
+      "explanation": "山姆·波特·布里吉斯是《死亡搁浅》的主角，通过送货重建美国网络。",
+      "difficulty": 3,
+      "tags": [
+        "死亡搁浅"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0257",
+      "question": "任天堂在创立初期主要经营哪种纸牌产品？",
+      "options": [
+        "扑克",
+        "花札",
+        "UNO牌",
+        "塔罗牌"
+      ],
+      "answer": 1,
+      "explanation": "任天堂于 1889 年创立，最初以制作和销售日本传统花札纸牌起家。",
+      "difficulty": 4,
+      "tags": [
+        "厂商",
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0258",
+      "question": "任天堂的总部位于日本哪座城市？",
+      "options": [
+        "东京",
+        "名古屋",
+        "京都",
+        "大阪"
+      ],
+      "answer": 2,
+      "explanation": "任天堂总部位于日本京都，长期在京都发展。",
+      "difficulty": 3,
+      "tags": [
+        "厂商"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0259",
+      "question": "经典家庭游戏机“红白机”的正式名称是什么？",
+      "options": [
+        "Family Computer",
+        "Super Famicom",
+        "Nintendo Entertainment System",
+        "Game & Watch"
+      ],
+      "answer": 0,
+      "explanation": "红白机是任天堂 Family Computer（FC）的俗称，其海外版为 NES。",
+      "difficulty": 3,
+      "tags": [
+        "平台",
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0260",
+      "question": "任天堂经典掌机 Game Boy 的主要设计者是谁？",
+      "options": [
+        "山内溥（游戏制作人）",
+        "横井军平",
+        "岩田聪",
+        "宫本茂"
+      ],
+      "answer": 1,
+      "explanation": "横井军平是任天堂早期重要开发者，主导设计了 Game Boy 与 Ultra Hand 等产品。",
+      "difficulty": 4,
+      "tags": [
+        "制作人",
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0261",
+      "question": "索尼初代 PlayStation 主机发售于哪一年？",
+      "options": [
+        "1998 年",
+        "1990 年",
+        "1996 年",
+        "1994 年"
+      ],
+      "answer": 3,
+      "explanation": "初代 PlayStation 于 1994 年 12 月 3 日在日本发售。",
+      "difficulty": 3,
+      "tags": [
+        "平台",
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0262",
+      "question": "Xbox 游戏机品牌是哪家公司推出的？",
+      "options": [
+        "世嘉",
+        "索尼",
+        "微软",
+        "任天堂"
+      ],
+      "answer": 2,
+      "explanation": "Xbox 是微软于 2001 年推出的游戏主机品牌。",
+      "difficulty": 1,
+      "tags": [
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0263",
+      "question": "世嘉（Sega）推出的 16 位家用游戏机叫什么？",
+      "options": [
+        "Saturn（游戏平台）",
+        "Mega Drive",
+        "Game Gear",
+        "Dreamcast"
+      ],
+      "answer": 1,
+      "explanation": "Mega Drive（MD，北美称 Genesis）是世嘉于 1988 年推出的 16 位家用主机。",
+      "difficulty": 3,
+      "tags": [
+        "平台",
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0264",
+      "question": "世嘉在 1998 年推出的最后一款家用游戏机是？",
+      "options": [
+        "Saturn",
+        "Dreamcast",
+        "Game Gear",
+        "Mega Drive"
+      ],
+      "answer": 1,
+      "explanation": "Dreamcast 是世嘉推出的最后一款家用主机，于 1998 年在日本发售。",
+      "difficulty": 3,
+      "tags": [
+        "平台",
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0265",
+      "question": "经典街机游戏《太空侵略者》（Space Invaders）由哪家公司推出？",
+      "options": [
+        "Konami",
+        "Taito",
+        "Atari",
+        "Namco"
+      ],
+      "answer": 1,
+      "explanation": "《太空侵略者》是 Taito 于 1978 年推出的街机射击游戏，掀起了街机热潮。",
+      "difficulty": 4,
+      "tags": [
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0266",
+      "question": "1983 年北美游戏市场因大量粗制滥造游戏而崩溃的事件被称为什么？",
+      "options": [
+        "电子游戏寒冬",
+        "雅达利冲击",
+        "街机大衰退",
+        "红白机革命"
+      ],
+      "answer": 1,
+      "explanation": "1983 年北美电子游戏业因质量问题与市场饱和发生大崩溃，常被称为“雅达利冲击”。",
+      "difficulty": 4,
+      "tags": [
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0267",
+      "question": "被誉为“游戏界奥斯卡”的颁奖典礼 TGA 全称是什么？",
+      "options": [
+        "Tokyo Game Awards",
+        "The Game Awards",
+        "The Global Arcade",
+        "Video Game Awards"
+      ],
+      "answer": 1,
+      "explanation": "TGA 全称 The Game Awards，每年评选年度游戏与各奖项。",
+      "difficulty": 2,
+      "tags": [
+        "游戏史",
+        "电竞"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0268",
+      "question": "每年在千叶幕张展览中心举办的日本大型游戏展会是？",
+      "options": [
+        "E3",
+        "科隆游戏展",
+        "ChinaJoy",
+        "东京电玩展"
+      ],
+      "answer": 3,
+      "explanation": "东京电玩展（Tokyo Game Show，TGS）是日本每年举办的大型游戏展会。",
+      "difficulty": 2,
+      "tags": [
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0269",
+      "question": "美国 E3 游戏展的全称是什么？",
+      "options": [
+        "Electronic Arts Expo",
+        "Electronic Experience Expo",
+        "Electronic Entertainment Expo",
+        "Entertainment & Electronics Expo"
+      ],
+      "answer": 2,
+      "explanation": "E3 是 Electronic Entertainment Expo 的缩写，曾在洛杉矶等地举办。",
+      "difficulty": 3,
+      "tags": [
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0270",
+      "question": "Valve 除了运营 Steam，还开发了哪款经典战术射击系列？",
+      "options": [
+        "Call of Duty",
+        "Halo（游戏公司等等等等）",
+        "Counter-Strike",
+        "Battlefield"
+      ],
+      "answer": 2,
+      "explanation": "《反恐精英》（Counter-Strike）最初是 Valve 收购并持续运营的经典战术射击系列。",
+      "difficulty": 2,
+      "tags": [
+        "厂商",
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0271",
+      "question": "《堡垒之夜》与虚幻引擎由哪家公司开发？",
+      "options": [
+        "Riot Games",
+        "Epic Games",
+        "Unity Technologies",
+        "Valve"
+      ],
+      "answer": 1,
+      "explanation": "Epic Games 开发了虚幻引擎（Unreal Engine）与《堡垒之夜》。",
+      "difficulty": 2,
+      "tags": [
+        "厂商"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0272",
+      "question": "全球大型游戏直播平台 Twitch 属于哪家公司？",
+      "options": [
+        "Amazon",
+        "Microsoft",
+        "Google",
+        "Tencent"
+      ],
+      "answer": 0,
+      "explanation": "Twitch 于 2014 年被 Amazon 收购，是海外主流的游戏直播平台。",
+      "difficulty": 2,
+      "tags": [
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0273",
+      "question": "任天堂在 2017 年推出的家用/掌机混合主机是？",
+      "options": [
+        "Nintendo Switch",
+        "Wii U",
+        "Nintendo 3DS",
+        "Wii（游戏平台等等等等等等）"
+      ],
+      "answer": 0,
+      "explanation": "Nintendo Switch 于 2017 年 3 月发售，可在电视与掌机模式间切换。",
+      "difficulty": 1,
+      "tags": [
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0274",
+      "question": "索尼于 2020 年推出的次世代家用主机是？",
+      "options": [
+        "PlayStation 5",
+        "PlayStation 4 Pro",
+        "PlayStation Vita",
+        "PlayStation 4"
+      ],
+      "answer": 0,
+      "explanation": "PlayStation 5 于 2020 年 11 月发售，是 PS4 的后续机型。",
+      "difficulty": 1,
+      "tags": [
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0275",
+      "question": "微软于 2020 年推出的次世代家用主机是？",
+      "options": [
+        "Xbox One（游戏平台等）",
+        "Xbox Series X/S",
+        "Xbox 360",
+        "Xbox One X"
+      ],
+      "answer": 1,
+      "explanation": "Xbox Series X/S 是微软于 2020 年推出的第九世代主机。",
+      "difficulty": 1,
+      "tags": [
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0276",
+      "question": "《我的世界》最初于哪一年发布首个公开版本？",
+      "options": [
+        "2006 年",
+        "2013 年",
+        "2009 年",
+        "2011 年"
+      ],
+      "answer": 2,
+      "explanation": "《我的世界》由 Notch 于 2009 年发布首个公开版本，2011 年正式发售。",
+      "difficulty": 3,
+      "tags": [
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0277",
+      "question": "经典益智游戏《俄罗斯方块》的创作者是谁？",
+      "options": [
+        "岩谷彻（游戏制作人）",
+        "横井军平",
+        "阿列克谢·帕基特诺夫",
+        "宫本茂"
+      ],
+      "answer": 2,
+      "explanation": "《俄罗斯方块》由苏联程序员阿列克谢·帕基特诺夫于 1984 年创作。",
+      "difficulty": 3,
+      "tags": [
+        "制作人",
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0278",
+      "question": "经典街机游戏《吃豆人》的设计师是谁？",
+      "options": [
+        "宫本茂",
+        "岩谷彻",
+        "铃木裕",
+        "饭野贤治"
+      ],
+      "answer": 1,
+      "explanation": "《吃豆人》（Pac-Man）由南梦宫的岩谷彻设计。",
+      "difficulty": 3,
+      "tags": [
+        "制作人",
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0279",
+      "question": "被称为“《合金装备》之父”的日本游戏制作人是？",
+      "options": [
+        "小岛秀夫",
+        "坂口博信",
+        "宫本茂",
+        "三上真司"
+      ],
+      "answer": 0,
+      "explanation": "小岛秀夫是《合金装备》系列的主要创作者，以电影化叙事闻名。",
+      "difficulty": 2,
+      "tags": [
+        "制作人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0280",
+      "question": "《黑暗之魂》《艾尔登法环》的制作总监是谁？",
+      "options": [
+        "横尾太郎",
+        "神谷英树",
+        "宫崎英高",
+        "小岛秀夫"
+      ],
+      "answer": 2,
+      "explanation": "宫崎英高是 FromSoftware 的代表性监督，主导了魂系列与《艾尔登法环》。",
+      "difficulty": 2,
+      "tags": [
+        "制作人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0281",
+      "question": "《生化危机》初代的监督、被称为“生化之父”的是谁？",
+      "options": [
+        "神谷英树",
+        "三上真司",
+        "小岛秀夫",
+        "稻船敬二"
+      ],
+      "answer": 1,
+      "explanation": "三上真司是《生化危机》初代的监督，后来也参与创立 Tango Gameworks。",
+      "difficulty": 3,
+      "tags": [
+        "制作人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0282",
+      "question": "《鬼泣》系列的初代监督是谁？",
+      "options": [
+        "神谷英树",
+        "横尾太郎",
+        "三上真司",
+        "宫崎英高"
+      ],
+      "answer": 0,
+      "explanation": "神谷英树是《鬼泣》初代的监督，后来还参与了《猎天使魔女》等作品。",
+      "difficulty": 4,
+      "tags": [
+        "制作人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0283",
+      "question": "《宝可梦》系列的原作构想者、Game Freak 创始人是？",
+      "options": [
+        "增田顺一",
+        "田尻智",
+        "岩田聪",
+        "杉森建"
+      ],
+      "answer": 1,
+      "explanation": "田尻智是《宝可梦》的构想者与 Game Freak 创始人之一。",
+      "difficulty": 3,
+      "tags": [
+        "制作人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0284",
+      "question": "《最终幻想》系列多部作品的作曲家是谁？",
+      "options": [
+        "植松伸夫",
+        "近藤浩治",
+        "目黑将司",
+        "光田康典"
+      ],
+      "answer": 0,
+      "explanation": "植松伸夫为《最终幻想》系列创作了大量经典配乐，包括《Liberi Fatali》等。",
+      "difficulty": 2,
+      "tags": [
+        "制作人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0285",
+      "question": "《超级马力欧兄弟》地上关卡 BGM 的作曲家是谁？",
+      "options": [
+        "目黑将司",
+        "植松伸夫",
+        "すぎやまこういち",
+        "近藤浩治"
+      ],
+      "answer": 3,
+      "explanation": "近藤浩治是任天堂作曲家，创作了《超级马力欧兄弟》经典 BGM 与《塞尔达传说》主题曲。",
+      "difficulty": 4,
+      "tags": [
+        "制作人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0286",
+      "question": "《女神异闻录5》的作曲家是谁？",
+      "options": [
+        "横尾太郎",
+        "植松伸夫",
+        "光田康典",
+        "目黑将司"
+      ],
+      "answer": 3,
+      "explanation": "目黑将司是 ATLUS 作曲家，以《女神异闻录》系列的 Acid Jazz 风格配乐闻名。",
+      "difficulty": 3,
+      "tags": [
+        "制作人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0287",
+      "question": "《尼尔：机械纪元》的监督是谁？",
+      "options": [
+        "宫崎英高",
+        "神谷英树",
+        "横尾太郎",
+        "小岛秀夫"
+      ],
+      "answer": 2,
+      "explanation": "横尾太郎是《尼尔》系列的监督与编剧，以独特世界观与多结局叙事著称。",
+      "difficulty": 3,
+      "tags": [
+        "制作人"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0288",
+      "question": "游戏类型“MOBA”的英文全称是什么？",
+      "options": [
+        "Mutual Online Battle Arena",
+        "Multiplayer Online Battle Arena",
+        "Massive Online Battle Action",
+        "Multi-player Online Battle Adventure"
+      ],
+      "answer": 1,
+      "explanation": "MOBA 全称为 Multiplayer Online Battle Arena，即多人在线战术竞技游戏。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0289",
+      "question": "游戏类型“RPG”的英文全称是什么？",
+      "options": [
+        "Role-Playing Game",
+        "Rapid Puzzle Game",
+        "Real-Play Game",
+        "Role-Platform Game"
+      ],
+      "answer": 0,
+      "explanation": "RPG 全称为 Role-Playing Game，即角色扮演游戏。",
+      "difficulty": 1,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0290",
+      "question": "游戏术语“DLC”的英文全称是什么？",
+      "options": [
+        "Dynamic Level Content",
+        "Digital Licensed Content",
+        "Downloadable Content",
+        "Dual Language Content"
+      ],
+      "answer": 2,
+      "explanation": "DLC 全称为 Downloadable Content，指游戏发售后的可下载追加内容。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0291",
+      "question": "Steam 上允许玩家购买尚在开发中的游戏并提前游玩的模式叫什么？",
+      "options": [
+        "Game Preview",
+        "Early Access",
+        "Season Pass",
+        "Free to Play"
+      ],
+      "answer": 1,
+      "explanation": "Early Access 指游戏在开发阶段向玩家开放付费游玩，玩家可参与反馈。",
+      "difficulty": 2,
+      "tags": [
+        "术语",
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0292",
+      "question": "游戏行业常说的“3A 大作”通常指什么？",
+      "options": [
+        "高成本、大规模的大制作游戏",
+        "支持三人联机的多人合作游戏",
+        "同一系列连续推出的全新续作",
+        "三年内完成开发的小成本游戏"
+      ],
+      "answer": 0,
+      "explanation": "3A 通常指高预算、高规模、高营销投入的顶级制作游戏。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0293",
+      "question": "游戏奖项中的“GOTY”通常指什么？",
+      "options": [
+        "年度游戏",
+        "最佳叙事游戏",
+        "最佳多人游戏",
+        "最佳独立游戏"
+      ],
+      "answer": 0,
+      "explanation": "GOTY 是 Game of the Year 的缩写，即年度最佳游戏。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0294",
+      "question": "任天堂创立于哪一年？",
+      "options": [
+        "1889 年",
+        "1950 年",
+        "1974 年",
+        "1923 年"
+      ],
+      "answer": 0,
+      "explanation": "任天堂于 1889 年在京都创立，最初以生产花札纸牌为业。",
+      "difficulty": 3,
+      "tags": [
+        "厂商",
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0295",
+      "question": "《原神》中，曾为愚人众执行官“散兵”、后来成为流浪者的是谁？",
+      "options": [
+        "阿蕾奇诺",
+        "达达利亚",
+        "多托雷",
+        "流浪者"
+      ],
+      "answer": 3,
+      "explanation": "散兵是雷电影制造的人偶，后来在须弥摆脱愚人众，成为可操作的“流浪者”。",
+      "difficulty": 3,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0296",
+      "question": "《原神》中，稻妻海祇岛的反抗军领袖是谁？",
+      "options": [
+        "宵宫（原神）",
+        "九条裟罗",
+        "神里绫华",
+        "珊瑚宫心海"
+      ],
+      "answer": 3,
+      "explanation": "珊瑚宫心海是海祇岛的最高领袖，也是反抗军的军师。",
+      "difficulty": 3,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0297",
+      "question": "《原神》中，稻妻神里家被称为“白鹭公主”的少女是谁？",
+      "options": [
+        "宵宫",
+        "神里绫华",
+        "神里绫人",
+        "早柚"
+      ],
+      "answer": 1,
+      "explanation": "神里绫华是神里家的千金，因气质优雅被称为“白鹭公主”。",
+      "difficulty": 3,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0298",
+      "question": "《原神》中，蒙德西风骑士团的“火花骑士”是谁？",
+      "options": [
+        "可莉",
+        "迪奥娜",
+        "诺艾尔",
+        "芭芭拉"
+      ],
+      "answer": 0,
+      "explanation": "可莉是西风骑士团的火花骑士，喜欢用炸弹和“蹦蹦炸弹”。",
+      "difficulty": 2,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0299",
+      "question": "《原神》中，须弥前任草神、在小吉祥草王之前的是谁？",
+      "options": [
+        "兰那罗（原神）",
+        "大慈树王",
+        "阿佩普",
+        "纳西妲"
+      ],
+      "answer": 1,
+      "explanation": "大慈树王是须弥前任草神，她的记忆与存在在剧情中与世界树有关。",
+      "difficulty": 4,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0300",
+      "question": "《原神》中，愚人众执行官“博士”是谁？",
+      "options": [
+        "潘塔罗涅",
+        "多托雷",
+        "皮耶罗",
+        "卡皮塔诺"
+      ],
+      "answer": 1,
+      "explanation": "多托雷是愚人众执行官“博士”，以疯狂实验和改造人闻名。",
+      "difficulty": 4,
+      "tags": [
+        "原神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0301",
+      "question": "《崩坏：星穹铁道》中，属于“假面愚者”、擅长摆弄面具与戏剧效果的是谁？",
+      "options": [
+        "卡芙卡",
+        "花火",
+        "知更鸟",
+        "银狼"
+      ],
+      "answer": 1,
+      "explanation": "花火是假面愚者成员，行事作风充满戏剧性。",
+      "difficulty": 3,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0302",
+      "question": "《崩坏：星穹铁道》中，匹诺康尼的著名天环族歌者是谁？",
+      "options": [
+        "知更鸟",
+        "流萤（星穹铁道）",
+        "花火",
+        "黄泉"
+      ],
+      "answer": 0,
+      "explanation": "知更鸟是匹诺康尼的著名歌者，也是星期日（Sunday）的妹妹。",
+      "difficulty": 3,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0303",
+      "question": "《崩坏：星穹铁道》中，自称巡海游侠、手持长刀的女性角色是谁？",
+      "options": [
+        "流萤",
+        "镜流",
+        "黄泉",
+        "卡芙卡"
+      ],
+      "answer": 2,
+      "explanation": "黄泉是巡海游侠，使用长刀作战，与虚无命途关系密切。",
+      "difficulty": 3,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0304",
+      "question": "《崩坏：星穹铁道》中，经过机械改造、满口牛仔腔调的巡海游侠是谁？",
+      "options": [
+        "瓦尔特",
+        "砂金",
+        "加拉赫",
+        "波提欧"
+      ],
+      "answer": 3,
+      "explanation": "波提欧是改造人巡海游侠，言行带有西部牛仔风格。",
+      "difficulty": 3,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0305",
+      "question": "《崩坏：星穹铁道》中，在贝洛伯格与史瓦罗一起生活的少女是谁？",
+      "options": [
+        "佩拉",
+        "布洛妮娅",
+        "克拉拉",
+        "希儿"
+      ],
+      "answer": 2,
+      "explanation": "克拉拉是贝洛伯格下城区的少女，与机器人史瓦罗相依为命。",
+      "difficulty": 3,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0306",
+      "question": "《崩坏：星穹铁道》中，命途“毁灭”的星神是谁？",
+      "options": [
+        "克里珀",
+        "岚",
+        "纳努克",
+        "浮黎"
+      ],
+      "answer": 2,
+      "explanation": "纳努克是命途“毁灭”的星神；岚代表巡猎，浮黎代表记忆。",
+      "difficulty": 4,
+      "tags": [
+        "星穹铁道"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0307",
+      "question": "《明日方舟》中，企鹅物流的萨科塔射手干员是谁？",
+      "options": [
+        "空",
+        "拉普兰德",
+        "德克萨斯",
+        "能天使"
+      ],
+      "answer": 3,
+      "explanation": "能天使是企鹅物流的干员，出身拉特兰的萨科塔族。",
+      "difficulty": 3,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0308",
+      "question": "《明日方舟》中，龙门近卫局的重装干员、被称为“鬼姐”的是谁？",
+      "options": [
+        "诗怀雅",
+        "星熊",
+        "陈",
+        "林雨霞"
+      ],
+      "answer": 1,
+      "explanation": "星熊是龙门近卫局的特别督察，使用盾牌作战，被称为“鬼姐”。",
+      "difficulty": 3,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0309",
+      "question": "《明日方舟》中，来自莱塔尼亚、使用巨剑的萨卡兹干员是谁？",
+      "options": [
+        "耀骑士临光",
+        "塞雷娅",
+        "斯卡蒂",
+        "史尔特尔"
+      ],
+      "answer": 3,
+      "explanation": "史尔特尔是莱塔尼亚出身的萨卡兹干员，以巨剑与高额爆发伤害著称。",
+      "difficulty": 4,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0310",
+      "question": "《明日方舟》中，银灰的妹妹、谢拉格的圣女是谁？",
+      "options": [
+        "崖心",
+        "银灰",
+        "初雪",
+        "角峰"
+      ],
+      "answer": 2,
+      "explanation": "初雪是银灰的妹妹，谢拉格喀兰圣女。",
+      "difficulty": 4,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0311",
+      "question": "《明日方舟》中，莱茵生命的研究员、伊芙利特的监护人是谁？",
+      "options": [
+        "白面鸮",
+        "缪尔赛思",
+        "赫默",
+        "塞雷娅"
+      ],
+      "answer": 2,
+      "explanation": "赫默是莱茵生命的研究员，也是伊芙利特的监护人。",
+      "difficulty": 3,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0312",
+      "question": "《明日方舟》中，周期性开放的高难度挑战活动叫什么？",
+      "options": [
+        "危机合约",
+        "剿灭作战",
+        "生息演算",
+        "保全派驻"
+      ],
+      "answer": 0,
+      "explanation": "危机合约是《明日方舟》的高难度挑战活动，玩家可通过选择合约词条提升难度。",
+      "difficulty": 3,
+      "tags": [
+        "明日方舟"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0313",
+      "question": "《绝区零》中，维多利亚家政里具有鲨鱼特征的女仆是谁？",
+      "options": [
+        "丽娜（绝区零）",
+        "苍角",
+        "艾莲·乔",
+        "可琳"
+      ],
+      "answer": 2,
+      "explanation": "艾莲·乔是维多利亚家政的鲨鱼女仆，战斗时用剪刀与鲨鱼尾作战。",
+      "difficulty": 3,
+      "tags": [
+        "绝区零"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0314",
+      "question": "《绝区零》中，维多利亚家政里性格怯懦、头顶有角的少女是谁？",
+      "options": [
+        "苍角",
+        "丽娜",
+        "可琳",
+        "艾莲·乔"
+      ],
+      "answer": 0,
+      "explanation": "苍角是维多利亚家政的成员，外形带有鬼族特征，性格胆小。",
+      "difficulty": 3,
+      "tags": [
+        "绝区零"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0315",
+      "question": "《绝区零》中，奥波勒斯小队中使用火焰作战的女性是谁？",
+      "options": [
+        "扳机（绝区零）",
+        "11 号",
+        "凯撒",
+        "柏妮思"
+      ],
+      "answer": 1,
+      "explanation": "11 号是奥波勒斯小队的成员，使用火焰属性战斗。",
+      "difficulty": 3,
+      "tags": [
+        "绝区零"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0316",
+      "question": "《绝区零》中，新艾利都治安局刑侦特勤组的组长是谁？",
+      "options": [
+        "星见雅",
+        "朱鸢",
+        "耀嘉音",
+        "简"
+      ],
+      "answer": 1,
+      "explanation": "朱鸢是治安局刑侦特勤组的组长，擅长使用以太武器。",
+      "difficulty": 3,
+      "tags": [
+        "绝区零"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0317",
+      "question": "《鸣潮》中，曾任今汐老师、擅长谋略的女性角色是谁？",
+      "options": [
+        "白芷",
+        "今汐",
+        "吟霖",
+        "长离"
+      ],
+      "answer": 3,
+      "explanation": "长离是今汐的老师，来历神秘，与今州局势关系密切。",
+      "difficulty": 3,
+      "tags": [
+        "鸣潮"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0318",
+      "question": "《鸣潮》中，来自黎那汐塔的家族千金、使用枪刃作战的是谁？",
+      "options": [
+        "折枝",
+        "珂莱塔",
+        "守岸人",
+        "安可"
+      ],
+      "answer": 1,
+      "explanation": "珂莱塔来自黎那汐塔，使用枪刃，行事果断。",
+      "difficulty": 3,
+      "tags": [
+        "鸣潮"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0319",
+      "question": "《鸣潮》中，黑海岸的守护者、与漂泊者关系密切的是谁？",
+      "options": [
+        "维里奈",
+        "今汐",
+        "长离",
+        "守岸人"
+      ],
+      "answer": 3,
+      "explanation": "守岸人是黑海岸的守护者，守护着与漂泊者相关的秘密。",
+      "difficulty": 4,
+      "tags": [
+        "鸣潮"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0320",
+      "question": "《鸣潮》中，今州华胥研究院的研究员、擅长机关术的是谁？",
+      "options": [
+        "凌阳（鸣潮）",
+        "渊武",
+        "相里要",
+        "忌炎"
+      ],
+      "answer": 2,
+      "explanation": "相里要是今州华胥研究院的研究员，精通机关与科学。",
+      "difficulty": 3,
+      "tags": [
+        "鸣潮"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0321",
+      "question": "《Fate/Grand Order》中，第一特异点 F 的故事发生在哪座城市？",
+      "options": [
+        "新宿",
+        "秋叶原",
+        "冬木市",
+        "冬木町"
+      ],
+      "answer": 2,
+      "explanation": "第一特异点 F 发生在冬木市，是 FGO 主线故事的起点。",
+      "difficulty": 3,
+      "tags": [
+        "FGO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0322",
+      "question": "《Fate/Grand Order》中，迦勒底的核心任务是保证什么延续？",
+      "options": [
+        "冠位",
+        "魔术协会",
+        "圣杯",
+        "人理"
+      ],
+      "answer": 3,
+      "explanation": "迦勒底要阻止人理烧却，确保“人理”的延续。",
+      "difficulty": 3,
+      "tags": [
+        "FGO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0323",
+      "question": "《Fate/Grand Order》第二部中，被剪定的错误历史叫什么？",
+      "options": [
+        "异闻带",
+        "亚种特异点",
+        "人理烧却",
+        "特异点"
+      ],
+      "answer": 0,
+      "explanation": "第二部中，被剪定的平行历史被称为“异闻带”（Lostbelt）。",
+      "difficulty": 3,
+      "tags": [
+        "FGO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0324",
+      "question": "《Fate/Grand Order》第 2 部第 6 章中，妖精国的女王是谁？",
+      "options": [
+        "摩根",
+        "贞德",
+        "斯卡哈",
+        "阿尔托莉雅"
+      ],
+      "answer": 0,
+      "explanation": "摩根是异闻带妖精国不列颠的女王，也是该章的核心人物。",
+      "difficulty": 4,
+      "tags": [
+        "FGO"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0325",
+      "question": "《崩坏3》中，来自神州、被称为“赤鸢仙人”的女武神是谁？",
+      "options": [
+        "符华",
+        "德丽莎",
+        "琪亚娜",
+        "布洛妮娅"
+      ],
+      "answer": 0,
+      "explanation": "符华来自神州，是前文明纪元的融合战士，被称为赤鸢仙人。",
+      "difficulty": 4,
+      "tags": [
+        "崩坏3"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0326",
+      "question": "《崩坏3》中，布洛妮娅的挚友、拥有里人格的少女是谁？",
+      "options": [
+        "莉莉娅（崩坏3）",
+        "罗莎莉亚",
+        "希儿·芙乐艾",
+        "雷电芽衣"
+      ],
+      "answer": 2,
+      "explanation": "希儿·芙乐艾是布洛妮娅的挚友，拥有温柔与黑化两种人格。",
+      "difficulty": 3,
+      "tags": [
+        "崩坏3"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0327",
+      "question": "《碧蓝航线》中，皇家阵营的女仆长是哪位舰娘？",
+      "options": [
+        "厌战（碧蓝航线）",
+        "光辉",
+        "胡德",
+        "贝尔法斯特"
+      ],
+      "answer": 3,
+      "explanation": "贝尔法斯特是皇家阵营的女仆长，服务优雅、战斗可靠。",
+      "difficulty": 3,
+      "tags": [
+        "碧蓝航线"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0328",
+      "question": "《碧蓝航线》中，铁血阵营以“俾斯麦”为名的战列舰是谁？",
+      "options": [
+        "欧根亲王",
+        "提尔比茨",
+        "Z23",
+        "俾斯麦"
+      ],
+      "answer": 3,
+      "explanation": "俾斯麦是铁血阵营的战列舰舰娘，也是铁血的核心领导角色之一。",
+      "difficulty": 3,
+      "tags": [
+        "碧蓝航线"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0329",
+      "question": "《碧蓝航线》中，皇家阵营的航空母舰、名字带有“光辉”的是谁？",
+      "options": [
+        "可畏",
+        "光辉",
+        "胜利",
+        "不挠"
+      ],
+      "answer": 1,
+      "explanation": "光辉是皇家阵营的航空母舰，是光辉级首舰的舰娘。",
+      "difficulty": 3,
+      "tags": [
+        "碧蓝航线"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0330",
+      "question": "《蔚蓝档案》中，格黑娜学园风纪委员会的委员长是谁？",
+      "options": [
+        "天雨亚子",
+        "陆八魔阿露",
+        "空崎日奈",
+        "鬼方佳代子"
+      ],
+      "answer": 2,
+      "explanation": "空崎日奈是格黑娜学园风纪委员会的委员长，实力强大。",
+      "difficulty": 3,
+      "tags": [
+        "蔚蓝档案"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0331",
+      "question": "《蔚蓝档案》中，千年科学学园游戏开发部的机器人少女是谁？",
+      "options": [
+        "天童爱丽丝",
+        "花冈柚子（蔚蓝档案）",
+        "才羽桃井",
+        "早濑优香"
+      ],
+      "answer": 0,
+      "explanation": "天童爱丽丝是千年游戏开发部的成员，真实身份为古代兵器。",
+      "difficulty": 3,
+      "tags": [
+        "蔚蓝档案"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0332",
+      "question": "《蔚蓝档案》中，崔尼蒂综合学园茶话会成员、被称为“未花”的是谁？",
+      "options": [
+        "圣园未花",
+        "白洲梓",
+        "桐藤渚",
+        "百合园圣娅"
+      ],
+      "answer": 0,
+      "explanation": "圣园未花是崔尼蒂茶话会的成员之一，拥有强大的战斗力。",
+      "difficulty": 3,
+      "tags": [
+        "蔚蓝档案"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0333",
+      "question": "《蔚蓝档案》中，崔尼蒂补习部里来自阿里乌斯分校的少女是谁？",
+      "options": [
+        "浦和花子",
+        "阿慈谷日富美",
+        "圣园未花",
+        "白洲梓"
+      ],
+      "answer": 3,
+      "explanation": "白洲梓曾属于阿里乌斯分校，后来加入崔尼蒂补习部。",
+      "difficulty": 3,
+      "tags": [
+        "蔚蓝档案"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0334",
+      "question": "《蔚蓝档案》中，格黑娜学园风纪委员会的行政官是谁？",
+      "options": [
+        "空崎日奈",
+        "仲正一花",
+        "鬼方佳代子",
+        "天雨亚子"
+      ],
+      "answer": 3,
+      "explanation": "天雨亚子是风纪委员会的行政官，负责辅佐日奈并处理事务。",
+      "difficulty": 3,
+      "tags": [
+        "蔚蓝档案"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0335",
+      "question": "《蔚蓝档案》中，用于招募学生的付费货币叫什么？",
+      "options": [
+        "圣晶石",
+        "源石",
+        "青辉石",
+        "星琼"
+      ],
+      "answer": 2,
+      "explanation": "青辉石是《蔚蓝档案》中用于招募学生的货币。",
+      "difficulty": 2,
+      "tags": [
+        "蔚蓝档案"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0336",
+      "question": "《战双帕弥什》中，升格者阵营的白发少女是谁？",
+      "options": [
+        "露西亚",
+        "赛琳娜",
+        "露娜",
+        "丽芙"
+      ],
+      "answer": 2,
+      "explanation": "露娜是升格者阵营的重要角色，与露西亚有很深的渊源。",
+      "difficulty": 3,
+      "tags": [
+        "战双帕弥什"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0337",
+      "question": "《战双帕弥什》中，灰鸦小队队长露西亚使用的武器是？",
+      "options": [
+        "太刀",
+        "长弓",
+        "双枪",
+        "大剑"
+      ],
+      "answer": 0,
+      "explanation": "露西亚以太刀为武器，是灰鸦小队的近战主力。",
+      "difficulty": 2,
+      "tags": [
+        "战双帕弥什"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0338",
+      "question": "《战双帕弥什》中，清理部队中使用弓箭的构造体是谁？",
+      "options": [
+        "丽芙",
+        "比安卡",
+        "露西亚",
+        "七实"
+      ],
+      "answer": 1,
+      "explanation": "比安卡是清理部队的构造体，使用弓箭进行远程攻击。",
+      "difficulty": 3,
+      "tags": [
+        "战双帕弥什"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0339",
+      "question": "《战双帕弥什》中，人类最后的轨道空间站叫什么？",
+      "options": [
+        "罗德岛",
+        "休伯利安号",
+        "空中花园",
+        "圣芙蕾雅"
+      ],
+      "answer": 2,
+      "explanation": "空中花园是《战双帕弥什》中人类最后的轨道空间站与指挥中心。",
+      "difficulty": 3,
+      "tags": [
+        "战双帕弥什"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0340",
+      "question": "《重返未来：1999》中，来自海盗电台的少女是谁？",
+      "options": [
+        "十四行诗",
+        "苏芙比",
+        "玛蒂尔达",
+        "星锑"
+      ],
+      "answer": 3,
+      "explanation": "星锑是海盗电台的 DJ，性格跳脱，是故事早期的重要同伴。",
+      "difficulty": 3,
+      "tags": [
+        "重返未来1999"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0341",
+      "question": "《重返未来：1999》中，来自魔药家族的少女是谁？",
+      "options": [
+        "苏芙比",
+        "卡卡尼亚",
+        "星锑",
+        "十四行诗"
+      ],
+      "answer": 0,
+      "explanation": "苏芙比出身魔药世家，喜欢制作各种药剂。",
+      "difficulty": 3,
+      "tags": [
+        "重返未来1999"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0342",
+      "question": "《重返未来：1999》中，维尔汀所属的组织叫什么？",
+      "options": [
+        "格里芬",
+        "圣洛夫基金会",
+        "夏莱（重返未来1999）",
+        "迦勒底"
+      ],
+      "answer": 1,
+      "explanation": "圣洛夫基金会是《重返未来：1999》中的重要组织，维尔汀与十四行诗都与其相关。",
+      "difficulty": 3,
+      "tags": [
+        "重返未来1999"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0343",
+      "question": "《重返未来：1999》中，维尔汀随身携带、能穿越“暴雨”的物件是？",
+      "options": [
+        "钥匙（重返未来1999）",
+        "怀表",
+        "手提箱",
+        "罗盘"
+      ],
+      "answer": 2,
+      "explanation": "维尔汀通过手提箱在“暴雨”中穿行，前往不同年代。",
+      "difficulty": 3,
+      "tags": [
+        "重返未来1999"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0344",
+      "question": "《少女前线》中，AR 小队里与 M4A1 关系密切的步枪人形是谁？",
+      "options": [
+        "M16A1",
+        "AR-15",
+        "M4 SOPMOD II",
+        "AK-12"
+      ],
+      "answer": 1,
+      "explanation": "AR-15 是 AR 小队成员，与 M4A1 有很深的羁绊。",
+      "difficulty": 3,
+      "tags": [
+        "少女前线"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0345",
+      "question": "《少女前线》中，404 小队的队长是谁？",
+      "options": [
+        "G11",
+        "UMP45",
+        "UMP9",
+        "HK416"
+      ],
+      "answer": 1,
+      "explanation": "UMP45 是 404 小队的队长，擅长电子战与近战。",
+      "difficulty": 3,
+      "tags": [
+        "少女前线"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0346",
+      "question": "《少女前线》中，格里芬的技术顾问、16Lab 的研究员是谁？",
+      "options": [
+        "赫丽安",
+        "克鲁格",
+        "帕斯卡",
+        "格琳娜"
+      ],
+      "answer": 2,
+      "explanation": "帕斯卡是 16Lab 的研究员，负责人造人等核心技术。",
+      "difficulty": 3,
+      "tags": [
+        "少女前线"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0347",
+      "question": "《少女前线》中，与格里芬敌对的人形势力叫什么？",
+      "options": [
+        "深池",
+        "整合运动",
+        "升格者",
+        "铁血工造"
+      ],
+      "answer": 3,
+      "explanation": "铁血工造是《少女前线》中与格里芬对抗的敌对势力。",
+      "difficulty": 3,
+      "tags": [
+        "少女前线"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0348",
+      "question": "《赛马娘》系列中，玩家扮演、负责培养马娘的角色是？",
+      "options": [
+        "御主",
+        "管理员",
+        "训练员",
+        "老师"
+      ],
+      "answer": 2,
+      "explanation": "玩家在《赛马娘》中扮演特雷森学园的训练员，负责培养马娘。",
+      "difficulty": 2,
+      "tags": [
+        "赛马娘"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0349",
+      "question": "《赛马娘》中，从北海道来到特雷森学园、梦想成为日本第一的马娘是谁？",
+      "options": [
+        "东海帝皇",
+        "黄金船",
+        "特别周",
+        "无声铃鹿"
+      ],
+      "answer": 2,
+      "explanation": "特别周是《赛马娘》的重要角色，原型为日本传奇赛马特别周。",
+      "difficulty": 3,
+      "tags": [
+        "赛马娘"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0350",
+      "question": "《赛马娘》中，被称为“帝皇”、经历多次伤病后重返赛场的是谁？",
+      "options": [
+        "特别周",
+        "目白麦昆",
+        "东海帝皇",
+        "大和赤骥"
+      ],
+      "answer": 2,
+      "explanation": "东海帝皇以现实赛马东海帝皇为原型，故事中经历伤病并创造奇迹。",
+      "difficulty": 3,
+      "tags": [
+        "赛马娘"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0351",
+      "question": "《赛马娘》中，行为跳脱、经常搞怪、难以预测的马娘是谁？",
+      "options": [
+        "伏特加",
+        "黄金旅程",
+        "黄金船",
+        "目白麦昆"
+      ],
+      "answer": 2,
+      "explanation": "黄金船以自由奔放、难以捉摸的性格与行为闻名。",
+      "difficulty": 3,
+      "tags": [
+        "赛马娘"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0352",
+      "question": "《公主连结Re:Dive》中，贪吃的王女、美食殿堂成员是谁？",
+      "options": [
+        "可可萝",
+        "优衣（公主连结）",
+        "凯露",
+        "佩可莉姆"
+      ],
+      "answer": 3,
+      "explanation": "佩可莉姆是美食殿堂的成员，食量惊人，身份与王族有关。",
+      "difficulty": 2,
+      "tags": [
+        "公主连结"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0353",
+      "question": "《公主连结Re:Dive》中，傲娇的猫耳少女、美食殿堂成员是谁？",
+      "options": [
+        "可可萝",
+        "镜华",
+        "佩可莉姆",
+        "凯露"
+      ],
+      "answer": 3,
+      "explanation": "凯露是美食殿堂的成员，嘴上不饶人但心地善良。",
+      "difficulty": 2,
+      "tags": [
+        "公主连结"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0354",
+      "question": "《公主连结Re:Dive》中，照顾主角、引导他冒险的精灵少女是谁？",
+      "options": [
+        "凯露",
+        "可可萝",
+        "静流",
+        "佩可莉姆"
+      ],
+      "answer": 1,
+      "explanation": "可可萝是美食殿堂的成员，像向导一样照顾失忆的主角。",
+      "difficulty": 2,
+      "tags": [
+        "公主连结"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0355",
+      "question": "《胜利女神：妮姬》中，反击部队的队长是谁？",
+      "options": [
+        "阿尼斯",
+        "拉毗",
+        "桃乐丝",
+        "尼恩"
+      ],
+      "answer": 1,
+      "explanation": "拉毗是反击部队的队长，也是故事的核心角色之一。",
+      "difficulty": 3,
+      "tags": [
+        "NIKKE"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0356",
+      "question": "《胜利女神：妮姬》中，反击部队里性格直率、爱吐槽的是谁？",
+      "options": [
+        "玛利亚",
+        "尼恩",
+        "阿尼斯",
+        "拉毗"
+      ],
+      "answer": 2,
+      "explanation": "阿尼斯是反击部队成员，性格直率，常与拉毗一起吐槽和行动。",
+      "difficulty": 3,
+      "tags": [
+        "NIKKE"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0357",
+      "question": "《胜利女神：妮姬》中，被称为“朝圣者”的粉发少女是谁？",
+      "options": [
+        "桃乐丝",
+        "拉毗",
+        "阿尼斯",
+        "神罚"
+      ],
+      "answer": 0,
+      "explanation": "桃乐丝是朝圣者阵营的妮姬，与方舟的过去有关。",
+      "difficulty": 4,
+      "tags": [
+        "NIKKE"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0358",
+      "question": "《绯染天空》中，第 31A 部队的队长、主角是谁？",
+      "options": [
+        "东城司",
+        "茅森月歌",
+        "国见玉",
+        "和泉由希"
+      ],
+      "answer": 1,
+      "explanation": "茅森月歌是第 31A 部队的队长，性格开朗，是故事的主角。",
+      "difficulty": 3,
+      "tags": [
+        "绯染天空"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0359",
+      "question": "《绯染天空》中，茅森月歌的搭档、冷静吐槽的少女是谁？",
+      "options": [
+        "逢川惠",
+        "朝仓可怜",
+        "和泉由希",
+        "国见玉"
+      ],
+      "answer": 2,
+      "explanation": "和泉由希是月歌的搭档，常负责吐槽与技术支持。",
+      "difficulty": 3,
+      "tags": [
+        "绯染天空"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0360",
+      "question": "《绯染天空》中，少女们用来对抗星癌体的武器叫什么？",
+      "options": [
+        "神之眼",
+        "魔导书",
+        "炽天使",
+        "终结者"
+      ],
+      "answer": 2,
+      "explanation": "炽天使（Seraph）是《绯染天空》中少女们使用的强大武器。",
+      "difficulty": 3,
+      "tags": [
+        "绯染天空"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0361",
+      "question": "《阴阳师》中，玩家扮演的阴阳师是谁？",
+      "options": [
+        "源博雅",
+        "神乐",
+        "八百比丘尼",
+        "安倍晴明"
+      ],
+      "answer": 3,
+      "explanation": "玩家在《阴阳师》中扮演安倍晴明，在平安时代与式神并肩作战。",
+      "difficulty": 2,
+      "tags": [
+        "阴阳师"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0362",
+      "question": "《阴阳师》中，与晴明同行、手持伞的少女是谁？",
+      "options": [
+        "八百比丘尼",
+        "神乐",
+        "不知火",
+        "缘结神"
+      ],
+      "answer": 1,
+      "explanation": "神乐是《阴阳师》中与晴明同行的少女，持伞，是重要的主角团成员。",
+      "difficulty": 2,
+      "tags": [
+        "阴阳师"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0363",
+      "question": "《阴阳师》中，用于强化式神属性的装备系统叫什么？",
+      "options": [
+        "声望",
+        "式神录",
+        "灵宠",
+        "御魂"
+      ],
+      "answer": 3,
+      "explanation": "御魂是《阴阳师》中给式神装备的强化系统，提供属性与套装效果。",
+      "difficulty": 2,
+      "tags": [
+        "阴阳师"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0364",
+      "question": "《幻塔》中，玩家扮演的角色被称作什么？",
+      "options": [
+        "拓荒者",
+        "旅行者",
+        "漂泊者",
+        "管理员"
+      ],
+      "answer": 0,
+      "explanation": "《幻塔》中玩家扮演的角色被称为“拓荒者”，在艾达星探索。",
+      "difficulty": 2,
+      "tags": [
+        "幻塔"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0365",
+      "question": "《幻塔》中，获得武器后可解锁对应角色外观的系统叫什么？",
+      "options": [
+        "共鸣",
+        "意志",
+        "源器",
+        "拟态"
+      ],
+      "answer": 3,
+      "explanation": "拟态是《幻塔》中通过武器解锁角色外观与特性的系统。",
+      "difficulty": 3,
+      "tags": [
+        "幻塔"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0366",
+      "question": "《深空之眼》中，与玩家并肩作战、拥有神力的战士被称作什么？",
+      "options": [
+        "修正者",
+        "构造体",
+        "干员",
+        "禁闭者"
+      ],
+      "answer": 0,
+      "explanation": "修正者是《深空之眼》中玩家指挥的特殊战士，来自不同的神系。",
+      "difficulty": 2,
+      "tags": [
+        "深空之眼"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0367",
+      "question": "《深空之眼》中，故事发生的虚拟世界叫什么？",
+      "options": [
+        "盖亚",
+        "泰拉",
+        "基沃托斯",
+        "提瓦特"
+      ],
+      "answer": 0,
+      "explanation": "《深空之眼》的故事发生在虚拟世界“盖亚”中。",
+      "difficulty": 3,
+      "tags": [
+        "深空之眼"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0368",
+      "question": "《尘白禁区》中，玩家指挥的特殊能力者被称作什么？",
+      "options": [
+        "天启者",
+        "修正者",
+        "构造体",
+        "禁闭者"
+      ],
+      "answer": 0,
+      "explanation": "天启者是《尘白禁区》中拥有特殊能力、接受玩家指挥的成员。",
+      "difficulty": 2,
+      "tags": [
+        "尘白禁区"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0369",
+      "question": "《尘白禁区》中，玩家所属的部队叫什么？",
+      "options": [
+        "反击部队（尘白禁区）",
+        "企鹅物流",
+        "灰鸦小队",
+        "海姆达尔部队"
+      ],
+      "answer": 3,
+      "explanation": "海姆达尔部队是《尘白禁区》中玩家所在的特战部队。",
+      "difficulty": 3,
+      "tags": [
+        "尘白禁区"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0370",
+      "question": "《无期迷途》中，被米诺斯管理局关押的异能者被称作什么？",
+      "options": [
+        "禁闭者",
+        "构造体",
+        "天启者",
+        "修正者"
+      ],
+      "answer": 0,
+      "explanation": "禁闭者是《无期迷途》中被关押在米诺斯危机管理局的异能者。",
+      "difficulty": 2,
+      "tags": [
+        "无期迷途"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0371",
+      "question": "《无期迷途》中，主角负责管理的机构叫什么？",
+      "options": [
+        "罗德岛（无期迷途）",
+        "迦勒底",
+        "米诺斯危机管理局",
+        "空中花园"
+      ],
+      "answer": 2,
+      "explanation": "米诺斯危机管理局（MBCC）是《无期迷途》中主角负责的机构。",
+      "difficulty": 2,
+      "tags": [
+        "无期迷途"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0372",
+      "question": "《明日方舟：终末地》由哪家公司开发？",
+      "options": [
+        "米哈游",
+        "散爆网络",
+        "鹰角网络",
+        "库洛游戏"
+      ],
+      "answer": 2,
+      "explanation": "《明日方舟：终末地》由鹰角网络开发，是《明日方舟》IP 的衍生作品。",
+      "difficulty": 2,
+      "tags": [
+        "终末地"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0373",
+      "question": "《明日方舟：终末地》中，玩家扮演的角色被称作什么？",
+      "options": [
+        "管理员",
+        "指挥官",
+        "博士",
+        "老师"
+      ],
+      "answer": 0,
+      "explanation": "《明日方舟：终末地》中，玩家扮演的角色被称为“管理员”。",
+      "difficulty": 2,
+      "tags": [
+        "终末地"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0374",
+      "question": "《战神》（2018）中，奎托斯主要使用的北欧风格武器是？",
+      "options": [
+        "利维坦之斧",
+        "混沌之刃",
+        "雷神之锤",
+        "奥林匹斯神剑"
+      ],
+      "answer": 0,
+      "explanation": "在《战神》（2018）中，奎托斯的主要武器是利维坦之斧，同时保留了混沌之刃。",
+      "difficulty": 3,
+      "tags": [
+        "战神"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0375",
+      "question": "《神秘海域4》中，内森·德雷克的哥哥叫什么？",
+      "options": [
+        "苏利文",
+        "拉夫（神秘海域）",
+        "艾迪·拉贾",
+        "山姆·德雷克"
+      ],
+      "answer": 3,
+      "explanation": "山姆·德雷克是内森·德雷克的哥哥，在《神秘海域4》中重新登场。",
+      "difficulty": 3,
+      "tags": [
+        "神秘海域"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0376",
+      "question": "《神秘海域》系列中，内森·德雷克的妻子、记者是谁？",
+      "options": [
+        "艾莲娜·费舍尔",
+        "艾比",
+        "克洛伊·弗雷泽",
+        "劳拉·克劳馥"
+      ],
+      "answer": 0,
+      "explanation": "艾莲娜·费舍尔是《神秘海域》系列的重要角色，后来与内森结婚。",
+      "difficulty": 3,
+      "tags": [
+        "神秘海域"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0377",
+      "question": "《最后生还者》中，被虫草菌感染后变异的人类统称什么？",
+      "options": [
+        "感染者",
+        "寄生者",
+        "丧尸",
+        "变异者"
+      ],
+      "answer": 0,
+      "explanation": "《最后生还者》中，被虫草菌感染的人类被称为“感染者”（Infected）。",
+      "difficulty": 2,
+      "tags": [
+        "最后生还者"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0378",
+      "question": "《漫威蜘蛛侠》中，彼得·帕克的前女友、后来成为记者的 MJ 全名是？",
+      "options": [
+        "菲丽西娅·哈代",
+        "格温·斯黛西",
+        "玛丽·简·沃森",
+        "哈里·奥斯本"
+      ],
+      "answer": 2,
+      "explanation": "玛丽·简·沃森（MJ）是彼得·帕克的重要恋人，在《漫威蜘蛛侠》中担任记者。",
+      "difficulty": 3,
+      "tags": [
+        "漫威蜘蛛侠"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0379",
+      "question": "《地平线》系列中，女主角埃洛伊的养父是谁？",
+      "options": [
+        "罗斯特",
+        "艾伦德",
+        "尼尔",
+        "赛伦斯"
+      ],
+      "answer": 0,
+      "explanation": "罗斯特是埃洛伊的养父，将她抚养长大并教导她狩猎。",
+      "difficulty": 3,
+      "tags": [
+        "地平线"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0380",
+      "question": "《对马岛之魂》中，境井仁的叔叔、对马岛地头是谁？",
+      "options": [
+        "政子",
+        "典雄",
+        "志村",
+        "石川"
+      ],
+      "answer": 2,
+      "explanation": "志村是对马岛的地头，也是境井仁的叔叔和监护人。",
+      "difficulty": 3,
+      "tags": [
+        "对马岛之魂"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0381",
+      "question": "《血源诅咒》的故事发生在哪座城市？",
+      "options": [
+        "雅南",
+        "德玛西亚",
+        "洛德兰",
+        "交界地"
+      ],
+      "answer": 0,
+      "explanation": "《血源诅咒》的故事发生在雅南（Yharnam），玩家作为猎人在此狩猎。",
+      "difficulty": 3,
+      "tags": [
+        "血源诅咒"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0382",
+      "question": "《荒野大镖客：救赎2》的男主角是谁？",
+      "options": [
+        "迈卡·贝尔",
+        "达奇·范德林德",
+        "亚瑟·摩根",
+        "约翰·马斯顿"
+      ],
+      "answer": 2,
+      "explanation": "亚瑟·摩根是《荒野大镖客：救赎2》的男主角，范德林德帮派的核心成员。",
+      "difficulty": 2,
+      "tags": [
+        "荒野大镖客"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0383",
+      "question": "《荒野大镖客：救赎2》中，亚瑟所属帮派的首领是谁？",
+      "options": [
+        "达奇·范德林德",
+        "亚瑟·摩根",
+        "何西阿（荒野大镖客）",
+        "约翰·马斯顿"
+      ],
+      "answer": 0,
+      "explanation": "达奇·范德林德是范德林德帮派的首领，亚瑟与约翰都追随他。",
+      "difficulty": 3,
+      "tags": [
+        "荒野大镖客"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0384",
+      "question": "《荒野大镖客：救赎》初代的主角是谁？",
+      "options": [
+        "亚瑟·摩根",
+        "达奇",
+        "约翰·马斯顿",
+        "杰克·马斯顿"
+      ],
+      "answer": 2,
+      "explanation": "约翰·马斯顿是《荒野大镖客：救赎》初代的主角，也是二代的重要角色。",
+      "difficulty": 3,
+      "tags": [
+        "荒野大镖客"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0385",
+      "question": "《GTA4》的男主角是谁？",
+      "options": [
+        "汤米·维赛迪",
+        "富兰克林",
+        "卡尔·约翰逊",
+        "尼科·贝利克"
+      ],
+      "answer": 3,
+      "explanation": "尼科·贝利克是《GTA4》的主角，从东欧来到自由城投靠表哥。",
+      "difficulty": 3,
+      "tags": [
+        "GTA"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0386",
+      "question": "《刺客信条》初代的主角、刺客导师是哪一位？",
+      "options": [
+        "康纳",
+        "艾吉奥",
+        "阿泰尔",
+        "爱德华"
+      ],
+      "answer": 2,
+      "explanation": "阿泰尔·伊本·拉阿哈德是《刺客信条》初代的主角，也是刺客组织的重要导师。",
+      "difficulty": 3,
+      "tags": [
+        "刺客信条"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0387",
+      "question": "《刺客信条2》的主角、来自佛罗伦萨的刺客是谁？",
+      "options": [
+        "雅各布",
+        "阿泰尔",
+        "康纳（刺客信条）",
+        "艾吉奥·奥迪托雷"
+      ],
+      "answer": 3,
+      "explanation": "艾吉奥·奥迪托雷是《刺客信条2》及其续作的主角，意大利文艺复兴时期的刺客。",
+      "difficulty": 2,
+      "tags": [
+        "刺客信条"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0388",
+      "question": "《孤岛惊魂3》中，标志性的疯狂反派是谁？",
+      "options": [
+        "瓦斯·蒙特内格罗",
+        "蒲甘·明",
+        "约瑟夫·席德",
+        "霍伊特（孤岛惊魂）"
+      ],
+      "answer": 0,
+      "explanation": "瓦斯·蒙特内格罗是《孤岛惊魂3》的重要反派，以疯癫的演出著称。",
+      "difficulty": 4,
+      "tags": [
+        "孤岛惊魂"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0389",
+      "question": "《看门狗》初代的男主角是谁？",
+      "options": [
+        "布莱恩（看门狗）",
+        "艾登·皮尔斯",
+        "斯基普",
+        "马可仕"
+      ],
+      "answer": 1,
+      "explanation": "艾登·皮尔斯是《看门狗》初代的主角，擅长黑客入侵芝加哥的电子设备。",
+      "difficulty": 3,
+      "tags": [
+        "看门狗"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0390",
+      "question": "《全境封锁》初代的故事主要发生在哪座城市？",
+      "options": [
+        "华盛顿",
+        "洛杉矶",
+        "纽约",
+        "芝加哥"
+      ],
+      "answer": 2,
+      "explanation": "《全境封锁》初代以纽约为舞台，玩家作为国土战略局特工恢复秩序。",
+      "difficulty": 2,
+      "tags": [
+        "全境封锁"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0391",
+      "question": "《彩虹六号：围攻》由哪家公司开发？",
+      "options": [
+        "Activision",
+        "Valve",
+        "EA",
+        "Ubisoft"
+      ],
+      "answer": 3,
+      "explanation": "《彩虹六号：围攻》由育碧（Ubisoft）旗下的蒙特利尔工作室开发。",
+      "difficulty": 2,
+      "tags": [
+        "彩虹六号"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0392",
+      "question": "《模拟人生》系列中，玩家创建并操控的角色统称什么？",
+      "options": [
+        "模拟市民",
+        "普通村民",
+        "城镇居民",
+        "忠实粉丝"
+      ],
+      "answer": 0,
+      "explanation": "《模拟人生》中的角色被称为模拟市民（Sims）。",
+      "difficulty": 2,
+      "tags": [
+        "模拟人生"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0393",
+      "question": "《模拟人生》中，角色头顶的绿色菱形标志被称为什么？",
+      "options": [
+        "绿宝石",
+        "菱形灯",
+        "状态标",
+        "水晶"
+      ],
+      "answer": 3,
+      "explanation": "角色头顶的绿色菱形标志被称为 Plumbob，是《模拟人生》系列的标志。",
+      "difficulty": 3,
+      "tags": [
+        "模拟人生"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0394",
+      "question": "《双人成行》由哪家公司开发？",
+      "options": [
+        "Guerrilla Games",
+        "Turn 10 Studios",
+        "EA DICE（双人成行等等等等）",
+        "Hazelight Studios"
+      ],
+      "answer": 3,
+      "explanation": "《双人成行》由 Hazelight Studios 开发，主打双人合作玩法。",
+      "difficulty": 3,
+      "tags": [
+        "双人成行"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0395",
+      "question": "《双人成行》需要几名玩家合作游玩？",
+      "options": [
+        "1 名",
+        "4 名",
+        "3 名",
+        "2 名"
+      ],
+      "answer": 3,
+      "explanation": "《双人成行》专为双人合作设计，需要两名玩家共同通关。",
+      "difficulty": 1,
+      "tags": [
+        "双人成行"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0396",
+      "question": "2D 沙盒游戏《泰拉瑞亚》由哪家公司开发？",
+      "options": [
+        "Motion Twin",
+        "Team Cherry",
+        "ConcernedApe",
+        "Re-Logic"
+      ],
+      "answer": 3,
+      "explanation": "《泰拉瑞亚》由 Re-Logic 开发，玩家可以在 2D 世界中探索、建造与战斗。",
+      "difficulty": 3,
+      "tags": [
+        "泰拉瑞亚"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0397",
+      "question": "《星露谷物语》的开发者是谁？",
+      "options": [
+        "Team Cherry",
+        "Toby Fox",
+        "Notch（星露谷物语）",
+        "ConcernedApe"
+      ],
+      "answer": 3,
+      "explanation": "《星露谷物语》基本上由 Eric Barone 以 ConcernedApe 的名义独立开发。",
+      "difficulty": 3,
+      "tags": [
+        "星露谷物语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0398",
+      "question": "《空洞骑士》的故事发生在哪个地下王国？",
+      "options": [
+        "泪水之城",
+        "德特茅斯",
+        "圣巢",
+        "蜂巢"
+      ],
+      "answer": 2,
+      "explanation": "《空洞骑士》的主要舞台是地下王国“圣巢”（Hallownest）。",
+      "difficulty": 2,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0399",
+      "question": "《空洞骑士》中，玩家主要使用的近战武器叫什么？",
+      "options": [
+        "鞭子",
+        "长枪",
+        "骨钉",
+        "大剑"
+      ],
+      "answer": 2,
+      "explanation": "《空洞骑士》中，小骑士使用骨钉进行近战攻击，可通过骨钉匠强化。",
+      "difficulty": 3,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0400",
+      "question": "平台跳跃游戏《蔚蓝》（Celeste）的主角是谁？",
+      "options": [
+        "玛德琳",
+        "西奥",
+        "格里夫",
+        "巴德琳"
+      ],
+      "answer": 0,
+      "explanation": "玛德琳（Madeline）是《蔚蓝》的主角，为克服内心障碍攀登塞莱斯特山。",
+      "difficulty": 2,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0401",
+      "question": "《蔚蓝》的核心故事围绕攀登哪座山展开？",
+      "options": [
+        "格伦山",
+        "亚诺尔隆德",
+        "富士山",
+        "塞莱斯特山"
+      ],
+      "answer": 3,
+      "explanation": "《蔚蓝》中，主角玛德琳挑战攀登塞莱斯特山（Celeste Mountain）。",
+      "difficulty": 2,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0402",
+      "question": "《哈迪斯》（Hades）的主角是希腊神话中的冥王之子，他叫什么？",
+      "options": [
+        "西西弗斯（独立游戏）",
+        "阿喀琉斯",
+        "俄耳甫斯",
+        "扎格列欧斯"
+      ],
+      "answer": 3,
+      "explanation": "扎格列欧斯是《哈迪斯》的主角，冥王哈迪斯的儿子，试图逃离冥界。",
+      "difficulty": 3,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0403",
+      "question": "《哈迪斯》由哪家公司开发？",
+      "options": [
+        "Supergiant Games",
+        "Team Cherry",
+        "Motion Twin",
+        "Mega Crit（独立游戏等）"
+      ],
+      "answer": 0,
+      "explanation": "《哈迪斯》由 Supergiant Games 开发，以高完成度的 Roguelike 动作与美术著称。",
+      "difficulty": 3,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0404",
+      "question": "《星露谷物语》中，玩家最初从爷爷那里继承了什么？",
+      "options": [
+        "一间酒吧",
+        "一座小岛",
+        "一座农场",
+        "矿洞"
+      ],
+      "answer": 2,
+      "explanation": "《星露谷物语》中，玩家继承爷爷留下的农场，开始乡村生活。",
+      "difficulty": 1,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0405",
+      "question": "肉鸽动作游戏《死亡细胞》由哪家公司开发？",
+      "options": [
+        "Motion Twin",
+        "Supergiant Games",
+        "Moon Studios",
+        "Re-Logic"
+      ],
+      "answer": 0,
+      "explanation": "《死亡细胞》由法国团队 Motion Twin 开发，后来由 Evil Empire 继续运营。",
+      "difficulty": 3,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0406",
+      "question": "《死亡细胞》作为 Roguelite 游戏，每次死亡后主要会重置什么？",
+      "options": [
+        "所有游戏存档",
+        "关卡进度与当前装备",
+        "Steam 账号数据",
+        "只能重置音量设置"
+      ],
+      "answer": 1,
+      "explanation": "《死亡细胞》每次死亡会重置关卡与当前装备，部分成长要素可保留。",
+      "difficulty": 3,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0407",
+      "question": "《茶杯头》的美术风格主要模仿哪个年代的动画？",
+      "options": [
+        "20 世纪 30 年代的橡皮管动画",
+        "21 世纪初的日式赛璐璐动画",
+        "20 世纪 80 年代的 8-bit 像素风",
+        "现代的 3D 写实渲染与动作捕捉"
+      ],
+      "answer": 0,
+      "explanation": "《茶杯头》以 20 世纪 30 年代的橡皮管动画与爵士乐为美术和音乐风格。",
+      "difficulty": 3,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0408",
+      "question": "《茶杯头》由哪个团队开发？",
+      "options": [
+        "Playdead",
+        "Mega Crit",
+        "Studio MDHR",
+        "Team Cherry"
+      ],
+      "answer": 2,
+      "explanation": "《茶杯头》由加拿大团队 Studio MDHR 开发。",
+      "difficulty": 3,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0409",
+      "question": "《奥日》系列（Ori and the Blind Forest）由哪家公司开发？",
+      "options": [
+        "Team Cherry",
+        "Playdead",
+        "Moon Studios",
+        "Supergiant Games"
+      ],
+      "answer": 2,
+      "explanation": "《奥日》系列由 Moon Studios 开发，微软发行。",
+      "difficulty": 3,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0410",
+      "question": "《传说之下》（Undertale）中，不杀死任何敌人并完成全部友谊任务的路线叫什么？",
+      "options": [
+        "隐藏线（Secret）",
+        "屠杀线（Genocide）",
+        "中立线（Neutral）",
+        "和平线"
+      ],
+      "answer": 3,
+      "explanation": "《传说之下》的和平线要求玩家不击杀敌人，并帮助主要角色，最终触发真和平结局。",
+      "difficulty": 3,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0411",
+      "question": "《传说之下》中，杀死区域所有敌人的路线叫什么？",
+      "options": [
+        "主线（Main）",
+        "屠杀线",
+        "中立线（Neutral）",
+        "和平线（Pacifist）"
+      ],
+      "answer": 1,
+      "explanation": "《传说之下》的屠杀线要求玩家清理每个区域的所有敌人，被玩家称为“屠杀线”。",
+      "difficulty": 2,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0412",
+      "question": "《泰拉瑞亚》中，玩家进入游戏后遇到的第一位友好 NPC 通常是谁？",
+      "options": [
+        "护士",
+        "商人",
+        "向导",
+        "爆破专家"
+      ],
+      "answer": 2,
+      "explanation": "《泰拉瑞亚》中，向导通常是玩家遇到的第一位 NPC，会提供提示，也是制作向导巫毒娃娃的关键角色。",
+      "difficulty": 2,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0413",
+      "question": "《我的世界》中，进入下界需要搭建什么材料的传送门框架？",
+      "options": [
+        "地狱岩",
+        "铁块",
+        "钻石块",
+        "黑曜石"
+      ],
+      "answer": 3,
+      "explanation": "《我的世界》中，下界传送门框架由黑曜石搭建，并用打火石点燃。",
+      "difficulty": 2,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0414",
+      "question": "《我的世界》末路之地的主要 Boss 是哪只龙？",
+      "options": [
+        "蓝龙（独立游戏）",
+        "红龙",
+        "末影龙",
+        "凋灵"
+      ],
+      "answer": 2,
+      "explanation": "末影龙是《我的世界》末路之地的 Boss，击败后可解锁返回主世界的传送门。",
+      "difficulty": 2,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0415",
+      "question": "《Among Us》中，混入船员中破坏任务的身份叫什么？",
+      "options": [
+        "Impostor",
+        "Captain（船长）",
+        "Engineer（工程师）",
+        "Crewmate（船员）"
+      ],
+      "answer": 0,
+      "explanation": "《Among Us》中，玩家分为船员与内鬼（Impostor），内鬼需要击杀船员并破坏飞船。",
+      "difficulty": 2,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0416",
+      "question": "《杀戮尖塔》（Slay the Spire）的核心玩法类型是什么？",
+      "options": [
+        "牌组构筑 Roguelike",
+        "开放世界自由探索与解谜玩法",
+        "音乐节奏与按键反应结合的玩法",
+        "即时战略与基地建设经营玩法"
+      ],
+      "answer": 0,
+      "explanation": "《杀戮尖塔》是牌组构筑 Roguelike 游戏，每局需要构建卡组并选择路线。",
+      "difficulty": 3,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0417",
+      "question": "《杀戮尖塔》由哪家公司开发？",
+      "options": [
+        "Team Cherry",
+        "Supergiant Games",
+        "Mega Crit",
+        "Motion Twin"
+      ],
+      "answer": 2,
+      "explanation": "《杀戮尖塔》由 Mega Crit 开发，是一款经典的牌组构筑 Roguelike 游戏。",
+      "difficulty": 3,
+      "tags": [
+        "独立游戏"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0418",
+      "question": "《英雄联盟》2021 年 S11 全球总决赛的冠军是哪支中国战队？",
+      "options": [
+        "EDward Gaming",
+        "FunPlus Phoenix（FPX）",
+        "Invictus Gaming（iG）",
+        "Royal Never Give Up（RNG）"
+      ],
+      "answer": 0,
+      "explanation": "2021 年 S11 全球总决赛，EDG 击败 DK 夺冠。",
+      "difficulty": 3,
+      "tags": [
+        "电竞"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0419",
+      "question": "《英雄联盟》2022 年 S12 全球总决赛的冠军是哪支战队？",
+      "options": [
+        "T1",
+        "JDG",
+        "DRX",
+        "Gen.G"
+      ],
+      "answer": 2,
+      "explanation": "2022 年 S12 全球总决赛，DRX 一路从入围赛突围并击败 T1 夺冠。",
+      "difficulty": 3,
+      "tags": [
+        "电竞"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0420",
+      "question": "《英雄联盟》2019 年 S9 全球总决赛的冠军是哪支中国战队？",
+      "options": [
+        "FunPlus Phoenix",
+        "Top Esports（TES）",
+        "Invictus Gaming（iG）",
+        "EDward Gaming（EDG）"
+      ],
+      "answer": 0,
+      "explanation": "2019 年 S9 全球总决赛，FPX 击败 G2 夺冠。",
+      "difficulty": 3,
+      "tags": [
+        "电竞"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0421",
+      "question": "《英雄联盟》2020 年 S10 全球总决赛的冠军是哪支韩国战队？",
+      "options": [
+        "T1（电竞战队等等等等等）",
+        "DAMWON Gaming",
+        "KT",
+        "Gen.G"
+      ],
+      "answer": 1,
+      "explanation": "2020 年 S10 全球总决赛，DAMWON Gaming 击败 SN 夺冠。",
+      "difficulty": 4,
+      "tags": [
+        "电竞"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0422",
+      "question": "《DOTA2》最高规格的国际赛事 TI 的英文全称是什么？",
+      "options": [
+        "The International",
+        "The Internationale",
+        "The Invitational",
+        "The Internet"
+      ],
+      "answer": 0,
+      "explanation": "TI 是 The International 的缩写，是《DOTA2》最高规格的官方赛事。",
+      "difficulty": 2,
+      "tags": [
+        "电竞"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0423",
+      "question": "《DOTA2》TI6 的冠军是哪支中国战队？",
+      "options": [
+        "Wings Gaming",
+        "iG（电竞战队等等等等）",
+        "LGD",
+        "Newbee"
+      ],
+      "answer": 0,
+      "explanation": "2016 年 TI6，中国战队 Wings Gaming 夺得冠军。",
+      "difficulty": 4,
+      "tags": [
+        "电竞"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0424",
+      "question": "《DOTA2》TI8 的冠军是哪支战队？",
+      "options": [
+        "OG",
+        "PSG.LGD",
+        "Team Spirit",
+        "Team Liquid"
+      ],
+      "answer": 0,
+      "explanation": "2018 年 TI8，OG 击败 PSG.LGD 夺冠，成就黑马传奇。",
+      "difficulty": 3,
+      "tags": [
+        "电竞"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0425",
+      "question": "《CS:GO》2018 年波士顿 Major 的冠军是哪支战队？",
+      "options": [
+        "Natus Vincere",
+        "Astralis",
+        "FaZe Clan",
+        "Cloud9"
+      ],
+      "answer": 3,
+      "explanation": "2018 年 ELEAGUE Major 波士顿站，Cloud9 在决赛击败 FaZe 夺冠。",
+      "difficulty": 4,
+      "tags": [
+        "电竞"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0426",
+      "question": "《CS2》中，CT 方拆除已安放的 C4 炸弹时通常需要使用什么？",
+      "options": [
+        "拆弹器",
+        "焊枪",
+        "灭火器",
+        "撬棍"
+      ],
+      "answer": 0,
+      "explanation": "CT 方拆弹时使用拆弹器可以缩短拆弹时间，拆弹器也可由队友掉落共享。",
+      "difficulty": 2,
+      "tags": [
+        "电竞"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0427",
+      "question": "《守望先锋联赛》（OWL）2018 年首个赛季的总冠军是哪支战队？",
+      "options": [
+        "首尔王朝（电竞战队）",
+        "费城融合",
+        "休斯顿神枪手",
+        "伦敦喷火战斗机"
+      ],
+      "answer": 3,
+      "explanation": "OWL 2018 赛季总决赛，伦敦喷火战斗机（London Spitfire）击败费城融合夺冠。",
+      "difficulty": 4,
+      "tags": [
+        "电竞"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0428",
+      "question": "《无畏契约》的英文名称是什么？",
+      "options": [
+        "Rainbow Six",
+        "Overwatch",
+        "Counter-Strike",
+        "VALORANT"
+      ],
+      "answer": 3,
+      "explanation": "《无畏契约》是 Riot Games 开发的战术射击游戏，英文名为 VALORANT。",
+      "difficulty": 2,
+      "tags": [
+        "电竞"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0429",
+      "question": "《星际争霸》传奇选手 Flash 主要以哪个种族闻名？",
+      "options": [
+        "虫族（Zerg）",
+        "星灵",
+        "人族",
+        "神族（Protoss）"
+      ],
+      "answer": 2,
+      "explanation": "Flash（李永浩）是《星际争霸》人族传奇选手，被称为“最终兵器”。",
+      "difficulty": 4,
+      "tags": [
+        "电竞"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0430",
+      "question": "任天堂于 1989 年推出的经典便携掌机是？",
+      "options": [
+        "Game Boy",
+        "WonderSwan",
+        "Game Gear",
+        "Nintendo DS"
+      ],
+      "answer": 0,
+      "explanation": "Game Boy 于 1989 年发售，是任天堂最经典的掌机之一。",
+      "difficulty": 2,
+      "tags": [
+        "平台",
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0431",
+      "question": "任天堂于 2004 年推出的双屏掌机是？",
+      "options": [
+        "Nintendo DS",
+        "Game Boy Advance",
+        "Nintendo 3DS",
+        "Game Boy Micro"
+      ],
+      "answer": 0,
+      "explanation": "Nintendo DS 于 2004 年发售，拥有上下双屏与触控操作。",
+      "difficulty": 2,
+      "tags": [
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0432",
+      "question": "任天堂于 2006 年推出的体感家用主机是？",
+      "options": [
+        "Switch",
+        "Wii",
+        "GameCube",
+        "Wii U"
+      ],
+      "answer": 1,
+      "explanation": "Wii 于 2006 年发售，以体感控制器 Wii Remote 为特色。",
+      "difficulty": 2,
+      "tags": [
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0433",
+      "question": "任天堂于 2012 年推出的 Wii 后继主机是？",
+      "options": [
+        "Nintendo Switch",
+        "Wii U",
+        "Nintendo 3DS",
+        "GameCube"
+      ],
+      "answer": 1,
+      "explanation": "Wii U 于 2012 年发售，是 Wii 的后续主机，采用带屏幕的 GamePad。",
+      "difficulty": 2,
+      "tags": [
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0434",
+      "question": "索尼 PlayStation 2 于哪一年发售？",
+      "options": [
+        "2000 年",
+        "2009 年",
+        "2006 年",
+        "1994 年"
+      ],
+      "answer": 0,
+      "explanation": "PlayStation 2 于 2000 年 3 月在日本发售，是史上销量最高的家用主机之一。",
+      "difficulty": 3,
+      "tags": [
+        "平台",
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0435",
+      "question": "索尼 PlayStation 4 于哪一年发售？",
+      "options": [
+        "2009 年",
+        "2013 年",
+        "2006 年",
+        "2016 年"
+      ],
+      "answer": 1,
+      "explanation": "PlayStation 4 于 2013 年 11 月发售。",
+      "difficulty": 2,
+      "tags": [
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0436",
+      "question": "微软初代 Xbox 主机于哪一年发售？",
+      "options": [
+        "1998 年",
+        "2001 年",
+        "2008 年",
+        "2005 年"
+      ],
+      "answer": 1,
+      "explanation": "初代 Xbox 于 2001 年在北美发售，是微软进军家用主机市场的首款产品。",
+      "difficulty": 3,
+      "tags": [
+        "平台",
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0437",
+      "question": "微软 Xbox 360 于哪一年发售？",
+      "options": [
+        "2008 年",
+        "2005 年",
+        "2001 年",
+        "2012 年"
+      ],
+      "answer": 1,
+      "explanation": "Xbox 360 于 2005 年发售，是 Xbox 的后续主机。",
+      "difficulty": 3,
+      "tags": [
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0438",
+      "question": "世嘉 Dreamcast 于哪一年发售？",
+      "options": [
+        "2005 年",
+        "1994 年",
+        "1998 年",
+        "2001 年"
+      ],
+      "answer": 2,
+      "explanation": "Dreamcast 于 1998 年在日本发售，是世嘉最后一代家用主机。",
+      "difficulty": 3,
+      "tags": [
+        "平台",
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0439",
+      "question": "世嘉大约在哪一年正式退出家用游戏主机硬件市场？",
+      "options": [
+        "2006 年",
+        "2010 年",
+        "1995 年",
+        "2001 年"
+      ],
+      "answer": 3,
+      "explanation": "2001 年，世嘉宣布停产 Dreamcast 并退出家用主机硬件市场，转型软件开发商。",
+      "difficulty": 4,
+      "tags": [
+        "平台",
+        "游戏史"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0440",
+      "question": "索尼于 2004 年推出的便携游戏机是？",
+      "options": [
+        "PlayStation Portable",
+        "PlayStation Classic",
+        "PlayStation 3（游戏平台等）",
+        "PlayStation Vita"
+      ],
+      "answer": 0,
+      "explanation": "PlayStation Portable（PSP）于 2004 年发售，是索尼首款成功掌机。",
+      "difficulty": 2,
+      "tags": [
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0441",
+      "question": "索尼于 2011 年推出的掌机是？",
+      "options": [
+        "PlayStation Vita",
+        "PlayStation Portable",
+        "PlayStation TV",
+        "PlayStation Move"
+      ],
+      "answer": 0,
+      "explanation": "PlayStation Vita 于 2011 年发售，是 PSP 的后续掌机。",
+      "difficulty": 3,
+      "tags": [
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0442",
+      "question": "任天堂 Switch 的主要游玩模式除了连接电视的“电视模式”，还有什么？",
+      "options": [
+        "掌机模式",
+        "键盘模式",
+        "光枪模式",
+        "VR 模式"
+      ],
+      "answer": 0,
+      "explanation": "Switch 可在电视模式、掌机模式与桌面模式间切换，其中掌机模式最常用于随身游玩。",
+      "difficulty": 1,
+      "tags": [
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0443",
+      "question": "Valve 推出的基于 Linux 的便携游戏掌机叫什么？",
+      "options": [
+        "Steam Controller",
+        "Steam Machine",
+        "Steam Deck",
+        "Valve Index"
+      ],
+      "answer": 2,
+      "explanation": "Steam Deck 是 Valve 于 2022 年推出的便携游戏掌机，运行基于 Linux 的 SteamOS。",
+      "difficulty": 2,
+      "tags": [
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0444",
+      "question": "无 DRM 的数字游戏平台 GOG 由哪家公司运营？",
+      "options": [
+        "Ubisoft",
+        "Valve",
+        "Electronic Arts",
+        "CD Projekt"
+      ],
+      "answer": 3,
+      "explanation": "GOG.com 由 CD Projekt 集团运营，主打无 DRM 游戏与老游戏兼容。",
+      "difficulty": 3,
+      "tags": [
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0445",
+      "question": "以独立游戏和实验性作品著称的自出版数字平台叫什么？",
+      "options": [
+        "itch.io",
+        "IndieDB",
+        "Newgrounds",
+        "Game Jolt"
+      ],
+      "answer": 0,
+      "explanation": "itch.io 是独立开发者常用的自出版数字平台，也常被用于游戏 Jam 与试玩发布。",
+      "difficulty": 3,
+      "tags": [
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0446",
+      "question": "微软推出的游戏订阅服务叫什么？",
+      "options": [
+        "PlayStation Plus",
+        "Nintendo Switch Online",
+        "Xbox Game Pass",
+        "EA Play"
+      ],
+      "answer": 2,
+      "explanation": "Xbox Game Pass 是微软的订阅制游戏服务，可在 Xbox 与 PC 上畅玩库内游戏。",
+      "difficulty": 2,
+      "tags": [
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0447",
+      "question": "任天堂 Switch 的官方在线服务叫什么？",
+      "options": [
+        "WiiConnect24（游戏平台等等等等）",
+        "Nintendo Switch Online",
+        "Nintendo eShop Plus",
+        "Nintendo Network"
+      ],
+      "answer": 1,
+      "explanation": "Nintendo Switch Online（NSO）是 Switch 的付费在线服务，支持联机、云存档与经典游戏。",
+      "difficulty": 2,
+      "tags": [
+        "平台"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0448",
+      "question": "《街头霸王》系列由哪家日本公司开发？",
+      "options": [
+        "SNK",
+        "Sega",
+        "Capcom",
+        "Bandai Namco"
+      ],
+      "answer": 2,
+      "explanation": "《街头霸王》系列由 Capcom（卡普空）开发。",
+      "difficulty": 2,
+      "tags": [
+        "厂商"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0449",
+      "question": "《最终幻想》与《勇者斗恶龙》两系列均由哪家公司发行？",
+      "options": [
+        "Konami（游戏公司）",
+        "Square Enix",
+        "Koei Tecmo",
+        "Capcom"
+      ],
+      "answer": 1,
+      "explanation": "Square Enix 是《最终幻想》与《勇者斗恶龙》的发行方。",
+      "difficulty": 2,
+      "tags": [
+        "厂商"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0450",
+      "question": "开发《黑暗之魂》《艾尔登法环》的 FromSoftware 被哪家公司收购？",
+      "options": [
+        "Sony",
+        "KADOKAWA",
+        "Nintendo",
+        "Capcom"
+      ],
+      "answer": 1,
+      "explanation": "2014 年，KADOKAWA 收购了 FromSoftware，成为其母公司。",
+      "difficulty": 3,
+      "tags": [
+        "厂商"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0451",
+      "question": "《艾尔登法环》在海外由哪家公司发行？",
+      "options": [
+        "Capcom",
+        "Sony Interactive Entertainment",
+        "Bandai Namco",
+        "Square Enix"
+      ],
+      "answer": 2,
+      "explanation": "《艾尔登法环》由 FromSoftware 开发、Bandai Namco 在海外发行。",
+      "difficulty": 3,
+      "tags": [
+        "厂商"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0452",
+      "question": "《命运2》由哪家公司开发？",
+      "options": [
+        "Bungie",
+        "Respawn Entertainment",
+        "DICE",
+        "343 Industries"
+      ],
+      "answer": 0,
+      "explanation": "《命运2》由 Bungie 开发，Bungie 也曾开发《光环》早期作品。",
+      "difficulty": 3,
+      "tags": [
+        "厂商"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0453",
+      "question": "《Apex 英雄》由哪家公司开发？",
+      "options": [
+        "Infinity Ward",
+        "Respawn Entertainment",
+        "DICE（游戏公司等等等等等等等等等等等）",
+        "Blizzard"
+      ],
+      "answer": 1,
+      "explanation": "《Apex 英雄》由 Respawn Entertainment 开发，EA 发行。",
+      "difficulty": 2,
+      "tags": [
+        "厂商"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0454",
+      "question": "《战地》系列主要由哪家工作室开发？",
+      "options": [
+        "Bungie",
+        "Respawn Entertainment",
+        "EA DICE",
+        "Infinity Ward"
+      ],
+      "answer": 2,
+      "explanation": "《战地》（Battlefield）系列主要由 EA DICE 开发。",
+      "difficulty": 2,
+      "tags": [
+        "厂商"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0455",
+      "question": "《GTA》系列开发商 Rockstar North 位于哪个国家？",
+      "options": [
+        "澳大利亚",
+        "美国",
+        "英国",
+        "加拿大"
+      ],
+      "answer": 2,
+      "explanation": "Rockstar North 位于英国苏格兰爱丁堡，是《GTA》系列的核心开发团队。",
+      "difficulty": 4,
+      "tags": [
+        "厂商"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0456",
+      "question": "《我的世界》开发商 Mojang 最初位于哪个国家？",
+      "options": [
+        "芬兰",
+        "瑞典",
+        "挪威",
+        "丹麦"
+      ],
+      "answer": 1,
+      "explanation": "Mojang 是瑞典斯德哥尔摩的游戏公司，后来被微软收购。",
+      "difficulty": 3,
+      "tags": [
+        "厂商"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0457",
+      "question": "“Roguelite”与“Roguelike”相比，主要多了什么特点？",
+      "options": [
+        "死亡后保留部分永久成长要素",
+        "死亡后完全清空所有游戏进度",
+        "通关后解锁全新随机生成关卡",
+        "只能沿着线性关卡一路通关到底"
+      ],
+      "answer": 0,
+      "explanation": "Roguelite 在随机关卡与死亡重开的基础上，通常保留部分永久成长，减轻挫败感。",
+      "difficulty": 3,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0458",
+      "question": "游戏类型“Metroidvania”（银河恶魔城）的名字来自哪两个系列？",
+      "options": [
+        "《银河战士》与《恶魔城》",
+        "《恶魔城》与《洛克人》",
+        "《塞尔达传说》与《恶魔城》",
+        "《银河战士》与《超级马力欧》"
+      ],
+      "answer": 0,
+      "explanation": "Metroidvania 由 Metroid（银河战士）与 Castlevania（恶魔城）组合而成，指探索型横版动作游戏。",
+      "difficulty": 3,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0459",
+      "question": "游戏类型“Soulslike”（魂类）通常以什么为主要特点？",
+      "options": [
+        "高难度战斗与碎片化叙事体验",
+        "轻松休闲的种田养殖与社交玩法",
+        "卡牌抽卡与角色养成玩法",
+        "回合制战棋与地形策略玩法"
+      ],
+      "answer": 0,
+      "explanation": "魂类游戏通常具有高难度战斗、死亡惩罚、碎片化叙事与充满压迫感的世界观。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0460",
+      "question": "游戏术语“JRPG”通常指什么？",
+      "options": [
+        "日本风格的角色扮演游戏作品",
+        "注重即时反应的策略竞技游戏",
+        "以音乐节奏为核心的按键游戏",
+        "以竞速驾驶为核心的赛车游戏"
+      ],
+      "answer": 0,
+      "explanation": "JRPG 指 Japanese Role-Playing Game，即日式角色扮演游戏，也包括受其风格影响的作品。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0461",
+      "question": "游戏类型“CRPG”中的 C 通常指什么？",
+      "options": [
+        "Card（卡牌）",
+        "Creative（创意）",
+        "Console（主机）",
+        "Computer"
+      ],
+      "answer": 3,
+      "explanation": "CRPG 指 Computer Role-Playing Game，即传统电脑角色扮演游戏，强调规则与选择自由。",
+      "difficulty": 3,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0462",
+      "question": "游戏类型“MMORPG”中第一个 M 代表什么？",
+      "options": [
+        "Multiplayer（多人）",
+        "Modern（现代）",
+        "Mobile（移动）",
+        "Massively"
+      ],
+      "answer": 3,
+      "explanation": "MMORPG 全称为 Massively Multiplayer Online Role-Playing Game，即大型多人在线角色扮演游戏。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0463",
+      "question": "“开放世界”游戏的核心特征通常是什么？",
+      "options": [
+        "可以自由探索的广阔开放世界",
+        "只能按固定顺序通关的线性关卡",
+        "必须反复刷取的线性副本",
+        "没有任何地图与导航的迷宫"
+      ],
+      "answer": 0,
+      "explanation": "开放世界游戏通常提供广阔且可自由探索的地图，玩家可自行选择探索顺序与玩法。",
+      "difficulty": 1,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0464",
+      "question": "“沙盒游戏”通常指哪类玩法？",
+      "options": [
+        "可以自由创造和改变游戏世界",
+        "只能跟随线性剧情推进的游戏",
+        "只能使用鼠标点击操作的游戏",
+        "以抽卡收集角色为核心的游戏"
+      ],
+      "answer": 0,
+      "explanation": "沙盒游戏强调自由创造、搭建与改变世界，比如《我的世界》《泰拉瑞亚》等。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0465",
+      "question": "游戏术语“QTE”通常指什么？",
+      "options": [
+        "需要快速反应的按键事件",
+        "任务追踪与自动寻路系统",
+        "画面分辨率与帧率设置",
+        "平台成就与奖杯列表"
+      ],
+      "answer": 0,
+      "explanation": "QTE 即 Quick Time Event，指在特定时刻要求玩家快速按下指定按键的互动。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0466",
+      "question": "游戏术语“NG+”（New Game Plus）指什么？",
+      "options": [
+        "继承部分成长后开始二周目",
+        "清空所有存档从零重新开始",
+        "新增的多人联机对战模式",
+        "只允许游玩序章的试玩模式"
+      ],
+      "answer": 0,
+      "explanation": "New Game Plus 指通关后以继承部分装备或能力的状态开始二周目，通常敌人也会更强。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0467",
+      "question": "游戏圈的“速通”（Speedrun）指什么？",
+      "options": [
+        "使用外挂刷钱",
+        "以最短时间通关游戏",
+        "快速打通电话号码",
+        "跳过所有剧情正常通关"
+      ],
+      "answer": 1,
+      "explanation": "速通指玩家研究游戏机制与路线，以尽可能短的时间完成游戏或特定目标。",
+      "difficulty": 1,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0468",
+      "question": "游戏中的“帧率”FPS 英文全称是什么？",
+      "options": [
+        "Fast Play Speed",
+        "Frame Position Score",
+        "Frames Per Second",
+        "First Person Shooter"
+      ],
+      "answer": 2,
+      "explanation": "帧率 FPS 指 Frames Per Second（每秒帧数），常用来衡量游戏画面的流畅度。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0469",
+      "question": "玩家常说的“掉帧”指的是什么？",
+      "options": [
+        "画面帧率下降导致的卡顿",
+        "游戏存档意外丢失或损坏",
+        "敌人掉落装备概率降低",
+        "角色掉落装备概率提升"
+      ],
+      "answer": 0,
+      "explanation": "掉帧指游戏运行时的画面帧数低于预期，表现为卡顿或画面不流畅。",
+      "difficulty": 1,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0470",
+      "question": "游戏行业的“独占游戏”通常指什么？",
+      "options": [
+        "只在某个平台发售的游戏",
+        "只卖出一份实体拷贝的游戏",
+        "只支持中文语言的游戏",
+        "只有单人模式的游戏"
+      ],
+      "answer": 0,
+      "explanation": "独占游戏指只在特定主机或平台发行的游戏；后来也常出现限时独占与跨平台移植。",
+      "difficulty": 1,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0471",
+      "question": "“跨平台联机”指的是什么？",
+      "options": [
+        "把游戏移植到新平台",
+        "不同平台的玩家一起游玩",
+        "用手机远程控制电脑",
+        "在不同平台重复购买游戏"
+      ],
+      "answer": 1,
+      "explanation": "跨平台联机指不同设备或平台的玩家可以在线一起游玩，比如 PC 与主机玩家组队。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0472",
+      "question": "游戏术语中“Remake（重制）”与“Remaster（复刻）”的主要区别是什么？",
+      "options": [
+        "重制重新制作，复刻则优化画质与兼容性",
+        "两者完全一样，只是发售地区不同",
+        "重制仅调整游戏分辨率，复刻重做全部内容",
+        "重制只改标题，复刻只增加新角色"
+      ],
+      "answer": 0,
+      "explanation": "Remake 通常指重新制作画面、玩法或系统，Remaster 则多为原版的高清化与兼容性优化。",
+      "difficulty": 3,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0473",
+      "question": "游戏术语“DLC”和“资料片”通常是什么关系？",
+      "options": [
+        "DLC 为后续可下载内容，资料片通常规模更大",
+        "DLC 只能改变角色皮肤，资料片只能免费",
+        "两者完全无关，资料片一定不包含新内容",
+        "DLC 仅指实体光盘内容，资料片仅指免费更新补丁"
+      ],
+      "answer": 0,
+      "explanation": "DLC 泛指可下载的追加内容；资料片（Expansion）通常包含较大规模的新剧情或系统。",
+      "difficulty": 2,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0474",
+      "question": "游戏平台的“成就”系统通常用来做什么？",
+      "options": [
+        "记录玩家完成的特定挑战",
+        "提升电脑硬件运行性能",
+        "代替玩家自动通关游戏",
+        "替代游戏内置的存档功能"
+      ],
+      "answer": 0,
+      "explanation": "成就系统会记录玩家在游戏中完成特定目标或挑战的情况，常用于展示游戏经历。",
+      "difficulty": 1,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0475",
+      "question": "电竞赛事中“BO3”指的是什么赛制？",
+      "options": [
+        "三局两胜",
+        "五局三胜",
+        "一局定胜负",
+        "三局三胜"
+      ],
+      "answer": 0,
+      "explanation": "BO3 是 Best of 3，即三局两胜；BO5 则是五局三胜。",
+      "difficulty": 2,
+      "tags": [
+        "术语",
+        "电竞"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0476",
+      "question": "多人游戏结束时打出的“GG”通常表示什么？",
+      "options": [
+        "打得好/向对手致意",
+        "我要退出当前这局游戏",
+        "再来一局游戏",
+        "网络延迟很高"
+      ],
+      "answer": 0,
+      "explanation": "GG 是 Good Game 的缩写，比赛结束时用于称赞对手或表示友好。",
+      "difficulty": 1,
+      "tags": [
+        "术语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0477",
+      "question": "《恶魔城》系列中，贝尔蒙特家族世代相传的圣鞭叫什么？",
+      "options": [
+        "圣光之剑（恶魔城）",
+        "吸血鬼杀手",
+        "灭魔之鞭",
+        "黎明之鞭"
+      ],
+      "answer": 1,
+      "explanation": "吸血鬼杀手是贝尔蒙特家族对抗德古拉的圣鞭。",
+      "difficulty": 3,
+      "tags": [
+        "恶魔城"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0478",
+      "question": "《恶魔城：月下夜想曲》的主角是谁？",
+      "options": [
+        "西蒙·贝尔蒙特",
+        "苍真",
+        "里希特·贝尔蒙特",
+        "阿鲁卡多"
+      ],
+      "answer": 3,
+      "explanation": "阿鲁卡多是德古拉与人类所生的半吸血鬼，也是《月下夜想曲》的主角。",
+      "difficulty": 3,
+      "tags": [
+        "恶魔城"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0479",
+      "question": "《合金装备》系列中，Snake 的克隆原型、被称为“Big Boss”的是谁？",
+      "options": [
+        "索利德·斯内克",
+        "奥赛罗特",
+        "液体蛇（合金装备）",
+        "BIG BOSS"
+      ],
+      "answer": 3,
+      "explanation": "BIG BOSS（Naked Snake）是传奇士兵，也是 Solid Snake 的克隆原型。",
+      "difficulty": 4,
+      "tags": [
+        "合金装备"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0480",
+      "question": "《合金装备5》中，从昏迷中醒来、人称“毒蛇”的主角是谁？",
+      "options": [
+        "Liquid Snake",
+        "Venom Snake",
+        "Solid Snake",
+        "BIG BOSS"
+      ],
+      "answer": 1,
+      "explanation": "《合金装备5：幻痛》中，玩家扮演的主角被称为 Venom Snake（毒蛇）。",
+      "difficulty": 4,
+      "tags": [
+        "合金装备"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0481",
+      "question": "《死亡搁浅》中，山姆携带的婴儿舱里装的婴儿通常被称作什么？",
+      "options": [
+        "婴儿山姆",
+        "Sam Jr.",
+        "BB",
+        "小岛宝宝"
+      ],
+      "answer": 2,
+      "explanation": "山姆携带的婴儿舱中的婴儿被称为 BB（Bridge Baby），与死亡搁浅现象有关。",
+      "difficulty": 3,
+      "tags": [
+        "死亡搁浅"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0482",
+      "question": "《刺客信条》系列中，刺客与圣殿骑士争夺的古代神器统称什么？",
+      "options": [
+        "无限剑制",
+        "贤者之石",
+        "伊甸碎片",
+        "圣杯"
+      ],
+      "answer": 2,
+      "explanation": "伊甸碎片（Pieces of Eden）是《刺客信条》系列中具有强大力量的古代神器统称。",
+      "difficulty": 3,
+      "tags": [
+        "刺客信条"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0483",
+      "question": "《孤岛惊魂4》中，掌握凯拉特地区的反派是谁？",
+      "options": [
+        "瓦斯",
+        "蒲甘·明",
+        "安东·卡斯蒂略",
+        "约瑟夫·席德"
+      ],
+      "answer": 1,
+      "explanation": "蒲甘·明是《孤岛惊魂4》的主要反派，统治虚构国家凯拉特。",
+      "difficulty": 4,
+      "tags": [
+        "孤岛惊魂"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0484",
+      "question": "《看门狗》系列的核心玩法是什么？",
+      "options": [
+        "入侵城市中的电子设备与网络",
+        "驾驶赛车参加街头非法竞速比赛",
+        "经营农场种植作物与养殖",
+        "指挥小队进行回合制战棋"
+      ],
+      "answer": 0,
+      "explanation": "《看门狗》系列以黑客入侵城市中的摄像头、交通灯、手机等设备为核心玩法。",
+      "difficulty": 2,
+      "tags": [
+        "看门狗"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0485",
+      "question": "《全境封锁》中，玩家所属的组织“国土战略局”的英文缩写是什么？",
+      "options": [
+        "SHD",
+        "UNSC",
+        "FBI",
+        "CIA"
+      ],
+      "answer": 0,
+      "explanation": "SHD 是 Strategic Homeland Division（国土战略局）的缩写。",
+      "difficulty": 3,
+      "tags": [
+        "全境封锁"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0486",
+      "question": "《双人成行》中，因婚姻危机变成玩偶的夫妻是谁？",
+      "options": [
+        "乔尔与艾莉",
+        "科迪与小梅",
+        "索拉与凯露",
+        "马里奥与碧琪"
+      ],
+      "answer": 1,
+      "explanation": "科迪（Cody）与小梅（May）是《双人成行》的主角，被变成玩偶后合作修复关系。",
+      "difficulty": 2,
+      "tags": [
+        "双人成行"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0487",
+      "question": "《双人成行》的制作总监是谁？",
+      "options": [
+        "Neil Druckmann",
+        "Cory Barlog",
+        "Josef Fares",
+        "Hidetaka Miyazaki"
+      ],
+      "answer": 2,
+      "explanation": "Josef Fares 是 Hazelight Studios 的创始人，也是《双人成行》的制作总监。",
+      "difficulty": 3,
+      "tags": [
+        "双人成行"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0488",
+      "question": "《泰拉瑞亚》中，击败所有后期 Boss 后可挑战的最终 Boss 是？",
+      "options": [
+        "世界吞噬怪",
+        "血肉墙",
+        "克苏鲁之眼",
+        "月亮领主"
+      ],
+      "answer": 3,
+      "explanation": "月亮领主（Moon Lord）是《泰拉瑞亚》的最终 Boss。",
+      "difficulty": 3,
+      "tags": [
+        "泰拉瑞亚"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0489",
+      "question": "《泰拉瑞亚》中，进入困难模式前必须击败的 Boss 是？",
+      "options": [
+        "石巨人",
+        "血肉墙",
+        "骷髅王",
+        "月亮领主"
+      ],
+      "answer": 1,
+      "explanation": "《泰拉瑞亚》中，击败血肉墙（Wall of Flesh）后世界会进入困难模式。",
+      "difficulty": 3,
+      "tags": [
+        "泰拉瑞亚"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0490",
+      "question": "《星露谷物语》中，鹈鹕镇杂货店的老板是谁？",
+      "options": [
+        "皮埃尔",
+        "克林特",
+        "刘易斯",
+        "威利"
+      ],
+      "answer": 0,
+      "explanation": "皮埃尔经营鹈鹕镇的杂货店，玩家可以在那里购买种子与生活用品。",
+      "difficulty": 2,
+      "tags": [
+        "星露谷物语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0491",
+      "question": "《星露谷物语》中，玩家的农场位于哪个小镇附近？",
+      "options": [
+        "钻石镇",
+        "矿工镇",
+        "落霞镇",
+        "鹈鹕镇"
+      ],
+      "answer": 3,
+      "explanation": "玩家的农场位于鹈鹕镇（Pelican Town）附近，镇上的居民是游戏主要 NPC。",
+      "difficulty": 2,
+      "tags": [
+        "星露谷物语"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0492",
+      "question": "《我的世界》中，被玩家注视后会瞬移并攻击的黑色怪物是什么？",
+      "options": [
+        "骷髅",
+        "苦力怕",
+        "僵尸",
+        "末影人"
+      ],
+      "answer": 3,
+      "explanation": "末影人（Enderman）是《我的世界》中的生物，会因被玩家注视而变得敌对并瞬移。",
+      "difficulty": 2,
+      "tags": [
+        "我的世界"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0493",
+      "question": "《我的世界》中，村庄里保护村民、攻击敌对生物的金属傀儡叫什么？",
+      "options": [
+        "铁傀儡",
+        "凋灵",
+        "石傀儡",
+        "雪傀儡"
+      ],
+      "answer": 0,
+      "explanation": "铁傀儡是《我的世界》中由村庄生成的中立生物，会保护村民免受敌人攻击。",
+      "difficulty": 2,
+      "tags": [
+        "我的世界"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0494",
+      "question": "《宝可梦》初代关都地区四天王中，最后一位、擅长龙系的是谁？",
+      "options": [
+        "希巴",
+        "渡",
+        "菊子",
+        "科拿"
+      ],
+      "answer": 1,
+      "explanation": "渡是关都四天王的最后一位，擅长龙属性宝可梦，后来成为城都地区冠军。",
+      "difficulty": 3,
+      "tags": [
+        "宝可梦"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0495",
+      "question": "《宝可梦》初代关都地区四天王中，擅长冰系、被称为“冰之女王”的是谁？",
+      "options": [
+        "希巴",
+        "渡",
+        "科拿",
+        "菊子"
+      ],
+      "answer": 2,
+      "explanation": "科拿（Lorelei）是关都四天王之一，擅长冰属性宝可梦。",
+      "difficulty": 4,
+      "tags": [
+        "宝可梦"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0496",
+      "question": "《塞尔达传说：旷野之息》中，林克醒来后获得的关键古代道具是什么？",
+      "options": [
+        "时之笛",
+        "海利亚盾",
+        "大师之剑",
+        "希卡石板"
+      ],
+      "answer": 3,
+      "explanation": "希卡石板是《旷野之息》中林克的重要道具，可用于开启神庙、地图与各种功能。",
+      "difficulty": 2,
+      "tags": [
+        "塞尔达传说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0497",
+      "question": "《塞尔达传说：王国之泪》中，林克获得的新能力之一、可以移动与拼接物体的是？",
+      "options": [
+        "停滞（塞尔达传说）",
+        "炸弹",
+        "磁力",
+        "究极手"
+      ],
+      "answer": 3,
+      "explanation": "究极手（Ultrahand）是《王国之泪》中林克的核心新能力，可移动、旋转与拼接物体。",
+      "difficulty": 3,
+      "tags": [
+        "塞尔达传说"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0498",
+      "question": "《超级马力欧：奥德赛》中，马力欧的帽子伙伴是谁？",
+      "options": [
+        "库巴",
+        "奇诺比奥",
+        "路易吉",
+        "凯皮"
+      ],
+      "answer": 3,
+      "explanation": "凯皮（Cappy）是《超级马力欧：奥德赛》中马力欧的帽子伙伴，可附身到其他角色与物体上。",
+      "difficulty": 2,
+      "tags": [
+        "超级马力欧"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0499",
+      "question": "《火焰纹章》系列中，角色阵亡后无法复活的经典机制叫什么？",
+      "options": [
+        "即死攻击",
+        "跌落伤害",
+        "永久死亡",
+        "疲劳值"
+      ],
+      "answer": 2,
+      "explanation": "《火焰纹章》经典模式中，角色在战斗中阵亡后会永久离队，这一机制被称为永久死亡。",
+      "difficulty": 2,
+      "tags": [
+        "火焰纹章"
+      ],
+      "src": "self"
+    },
+    {
+      "id": "games_0500",
+      "question": "《超级马力欧赛车》中，蓝色龟壳道具会追踪谁？",
+      "options": [
+        "当前第一名的玩家",
+        "随机一名玩家",
+        "持有者自己",
+        "当前最后一名玩家"
+      ],
+      "answer": 0,
+      "explanation": "《超级马力欧赛车》中，蓝色龟壳会追踪并攻击当前排在第一名的玩家。",
+      "difficulty": 2,
+      "tags": [
+        "超级马力欧"
+      ],
+      "src": "self"
+    }
+  ]
+}

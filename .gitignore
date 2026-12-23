@@ -1,0 +1,25 @@
+# 忽略开发与运行期文件
+
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# 虚拟环境 / 编辑器 / 系统文件
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 本地打包产物与临时文件
+dist/
+build/
+*.zip
+*.log
+*.tmp

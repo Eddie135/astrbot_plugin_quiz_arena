@@ -1,0 +1,23 @@
+name: astrbot_plugin_quiz_arena
+author: Akz
+version: "1.0.0"
+desc: |
+  群内多人答题小游戏：群内报名与选择题库，机器人私聊发题、玩家私聊作答，
+  结束后群内公布结果并累计历史总分。答完即推进，所有人同一题。
+  内置 3000 道中文题库（动漫、二次元、游戏、最终幻想14、中国历史、世界通识），
+  支持出题记忆（优先没出过的题）与在 WebUI 上传自定义题库 JSON。
+display_name: 答题竞技场
+short_desc: 群内报名、私聊答题、群内结算的答题小游戏
+repo: https://github.com/Eddie135/astrbot_plugin_quiz_arena
+category: entertainment
+tags:
+  - 答题
+  - 小游戏
+  - 群聊
+  - 题库
+  - quiz
+  - game
+social_link: https://github.com/Eddie135
+support_platforms:
+  - aiocqhttp
+astrbot_version: ">=4.13,<5"

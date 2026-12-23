@@ -1,0 +1,150 @@
+{
+  "question_count": {
+    "type": "int",
+    "description": "每局题目数",
+    "default": 10,
+    "hint": "题库题数不足时会打乱后循环补齐",
+    "slider": {
+      "min": 1,
+      "max": 50,
+      "step": 1
+    }
+  },
+  "time_limit": {
+    "type": "int",
+    "description": "每题限时（秒）",
+    "default": 30,
+    "slider": {
+      "min": 5,
+      "max": 120,
+      "step": 5
+    }
+  },
+  "question_gap": {
+    "type": "int",
+    "description": "两题之间的间隔（秒）",
+    "default": 3,
+    "slider": {
+      "min": 0,
+      "max": 30,
+      "step": 1
+    }
+  },
+  "shuffle_options": {
+    "type": "bool",
+    "description": "每位玩家的选项顺序各自打乱",
+    "default": true,
+    "hint": "所有人仍是同一道题，只是字母对应的选项不同，防止群内对字母串通"
+  },
+  "prefer_unseen": {
+    "type": "bool",
+    "description": "优先出没出过的题（出题记忆）",
+    "default": true,
+    "hint": "记录每道题被抽中过的次数：没出过的优先，出过的按次数降权，上一局刚出过的再额外降权。记录保存在 plugin_data/astrbot_plugin_quiz_arena/question_stats.json"
+  },
+  "reveal_answer_in_group": {
+    "type": "bool",
+    "description": "每题结果里带上正确答案与解析",
+    "default": true,
+    "hint": "仅在「每题结束后在群内播报结果」打开时生效"
+  },
+  "report_question_result": {
+    "type": "bool",
+    "description": "每题结束后在群内播报结果",
+    "default": false,
+    "hint": "默认关闭：群里看不到题，播报只会刷屏；每题对错已经在私聊回执里给了"
+  },
+  "announce_question_sent": {
+    "type": "bool",
+    "description": "发题时在群内提示「第 N 题已私聊发出」",
+    "default": true,
+    "hint": "关掉后群里只剩开局公告与最终结算"
+  },
+  "base_score": {
+    "type": "int",
+    "description": "答对基础分",
+    "default": 100
+  },
+  "speed_bonus": {
+    "type": "int",
+    "description": "速度加成上限（按剩余时间比例给分）",
+    "default": 50
+  },
+  "streak_bonus": {
+    "type": "int",
+    "description": "每多连对一次额外加的分",
+    "default": 10
+  },
+  "streak_bonus_cap": {
+    "type": "int",
+    "description": "连对加成封顶层数",
+    "default": 5
+  },
+  "auto_relax_rate_limit": {
+    "type": "bool",
+    "description": "自动放宽 AstrBot 全局消息限流",
+    "default": true,
+    "hint": "AstrBot 默认每会话 60 秒 30 条（stall 排队）。答题时私聊连发 A/B/C/D 一旦超限，作答会被延迟到下一题才处理。开启后插件启动时把 rate_limit.count 调到 600 并写回配置。"
+  },
+  "send_interval": {
+    "type": "float",
+    "description": "消息发送间隔（秒）",
+    "default": 0.4,
+    "hint": "调大可降低被平台限流的概率"
+  },
+  "default_bank": {
+    "type": "string",
+    "description": "默认题库 id",
+    "default": "",
+    "hint": "留空则使用第一个题库"
+  },
+  "auto_join_host": {
+    "type": "bool",
+    "description": "开启对局的人自动报名",
+    "default": true,
+    "hint": "关掉后发起人需要自己再发一次 /答题 报名"
+  },
+  "command_prefixes": {
+    "type": "list",
+    "description": "识别指令时忽略的唤醒前缀",
+    "default": [],
+    "hint": "留空使用内置的 / ！ 。 # ? 等常见前缀；不填也能识别不带前缀的「答题 报名」"
+  },
+  "custom_bank_files": {
+    "type": "file",
+    "description": "上传自定义题库",
+    "default": [],
+    "file_types": [
+      "json"
+    ],
+    "hint": "在 WebUI 上传 JSON 题库（支持多选/拖拽），点「保存并关闭」后自动导入并显示在 /答题 题库；单文件 ≤2 MB、≤2000 题，格式见 data/banks/_template.json 和 README。上传和校验失败会记日志，管理员可发 /答题 导入 查看原因。"
+  },
+  "extra_bank_dirs": {
+    "type": "list",
+    "description": "额外题库目录",
+    "default": [],
+    "hint": "插件自带题库在 data/banks/，这里可以追加自定义目录"
+  },
+  "allowed_groups": {
+    "type": "list",
+    "description": "允许开启对局的群号",
+    "default": [],
+    "hint": "留空表示所有群都可以"
+  },
+  "admins": {
+    "type": "list",
+    "description": "额外管理员 QQ 号",
+    "default": [],
+    "hint": "用于 /答题 结束 与 /答题 重置"
+  },
+  "history_keep": {
+    "type": "int",
+    "description": "保留最近多少局的对局记录",
+    "default": 100
+  },
+  "ranking_top": {
+    "type": "int",
+    "description": "排行榜显示人数",
+    "default": 10
+  }
+}

@@ -1,0 +1,22 @@
+# 插件市场下载的源码压缩包（GitHub archive）里排除开发用文件，减小体积
+# 仓库里仍保留这些文件，仅影响 export-archive
+tests/ export-ignore
+.github/ export-ignore
+.gitignore export-ignore
+.gitattributes export-ignore
+PUBLISHING.md export-ignore
+
+# 保证需要的运行文件始终进入压缩包
+main.py -export-ignore
+metadata.yaml -export-ignore
+_conf_schema.json -export-ignore
+requirements.txt -export-ignore
+README.md -export-ignore
+ATTRIBUTION.md -export-ignore
+CHANGELOG.md -export-ignore
+LICENSE -export-ignore
+LICENSE-CONTENT.md -export-ignore
+logo.png -export-ignore
+quiz_arena_core/ -export-ignore
+data/banks/ -export-ignore
+tools/ -export-ignore

@@ -1,0 +1,49 @@
+name: Bug 反馈
+description: 报告答题竞技场插件的问题
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 问题现象
+      description: 发生了什么？期望是什么？最好附上截图或日志片段（记得打码群号/QQ号）。
+    validations:
+      required: true
+  - type: input
+    id: plugin-version
+    attributes:
+      label: 插件版本
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: astrbot-version
+    attributes:
+      label: AstrBot 版本
+      placeholder: "4.x.x"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 接入平台
+      options:
+        - aiocqhttp（OneBot v11，如 NapCat / LLOneBot）
+        - 其他平台
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 相关日志
+      description: 搜索包含 `[quiz_arena]` 的日志行。
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 已阅读 README 的「已知限制」与常见问题
+          required: true
+        - label: 已尝试重载插件后复现
+          required: false
